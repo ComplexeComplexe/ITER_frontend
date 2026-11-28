@@ -21,6 +21,9 @@ export const IA_SOURCES = {
   claudePricing: { title: "Plans et tarifs Claude", source: "Anthropic", url: "https://claude.com/fr/pricing", date: "consulté le 28 novembre 2026" },
   copilotBusiness: { title: "Microsoft Copilot pour les PME", source: "Microsoft", url: "https://www.microsoft.com/fr-fr/copilot/solutions/business", date: "consulté le 28 novembre 2026" },
   workspacePricing: { title: "Tarifs Google Workspace", source: "Google", url: "https://workspace.google.com/intl/fr/pricing", date: "consulté le 28 novembre 2026" },
+  openaiFinancialServices: { title: "Présentation de ChatGPT for Financial Services", source: "OpenAI", url: "https://openai.com/fr-FR/index/introducing-chatgpt-financial-services/", date: "10 septembre 2026 ; consulté le 28 novembre 2026" },
+  openaiSpreadsheets: { title: "ChatGPT pour Excel et Google Sheets", source: "OpenAI", url: "https://chatgpt.com/fr-FR/apps/spreadsheets/", date: "consulté le 28 novembre 2026" },
+  openaiFinancesHelp: { title: "Finances dans ChatGPT", source: "OpenAI Help Center", url: "https://help.openai.com/fr-fr/articles/20001222-finances-in-chatgpt", date: "consulté le 28 novembre 2026" },
 } satisfies Record<string, ExternalReference>;
 export type IaSourceKey = keyof typeof IA_SOURCES;
 export const IA_FINANCE_HUB = { label: "IA & Finance", href: "/ressources/ia-finance" } as const;

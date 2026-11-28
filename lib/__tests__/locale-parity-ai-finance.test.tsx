@@ -48,9 +48,11 @@ describe("reviewed AI-finance journeys", () => {
     }
     for (const locale of ["en", "es"] as const) {
       const examples = getIaGuide(locale, "chatgpt-finance");
-      expect(examples.sections[0].html).toContain("120");
-      expect(examples.sections[1].html).toContain("100");
-      expect(examples.sections[0].html).toMatch(/not accounting EBITDA|no un EBITDA contable/);
+      const section = (id: string) => examples.sections.find(s => s.id === id)!.html;
+      expect(section("cas-usage")).toContain("120");
+      expect(section("pieces")).toContain("100");
+      expect(section("offres")).toMatch(/10 September 2026|10 de septiembre de 2026/);
+      expect(section("cas-usage")).toMatch(/not accounting EBITDA|no un EBITDA contable/);
       expect(getIaGuide(locale, "outils").sections.find(s => s.id === "regle")!.html).toMatch(/French pricing page|página francesa/);
       expect(getIaGuide(locale, "outils").sections.find(s => s.id === "prix")!.html).toMatch(/28 November 2026|28 de noviembre de 2026/);
       expect(getIaGuide(locale, "retours-experience").sections[1].html).toMatch(/estimated or expected|estimados o esperados/);
