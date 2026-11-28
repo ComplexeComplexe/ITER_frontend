@@ -17,6 +17,10 @@ export const IA_SOURCES = {
   claudeProjects: { title: "Qu’est-ce qu’un projet Claude ?", source: "Claude Help Center", url: "https://support.claude.com/en/articles/9517075-what-are-projects", date: "consulté le 28 novembre 2026" },
   claudeSkills: { title: "Qu’est-ce qu’une skill ?", source: "Claude Help Center", url: "https://support.claude.com/en/articles/12512176-what-are-skills", date: "consulté le 28 novembre 2026" },
   anthropicCommercialTerms: { title: "Conditions commerciales d’Anthropic", source: "Anthropic", url: "https://www.anthropic.com/legal/commercial-terms", date: "en vigueur le 17 juin 2025 ; consulté le 28 novembre 2026" },
+  openaiPricing: { title: "Forfaits et tarifs ChatGPT", source: "OpenAI", url: "https://chatgpt.com/fr-FR/pricing/", date: "consulté le 28 novembre 2026" },
+  claudePricing: { title: "Plans et tarifs Claude", source: "Anthropic", url: "https://claude.com/fr/pricing", date: "consulté le 28 novembre 2026" },
+  copilotBusiness: { title: "Microsoft Copilot pour les PME", source: "Microsoft", url: "https://www.microsoft.com/fr-fr/copilot/solutions/business", date: "consulté le 28 novembre 2026" },
+  workspacePricing: { title: "Tarifs Google Workspace", source: "Google", url: "https://workspace.google.com/intl/fr/pricing", date: "consulté le 28 novembre 2026" },
 } satisfies Record<string, ExternalReference>;
 export type IaSourceKey = keyof typeof IA_SOURCES;
 export const IA_FINANCE_HUB = { label: "IA & Finance", href: "/ressources/ia-finance" } as const;

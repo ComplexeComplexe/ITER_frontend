@@ -199,19 +199,34 @@
     "metaTitle": "LLMs for finance: ChatGPT, Claude and Gemini"
   },
   "outils": {
-    "label": "Reporting and AI tools",
-    "title": "AI and financial reporting tools: how to choose for an SME",
-    "metaTitle": "AI and financial reporting tools for SMEs",
-    "description": "Compare reporting, connectors and AI assistants: criteria, total costs, licences and questions before buying. Links to vendor documentation.",
-    "dek": "Choosing a financial tool starts with the data to use and the controls required. Assess the accounting software, data connection, reporting and AI assistant separately: buying a licence does not automatically connect these four layers.",
+    "label": "AI tools for finance",
+    "title": "AI tools for finance: 2026 comparison of assistants, Excel and reporting",
+    "metaTitle": "AI tools for finance: 2026 comparison and pricing",
+    "description": "ChatGPT, Claude, Copilot, Gemini, Power BI: which AI tools suit an SME finance team, with public prices as of 28 November 2026 and selection criteria.",
+    "dek": "Equipping a finance team with AI means choosing across four families of tools: a general assistant, AI built into Excel and office apps, features within finance software, and reporting. This comparison gives public prices recorded on 28 November 2026 and the controls to plan before buying.",
     "published": "2026-09-01",
     "image": "/images/blog/tableau-de-bord-financier-startup-12-kpis.webp",
     "summary": [
-      "An available API is not a ready-to-use connector.",
-      "Include report readers, maintenance and internal time in the budget.",
-      "Request a demonstration on an authorised export before committing."
+      "Choose the family of tools for the task first, then the vendor that fits your Microsoft or Google environment.",
+      "As of 28 November 2026, a business assistant costs between €13.60 and $20 per user per month on an annual commitment, excluding integration.",
+      "An available API is not a ready-made connector: test on an authorised export before committing."
     ],
     "sections": [
+      {
+        "id": "comparatif",
+        "title": "Which AI tools suit an SME finance team in 2026?",
+        "html": "<div class=\"prose-table-wrapper\"><table class=\"min-w-[32rem]\"><caption>The four families of AI tools for a finance team</caption><thead><tr><th scope=\"col\">Family</th><th scope=\"col\">Examples</th><th scope=\"col\">Finance uses</th><th scope=\"col\">Control to plan</th></tr></thead><tbody><tr><th scope=\"row\">General assistants</th><td>ChatGPT, Claude, Gemini</td><td>Export analysis, variance commentary, contract and report summaries</td><td>Business account, authorised data, review of figures</td></tr><tr><th scope=\"row\">AI in Excel and office apps</th><td>Microsoft 365 Copilot, Claude in Excel, Gemini in Google Workspace</td><td>Formulas, model checks, reporting drafts</td><td>Working copy, list of changed cells, recalculated totals</td></tr><tr><th scope=\"row\">Finance software</th><td>Pennylane, Agicap, Qonto, Spendesk</td><td>Categorisation, reconciliations, reminders, forecasting</td><td>Features actually included in your plan</td></tr><tr><th scope=\"row\">Reporting and BI</th><td>Power BI, Data Studio</td><td>Shared, refreshed dashboards</td><td>Viewer licences, data model</td></tr></tbody></table></div><p>For accounting, cash and expense software, see our <a href=\"/ressources/outils\">tool reviews with public prices</a>. For in-depth use of an assistant, read our <a href=\"/ressources/ia-finance/claude-finance\">Claude for finance guide</a>.</p>"
+      },
+      {
+        "id": "prix",
+        "title": "How much do AI assistants cost for a finance team?",
+        "html": "<div class=\"prose-table-wrapper\"><table class=\"min-w-[32rem]\"><caption>Public prices of business plans as of 28 November 2026</caption><thead><tr><th scope=\"col\">Plan</th><th scope=\"col\">Listed price</th><th scope=\"col\">Conditions</th></tr></thead><tbody><tr><th scope=\"row\">ChatGPT Business, Standard seat</th><td>$20 per user/month</td><td>Annual billing; $25 monthly; Premium seat at $100</td></tr><tr><th scope=\"row\">Claude Team, Standard seat</th><td>€18 per user/month</td><td>Annual billing; €21.04 monthly; Premium seat at €90</td></tr><tr><th scope=\"row\">Microsoft 365 Copilot Business</th><td>€18.20 excl. VAT per user/month</td><td>Annual payment; add-on to a Microsoft 365 Business subscription; €15.60 excl. VAT on promotion until 31 December 2026</td></tr><tr><th scope=\"row\">Google Workspace Business Standard, Gemini included</th><td>€13.60 per user/month</td><td>Annual commitment; Starter at €6.80 and Plus at €21.10</td></tr><tr><th scope=\"row\">Power BI Pro</th><td>€12.10 excl. VAT per user/month</td><td>Annual payment; free account without sharing</td></tr></tbody></table></div><p>Sources: <a href=\"https://chatgpt.com/fr-FR/pricing/\">ChatGPT pricing</a>, <a href=\"https://claude.com/fr/pricing\">Claude pricing</a>, <a href=\"https://www.microsoft.com/fr-fr/copilot/solutions/business\">Microsoft Copilot plans for SMEs</a>, <a href=\"https://workspace.google.com/intl/fr/pricing\">Google Workspace pricing</a> and <a href=\"https://www.microsoft.com/fr-fr/power-platform/products/power-bi/pricing\">Power BI pricing</a>. These amounts cover the licence only. Add implementation, training and review time.</p><p>For a team of five, the licence comes to about $100 a month with ChatGPT Business, €90 with Claude Team or €91 excluding VAT with Copilot Business, on an annual commitment. For company data, choose a business plan: its confidentiality terms differ from those of individual plans.</p>"
+      },
+      {
+        "id": "excel",
+        "title": "Which AI should you use in Excel for finance?",
+        "html": "<p>Three options work inside spreadsheets. Microsoft 365 Copilot works in Microsoft 365 apps, including Excel. On 5 May 2026, <a href=\"https://www.anthropic.com/news/finance-agents\">Anthropic announced that Claude is available in Excel</a>, where it builds models and checks formulas across linked workbooks. Gemini is included in Google Workspace plans, depending on the tier.</p><ul><li>Work on a copy of the workbook and keep the reference version.</li><li>Ask for the list of changed cells and the formulas used.</li><li>Recalculate the control totals before sharing anything.</li></ul><p>To test an assistant on fictitious data, use the <a href=\"/ressources/ia-finance/chatgpt-finance\">prompts in the ChatGPT for finance guide</a>.</p>"
+      },
       {
         "id": "reporting",
         "title": "Which tool fits which financial need?",
@@ -235,7 +250,7 @@
       {
         "id": "regle",
         "title": "Which items belong in the total cost?",
-        "html": "<p>Request a quote separating licences, connections and historical-data recovery, the data model, training, operations and reversibility. A project quote is useful when these items are explicit.</p><p>On 5 September 2026, Microsoft’s French pricing page listed Power BI Pro at <strong>€12.10 excluding VAT per user per month, paid annually</strong>. This is the licence price, not reporting implementation. Check local pricing and rights when buying on the <a href=\"https://www.microsoft.com/fr-fr/power-platform/products/power-bi/pricing\">Microsoft page</a>. Assistants and features evolve: confirm the selected plan’s limits.</p><p>Use the <a href=\"/ressources/ia-finance/automatiser-reporting-financier\">reporting ROI calculation example</a> to compare costs with time actually recovered. Start with a limited pilot and a backup export.</p>"
+        "html": "<p>Request a quote separating licences, connections and historical-data recovery, the data model, training, operations and reversibility. A project quote is useful when these items are explicit.</p><p>On 28 November 2026, Microsoft’s French pricing page listed Power BI Pro at <strong>€12.10 excluding VAT per user per month, paid annually</strong>. This is the licence price, not reporting implementation. Check local pricing and rights when buying on the <a href=\"https://www.microsoft.com/fr-fr/power-platform/products/power-bi/pricing\">Microsoft page</a>. Assistants and features evolve: confirm the selected plan’s limits.</p><p>Use the <a href=\"/ressources/ia-finance/automatiser-reporting-financier\">reporting ROI calculation example</a> to compare costs with time actually recovered. Start with a limited pilot and a backup export.</p>"
       }
     ],
     "faq": [
@@ -250,9 +265,22 @@
       {
         "question": "Do you need to buy an AI assistant at the start?",
         "answer": "Not necessarily. A collection and reporting pilot can run without AI. Add an assistant when the task and its net benefit after review have been established."
+      },
+      {
+        "question": "What is the best AI tool for finance?",
+        "answer": "No tool suits every team. In a Microsoft 365 environment, test Copilot; in Google Workspace, Gemini. For document and model analysis, compare ChatGPT and Claude on the same file, with an answer key prepared in advance."
+      },
+      {
+        "question": "How much does an AI assistant cost for a finance team of five?",
+        "answer": "As of 28 November 2026, on an annual commitment, the licence comes to about $100 a month with ChatGPT Business, €90 with Claude Team or €91 excluding VAT with Microsoft 365 Copilot Business, which is added to the Microsoft 365 subscription. Implementation and training are extra."
       }
     ],
     "sources": [
+      "openaiPricing",
+      "claudePricing",
+      "copilotBusiness",
+      "workspacePricing",
+      "anthropicFinanceAgents",
       "powerBi",
       "pennylane",
       "googleBi",
@@ -261,7 +289,8 @@
     "related": [
       "automatiser-reporting-financier",
       "llm-finance"
-    ]
+    ],
+    "updated": "2026-11-28"
   },
   "feuille-de-route-90-jours": {
     "label": "90-day roadmap",

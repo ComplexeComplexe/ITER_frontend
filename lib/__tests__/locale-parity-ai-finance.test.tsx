@@ -51,7 +51,8 @@ describe("reviewed AI-finance journeys", () => {
       expect(examples.sections[0].html).toContain("120");
       expect(examples.sections[1].html).toContain("100");
       expect(examples.sections[0].html).toMatch(/not accounting EBITDA|no un EBITDA contable/);
-      expect(getIaGuide(locale, "outils").sections[4].html).toMatch(/French pricing page|página francesa/);
+      expect(getIaGuide(locale, "outils").sections.find(s => s.id === "regle")!.html).toMatch(/French pricing page|página francesa/);
+      expect(getIaGuide(locale, "outils").sections.find(s => s.id === "prix")!.html).toMatch(/28 November 2026|28 de noviembre de 2026/);
       expect(getIaGuide(locale, "retours-experience").sections[1].html).toMatch(/estimated or expected|estimados o esperados/);
       expect(getIaGuide(locale, "retours-experience").sections[3].html).toMatch(/neither use of an AI model|No acredita uso de un modelo IA/);
     }
