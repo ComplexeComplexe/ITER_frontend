@@ -6,9 +6,9 @@ import { getCmsNavigation } from "@/lib/static-content";
 export const metadata: Metadata = buildMetadata({
   locale: "fr",
   // P2-03: Shortened from 74 chars to 55 chars to prevent SERP truncation
-  title: "Outils financiers : avis de DAF | Iter Advisors",
+  title: "Outils financiers 2026 : avis de DAF et prix publics",
   description:
-    "Comparez les outils de comptabilité, trésorerie, dépenses, paie et reporting. Critères à tester, sources éditeurs et questions pour préparer vos devis.",
+    "Comparez 20 outils de comptabilité, trésorerie, dépenses, paie et reporting : avis de DAF, prix publics relevés le 28 novembre 2026 et critères pour préparer vos devis.",
   path: "/ressources/outils",
   localizedPaths: {
     fr: "/ressources/outils",

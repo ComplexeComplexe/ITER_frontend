@@ -1349,8 +1349,8 @@
       "en": "/en/resources/tools",
       "es": "/es/recursos/herramientas"
     },
-    "title": "Outils financiers : avis de DAF | Iter Advisors",
-    "description": "Comparez les outils de comptabilité, trésorerie, dépenses, paie et reporting. Critères à tester, sources éditeurs et questions pour préparer vos devis.",
+    "title": "Outils financiers 2026 : avis de DAF et prix publics",
+    "description": "Comparez 20 outils de comptabilité, trésorerie, dépenses, paie et reporting : avis de DAF, prix publics relevés le 28 novembre 2026 et critères pour préparer vos devis.",
     "noindex": false,
     "source": "/ressources/outils",
     "sharedEditorial": true
@@ -1361,8 +1361,8 @@
       "en": "/en/resources/tools/agicap",
       "es": "/es/recursos/herramientas/agicap"
     },
-    "title": "Agicap : analyse, prix et intégration",
-    "description": "Analyse documentaire de Agicap : points forts, limites, intégrations et critères de choix pour PME et startups. Sources de tarification et questions à poser à l’éditeur.",
+    "title": "Avis Agicap 2026 : tarifs, points forts et limites",
+    "description": "Avis Agicap par un DAF : tarifs au 28 novembre 2026 (sur devis (aucun prix publié)), points forts, limites, intégrations et alternatives pour PME et startups.",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
@@ -1373,8 +1373,8 @@
       "en": "/en/resources/tools/carta",
       "es": "/es/recursos/herramientas/carta"
     },
-    "title": "Carta : analyse, prix et intégration",
-    "description": "Analyse documentaire de Carta : points forts, limites, intégrations et critères de choix pour PME et startups. Sources de tarification et questions à poser à l’éditeur.",
+    "title": "Avis Carta 2026 : tarifs, points forts et limites",
+    "description": "Avis Carta par un DAF : tarifs au 28 novembre 2026 (gratuit jusqu’à 25 parties prenantes, puis sur devis), points forts, limites, intégrations et alternatives pour PME et startups.",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
@@ -1385,8 +1385,8 @@
       "en": "/en/resources/tools/cegid-loop",
       "es": "/es/recursos/herramientas/cegid-loop"
     },
-    "title": "Cegid Loop : analyse, prix et intégration",
-    "description": "Analyse documentaire de Cegid Loop : points forts, limites, intégrations et critères de choix pour PME et startups. Sources de tarification et questions à poser à l’éditeur.",
+    "title": "Avis Cegid Loop 2026 : tarifs, points forts et limites",
+    "description": "Avis Cegid Loop par un DAF : tarifs au 28 novembre 2026 (à confirmer auprès de Cegid (aucun prix publié)), points forts, limites, intégrations et alternatives pour PME et startups.",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
@@ -1397,8 +1397,8 @@
       "en": "/en/resources/tools/equify",
       "es": "/es/recursos/herramientas/equify"
     },
-    "title": "Equify : analyse, prix et intégration",
-    "description": "Analyse documentaire de Equify : points forts, limites, intégrations et critères de choix pour PME et startups. Sources de tarification et questions à poser à l’éditeur.",
+    "title": "Avis Equify 2026 : tarifs, points forts et limites",
+    "description": "Avis Equify par un DAF : tarifs au 28 novembre 2026 (dès 500 € par an (20 titulaires)), points forts, limites, intégrations et alternatives pour PME et startups.",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
@@ -1409,8 +1409,8 @@
       "en": "/en/resources/tools/factorial",
       "es": "/es/recursos/herramientas/factorial"
     },
-    "title": "Factorial : analyse, prix et intégration",
-    "description": "Analyse documentaire de Factorial : points forts, limites, intégrations et critères de choix pour PME et startups. Sources de tarification et questions à poser à l’éditeur.",
+    "title": "Avis Factorial 2026 : tarifs, points forts et limites",
+    "description": "Avis Factorial par un DAF : tarifs au 28 novembre 2026 (dès 2,9 € par utilisateur/mois, sur mesure), points forts, limites, intégrations et alternatives pour PME et startups.",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
@@ -1421,8 +1421,8 @@
       "en": "/en/resources/tools/okimia",
       "es": "/es/recursos/herramientas/okimia"
     },
-    "title": "Okimia (ex-Fygr) : analyse, prix et intégration",
-    "description": "Analyse documentaire de Okimia (ex-Fygr) : points forts, limites, intégrations et critères de choix pour PME et startups. Sources de tarification et questions à poser à l’éditeur.",
+    "title": "Avis Okimia 2026 : tarifs, points forts et limites",
+    "description": "Avis Okimia par un DAF : tarifs au 28 novembre 2026 (dès 69 € HT/mois), points forts, limites, intégrations et alternatives pour PME et startups.",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
@@ -1445,8 +1445,8 @@
       "en": "/en/resources/tools/kyriba",
       "es": "/es/recursos/herramientas/kyriba"
     },
-    "title": "Kyriba : analyse, prix et intégration",
-    "description": "Analyse documentaire de Kyriba : points forts, limites, intégrations et critères de choix pour PME et startups. Sources de tarification et questions à poser à l’éditeur.",
+    "title": "Avis Kyriba 2026 : tarifs, points forts et limites",
+    "description": "Avis Kyriba par un DAF : tarifs au 28 novembre 2026 (sur devis (aucun prix publié)), points forts, limites, intégrations et alternatives pour PME et startups.",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
@@ -1457,8 +1457,8 @@
       "en": "/en/resources/tools/leanpay",
       "es": "/es/recursos/herramientas/leanpay"
     },
-    "title": "LeanPay : analyse, prix et intégration",
-    "description": "Analyse documentaire de LeanPay : points forts, limites, intégrations et critères de choix pour PME et startups. Sources de tarification et questions à poser à l’éditeur.",
+    "title": "Avis LeanPay 2026 : tarifs, points forts et limites",
+    "description": "Avis LeanPay par un DAF : tarifs au 28 novembre 2026 (sur devis, frais d’intégration uniques), points forts, limites, intégrations et alternatives pour PME et startups.",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
@@ -1505,8 +1505,8 @@
       "en": "/en/resources/tools/lucca",
       "es": "/es/recursos/herramientas/lucca"
     },
-    "title": "Lucca : analyse, prix et intégration",
-    "description": "Analyse documentaire de Lucca : points forts, limites, intégrations et critères de choix pour PME et startups. Sources de tarification et questions à poser à l’éditeur.",
+    "title": "Avis Lucca 2026 : tarifs, points forts et limites",
+    "description": "Avis Lucca par un DAF : tarifs au 28 novembre 2026 (par module, dès 3,11 € HT par collaborateur/mois), points forts, limites, intégrations et alternatives pour PME et startups.",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
@@ -1541,8 +1541,8 @@
       "en": "/en/resources/tools/payfit",
       "es": "/es/recursos/herramientas/payfit"
     },
-    "title": "PayFit : analyse, prix et intégration",
-    "description": "Analyse documentaire de PayFit : points forts, limites, intégrations et critères de choix pour PME et startups. Sources de tarification et questions à poser à l’éditeur.",
+    "title": "Avis PayFit 2026 : tarifs, points forts et limites",
+    "description": "Avis PayFit par un DAF : tarifs au 28 novembre 2026 (dès 20 € par collaborateur/mois + abonnement), points forts, limites, intégrations et alternatives pour PME et startups.",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
@@ -1553,8 +1553,8 @@
       "en": "/en/resources/tools/payhawk",
       "es": "/es/recursos/herramientas/payhawk"
     },
-    "title": "Payhawk : analyse, prix et intégration",
-    "description": "Analyse documentaire de Payhawk : points forts, limites, intégrations et critères de choix pour PME et startups. Sources de tarification et questions à poser à l’éditeur.",
+    "title": "Avis Payhawk 2026 : tarifs, points forts et limites",
+    "description": "Avis Payhawk par un DAF : tarifs au 28 novembre 2026 (sur devis ; Growth Program à 149 €/mois), points forts, limites, intégrations et alternatives pour PME et startups.",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
@@ -1565,8 +1565,8 @@
       "en": "/en/resources/tools/pennylane",
       "es": "/es/recursos/herramientas/pennylane"
     },
-    "title": "Avis Pennylane : retour d’un CFO, prix et limites",
-    "description": "L’avis de Florent Greth, utilisateur de Pennylane depuis février 2024 : clôture, reporting sur Excel, stocks et déploiement. Iter est partenaire de Pennylane.",
+    "title": "Avis Pennylane 2026 : tarifs et retour d’un CFO",
+    "description": "Avis et tarifs Pennylane 2026 : dès 7 € HT/mois. Retour de Florent Greth, utilisateur depuis février 2024 : clôture, reporting sur Excel, stocks. Iter est partenaire.",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
@@ -1577,8 +1577,8 @@
       "en": "/en/resources/tools/pleo",
       "es": "/es/recursos/herramientas/pleo"
     },
-    "title": "Pleo : analyse, prix et intégration",
-    "description": "Analyse documentaire de Pleo : points forts, limites, intégrations et critères de choix pour PME et startups. Sources de tarification et questions à poser à l’éditeur.",
+    "title": "Avis Pleo 2026 : tarifs, points forts et limites",
+    "description": "Avis Pleo par un DAF : tarifs au 28 novembre 2026 (dès 8 € par utilisateur/mois), points forts, limites, intégrations et alternatives pour PME et startups.",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
@@ -1589,8 +1589,8 @@
       "en": "/en/resources/tools/power-bi",
       "es": "/es/recursos/herramientas/power-bi"
     },
-    "title": "Power BI : analyse, prix et intégration",
-    "description": "Analyse documentaire de Power BI : points forts, limites, intégrations et critères de choix pour PME et startups. Sources de tarification et questions à poser à l’éditeur.",
+    "title": "Avis Power BI 2026 : tarifs, points forts et limites",
+    "description": "Avis Power BI par un DAF : tarifs au 28 novembre 2026 (pro à 12,10 € HT par utilisateur/mois), points forts, limites, intégrations et alternatives pour PME et startups.",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
@@ -1601,8 +1601,8 @@
       "en": "/en/resources/tools/qonto",
       "es": "/es/recursos/herramientas/qonto"
     },
-    "title": "Qonto : analyse, prix et intégration",
-    "description": "Analyse documentaire de Qonto : points forts, limites, intégrations et critères de choix pour PME et startups. Sources de tarification et questions à poser à l’éditeur.",
+    "title": "Avis Qonto 2026 : tarifs, points forts et limites",
+    "description": "Avis Qonto par un DAF : tarifs au 28 novembre 2026 (dès 9 € HT/mois (indépendants), 49 € HT/mois (PME)), points forts, limites, intégrations et alternatives pour PME et startups.",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
@@ -1613,8 +1613,8 @@
       "en": "/en/resources/tools/revolut-business",
       "es": "/es/recursos/herramientas/revolut-business"
     },
-    "title": "Revolut Business : analyse, prix et intégration",
-    "description": "Analyse documentaire de Revolut Business : points forts, limites, intégrations et critères de choix pour PME et startups. Sources de tarification et questions à poser à l’éditeur.",
+    "title": "Avis Revolut Business 2026 : tarifs, points forts et limites",
+    "description": "Avis Revolut Business par un DAF : tarifs au 28 novembre 2026 (dès 10 €/mois), points forts, limites, intégrations et alternatives pour PME et startups.",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
@@ -1625,7 +1625,7 @@
       "en": "/en/resources/tools/sage",
       "es": "/es/recursos/herramientas/sage"
     },
-    "title": "Sage : analyse, prix et intégration",
+    "title": "Avis Sage 2026 : tarifs, points forts et limites",
     "description": "Analyse documentaire de Sage : points forts, limites, intégrations et critères de choix pour PME et startups. Sources de tarification et questions à poser à l’éditeur.",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
@@ -1637,8 +1637,8 @@
       "en": "/en/resources/tools/silae",
       "es": "/es/recursos/herramientas/silae"
     },
-    "title": "Silae : analyse, prix et intégration",
-    "description": "Analyse documentaire de Silae : points forts, limites, intégrations et critères de choix pour PME et startups. Sources de tarification et questions à poser à l’éditeur.",
+    "title": "Avis Silae 2026 : tarifs, points forts et limites",
+    "description": "Avis Silae par un DAF : tarifs au 28 novembre 2026 (via un partenaire (aucun prix publié)), points forts, limites, intégrations et alternatives pour PME et startups.",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
@@ -1649,8 +1649,8 @@
       "en": "/en/resources/tools/spendesk",
       "es": "/es/recursos/herramientas/spendesk"
     },
-    "title": "Spendesk : analyse, prix et intégration",
-    "description": "Analyse documentaire de Spendesk : points forts, limites, intégrations et critères de choix pour PME et startups. Sources de tarification et questions à poser à l’éditeur.",
+    "title": "Avis Spendesk 2026 : tarifs, points forts et limites",
+    "description": "Avis Spendesk par un DAF : tarifs au 28 novembre 2026 (abonnement fixe + frais variables, sur devis), points forts, limites, intégrations et alternatives pour PME et startups.",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
@@ -1661,8 +1661,8 @@
       "en": "/en/resources/tools/upflow",
       "es": "/es/recursos/herramientas/upflow"
     },
-    "title": "Upflow : analyse, prix et intégration",
-    "description": "Analyse documentaire de Upflow : points forts, limites, intégrations et critères de choix pour PME et startups. Sources de tarification et questions à poser à l’éditeur.",
+    "title": "Avis Upflow 2026 : tarifs, points forts et limites",
+    "description": "Avis Upflow par un DAF : tarifs au 28 novembre 2026 (sur devis ; offre Discover gratuite), points forts, limites, intégrations et alternatives pour PME et startups.",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true

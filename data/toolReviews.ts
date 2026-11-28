@@ -1,3 +1,4 @@
+import { TOOL_SEO_TITLES } from './toolPublicPrices';
 import pennylaneExperience from './pennylaneExperience.json';
 /** Editorial decision criteria, not undocumented hands-on tests or ratings. */
 export interface ToolReview {
@@ -159,5 +160,5 @@ export const PENNYLANE_EXPERIENCE = {
 };
 
 export function getToolReviewTitle(tool: { slug: string; name: string }) {
-  return tool.slug === 'pennylane' ? pennylaneExperience.fr.title : `${tool.name} : analyse, prix et intégration`;
+  return TOOL_SEO_TITLES[tool.slug] ?? (tool.slug === 'pennylane' ? pennylaneExperience.fr.title : `${tool.name} : analyse, prix et intégration`);
 }
