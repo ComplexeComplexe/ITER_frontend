@@ -11,12 +11,17 @@ import { getToolDirectory, TOOL_CATEGORY_LABELS } from '@/data/toolDirectory';
 import { TOOL_HUB_COPY } from '@/lib/content/tool-hub';
 import { getToolsContent } from '@/lib/content/tools';
 import { tools } from '@/data/tools';
+import { TOOL_PRICING } from '@/data/toolPricing';
+import { PUBLIC_PRICE_UI } from '@/data/toolPublicPrices';
+import { editorialText } from '@/lib/content/editorial-text';
 import type { Locale } from '@/lib/i18n';
 import type { CmsNavItem } from '@/lib/static-content';
 
 export interface HubPageProps { locale: Locale; cmsNavigation?: CmsNavItem[]; }
 export default function HubPage({ locale, cmsNavigation }: HubPageProps) {
   const t = TOOL_HUB_COPY[locale];
+  /** French source strings; the legacy native-locale route translates them here. */
+  const tx = (text: string) => locale === 'fr' ? text : editorialText(text, locale);
   const labels = getToolsContent(locale);
   const directory = getToolDirectory(locale);
   const path = { fr: '/ressources/outils', en: '/en/resources/tools', es: '/es/recursos/herramientas' }[locale];
@@ -29,6 +34,7 @@ export default function HubPage({ locale, cmsNavigation }: HubPageProps) {
     </div></section>
     <section className="site-section bg-iter-dark text-white py-12"><div className="container grid md:grid-cols-[180px_1fr] gap-8 items-center"><div className="bg-white rounded-2xl p-6"><Image src={pennylane.logo} alt="Logo Pennylane" width={160} height={60} className="w-full h-14 object-contain" sizes="160px" /></div><div><h2 className="text-2xl font-heading font-bold mb-4">{t.field}</h2><p className="site-copy text-white/80 max-w-3xl leading-relaxed">{t.fieldText}</p><div className="flex flex-wrap gap-5 mt-5"><Link href="/ressources/outils/pennylane" className="underline text-white font-semibold">{t.fieldLink}{t.french && ` (${t.french})`}</Link><Link href={t.profile} className="underline text-white/80">{t.profileLabel}</Link></div></div></div></section>
     <section id="explorer" className="site-section bg-muted/20 py-16 scroll-mt-28"><div className="container"><h2 className="text-3xl font-heading font-bold mb-4">{t.directory}</h2><p className="text-muted-foreground max-w-3xl mb-8">{t.directoryIntro}</p><ToolsExplorer tools={directory} categories={TOOL_CATEGORY_LABELS[locale]} locale={locale} /><p className="mt-6 text-sm"><Link href="/ressources/outils/malibou" className="text-iter-violet underline">{locale === 'fr' ? 'Également disponible : la fiche malibou, paie accompagnée' : locale === 'en' ? 'Also available: malibou, supported payroll (French guide)' : 'También disponible: malibou, nómina con gestor dedicado (ficha en francés)'}</Link></p></div></section>
+    <section id="prix-publics" className="site-section py-16 scroll-mt-28"><div className="container max-w-5xl"><h2 className="text-3xl font-heading font-bold mb-4">{tx(PUBLIC_PRICE_UI.hub_h2)}</h2><p className="text-muted-foreground max-w-3xl mb-6">{tx(PUBLIC_PRICE_UI.hub_intro)}</p><div className="prose-table-wrapper overflow-x-auto rounded-2xl border border-border"><table className="min-w-[32rem] w-full text-sm text-left"><caption className="text-left p-4 font-medium">{tx(PUBLIC_PRICE_UI.hub_caption)}</caption><thead className="bg-muted/30"><tr><th scope="col" className="px-4 py-3">{tx(PUBLIC_PRICE_UI.hub_tool)}</th><th scope="col" className="px-4 py-3">{tx(PUBLIC_PRICE_UI.hub_cat)}</th><th scope="col" className="px-4 py-3">{tx(PUBLIC_PRICE_UI.hub_price)}</th></tr></thead><tbody>{tools.map(tool => <tr key={tool.slug} className="border-t border-border"><th scope="row" className="px-4 py-3 font-semibold"><Link href={`/ressources/outils/${tool.slug}`} className="text-iter-violet underline">{tool.name}</Link></th><td className="px-4 py-3">{TOOL_CATEGORY_LABELS[locale][tool.category]}</td><td className="px-4 py-3">{tx(TOOL_PRICING[tool.slug].label)}</td></tr>)}</tbody></table></div></div></section>
     <section id="recommandation-stade" className="site-section py-16 scroll-mt-28"><div className="container"><h2 className="text-3xl font-heading font-bold mb-4">{t.maturity}</h2><p className="text-muted-foreground max-w-3xl mb-8">{t.maturityIntro}</p><div className="grid md:grid-cols-3 gap-5">{t.stages.map((stage, index) => <article id={['seed', 'series-a-b', 'scale-up'][index]} key={stage[0]} className="site-card border border-border rounded-2xl p-6 scroll-mt-28"><p className="text-xs text-iter-violet font-semibold uppercase tracking-wide mb-3">{stage[0]}</p><h3 className="font-heading text-xl font-bold mb-4">{stage[1]}</h3><p className="text-sm text-muted-foreground leading-relaxed">{stage[2]}</p><p className="mt-5 pt-5 border-t border-border text-sm"><strong>{t.signal} : </strong>{stage[3]}</p></article>)}</div></div></section>
     <div className="container"><InvoiceResourceCard locale={locale} /></div>
     <FinanceStackSection locale={locale} />

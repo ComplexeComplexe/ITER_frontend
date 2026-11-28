@@ -1,3 +1,4 @@
+import { TOOL_SEO_DESCRIPTIONS } from '@/data/toolPublicPrices';
 import { PEOPLE, personId } from "@/lib/company-facts";
 import { getToolReviewTitle } from '@/data/toolReviews';
 import { editorialPersonId } from "@/lib/content/finance-expert";
@@ -47,7 +48,7 @@ export function generateToolArticleSchema(tool: Tool) {
     '@id': `${url}#article`,
     url,
     headline: getToolReviewTitle(tool),
-    description: `Points forts : ${tool.forWho.join(', ')}. Points de vigilance : ${tool.notForWho.join(', ')}.`,
+    description: TOOL_SEO_DESCRIPTIONS[tool.slug] ?? `Points forts : ${tool.forWho.join(', ')}. Points de vigilance : ${tool.notForWho.join(', ')}.`,
     inLanguage: 'fr-FR',
     about: {
       '@type': 'SoftwareApplication',
