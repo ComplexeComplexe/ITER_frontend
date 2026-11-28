@@ -70,17 +70,27 @@
   },
   "chatgpt-finance": {
     "label": "ChatGPT para finanzas",
-    "title": "ChatGPT para finanzas: ejemplos, prompts y controles",
-    "description": "Tres ejercicios para finanzas: comentario de desviaciones, solicitud de documentos y preparación del consejo. Prompts, respuestas esperadas y confidencialidad.",
-    "dek": "ChatGPT puede ayudar a una dirección financiera a comentar un presupuesto, preparar solicitudes de documentos y analizar archivos con herramientas de cálculo. La fiabilidad depende de los datos, las verificaciones y el contexto: una respuesta fluida no demuestra que una cifra sea correcta.",
+    "title": "ChatGPT para finanzas: prompts, Excel y planes 2026 para un equipo financiero",
+    "description": "Prompts probados para comentar una desviación, reclamar un documento y preparar un consejo, ChatGPT en Excel y planes Business a 28 de noviembre de 2026.",
+    "dek": "ChatGPT puede ayudar a una dirección financiera a comentar un presupuesto, preparar una solicitud de documentos, analizar un archivo y trabajar en Excel. Esta guía presenta los planes disponibles a 28 de noviembre de 2026 y ejercicios con datos ficticios. Una respuesta fluida no demuestra que una cifra sea correcta: cada resultado debe comprobarse.",
     "published": "2026-09-01",
     "image": "/images/blog/tableau-de-bord-financier-startup-12-kpis.webp",
     "summary": [
-      "Los ejemplos son didácticos y utilizan datos ficticios.",
-      "Pida los pasos del cálculo y verifica los resultados en su herramienta de referencia.",
+      "A 28 de noviembre de 2026, ChatGPT Business cuesta 20 $ por usuario y mes con facturación anual; ChatGPT para Excel está en beta.",
+      "Pida los pasos del cálculo y verifique los resultados en su herramienta de referencia.",
       "Elija un entorno autorizado antes de transferir datos de la empresa."
     ],
     "sections": [
+      {
+        "id": "offres",
+        "title": "¿Qué planes de ChatGPT para un equipo financiero en 2026?",
+        "html": "<div class=\"prose-table-wrapper\"><table class=\"min-w-[32rem]\"><caption>Planes de ChatGPT útiles para un equipo financiero, a 28 de noviembre de 2026</caption><thead><tr><th scope=\"col\">Plan</th><th scope=\"col\">Para quién</th><th scope=\"col\">Aporte para finanzas</th><th scope=\"col\">Precio público</th></tr></thead><tbody><tr><th scope=\"row\">ChatGPT Plus</th><td>Uso individual</td><td>Análisis de archivos y ChatGPT para Excel en beta</td><td>20 $ al mes</td></tr><tr><th scope=\"row\">ChatGPT Business</th><td>Equipos de pymes</td><td>Espacio compartido, conectores de Google Drive, Slack y Notion, ChatGPT para Excel en beta</td><td>20 $ por usuario/mes anual, 25 $ mensual</td></tr><tr><th scope=\"row\">ChatGPT Enterprise</th><td>Grandes organizaciones</td><td>SSO SAML, aprovisionamiento SCIM, controles de acceso por rol</td><td>Bajo presupuesto</td></tr><tr><th scope=\"row\">ChatGPT for Financial Services</th><td>Entidades financieras que cumplan los requisitos</td><td>Datos integrados de Daloopa, PitchBook, LSEG News y Crunchbase; plantillas de Excel, Word y PowerPoint de la empresa</td><td>Bajo presupuesto</td></tr></tbody></table></div><p>Fuentes: <a href=\"https://chatgpt.com/fr-FR/pricing/\">precios de ChatGPT</a> y <a href=\"https://openai.com/fr-FR/index/introducing-chatgpt-financial-services/\">anuncio de ChatGPT for Financial Services del 10 de septiembre de 2026</a>. Este último plan se dirige a la banca de inversión y al análisis bursátil, no a la dirección financiera de una pyme.</p><p>La <a href=\"https://help.openai.com/fr-fr/articles/20001222-finances-in-chatgpt\">función Finanzas de ChatGPT</a>, que conecta cuentas bancarias personales, está limitada a Estados Unidos y a los planes individuales: no se aplica a las finanzas de empresa. Para comparar ChatGPT con Claude, Copilot y Gemini, consulte nuestra <a href=\"/ressources/ia-finance/outils\">comparativa de herramientas de IA para finanzas</a>.</p>"
+      },
+      {
+        "id": "excel",
+        "title": "¿Cómo usar ChatGPT en Excel para finanzas?",
+        "html": "<p><a href=\"https://chatgpt.com/fr-FR/apps/spreadsheets/\">ChatGPT para Excel y Google Sheets</a> está disponible en beta en los planes Business, Enterprise, Plus y Pro. Crea hojas de cálculo, analiza varias pestañas, añade y modifica fórmulas y actualiza las hojas en tiempo real. En un modelo financiero, esto exige una rutina de control:</p><ol><li>Trabaje sobre una copia del libro, nunca sobre la versión de referencia.</li><li>Pida la lista de celdas modificadas y de fórmulas añadidas.</li><li>Compruebe signos, divisas y filas excluidas de las sumas.</li><li>Recalcule los totales de control: tesorería al cierre, total del balance, resultado.</li></ol><p>Para la misma tarea con otro asistente, vea nuestra <a href=\"/ressources/ia-finance/claude-finance\">guía de Claude para finanzas</a>.</p>"
+      },
       {
         "id": "cas-usage",
         "title": "¿Cómo comentar una desviación presupuesto/real?",
@@ -119,9 +129,21 @@
       {
         "question": "¿Estos prompts describen encargos de Iter Advisors?",
         "answer": "No. Los ejercicios utilizan datos ficticios. Los casos públicos se atribuyen a sus editores y se separan de los encargos documentados de Iter."
+      },
+      {
+        "question": "¿ChatGPT funciona en Excel?",
+        "answer": "Sí. A 28 de noviembre de 2026, ChatGPT para Excel y Google Sheets está en beta en los planes Business, Enterprise, Plus y Pro. Trabaje sobre una copia del libro y recalcule los totales de control antes de compartir nada."
+      },
+      {
+        "question": "¿Cuánto cuesta ChatGPT para un equipo financiero?",
+        "answer": "A 28 de noviembre de 2026, ChatGPT Business cuesta 20 $ por usuario y mes con facturación anual, o 25 $ mensual, es decir, unos 100 $ al mes para cinco personas con facturación anual. ChatGPT Enterprise y ChatGPT for Financial Services son bajo presupuesto."
       }
     ],
     "sources": [
+      "openaiPricing",
+      "openaiSpreadsheets",
+      "openaiFinancialServices",
+      "openaiFinancesHelp",
       "dataAnalysis",
       "openaiData",
       "armanino"
@@ -130,7 +152,9 @@
       "llm-finance",
       "retours-experience"
     ],
-    "metaTitle": "ChatGPT para finanzas: ejemplos, prompts y controles"
+    "metaTitle": "ChatGPT para finanzas: prompts, Excel y precios 2026",
+    "updated": "2026-11-28",
+    "updateNote": "Actualizado el 28 de noviembre de 2026: planes de ChatGPT para finanzas, ChatGPT en Excel y precios públicos verificados en las páginas de OpenAI."
   },
   "llm-finance": {
     "label": "Elegir un LLM para finanzas",
@@ -290,7 +314,8 @@
       "automatiser-reporting-financier",
       "llm-finance"
     ],
-    "updated": "2026-11-28"
+    "updated": "2026-11-28",
+    "updateNote": "Actualizado el 28 de noviembre de 2026: comparativa de asistentes de IA y precios públicos verificados en las páginas de los proveedores."
   },
   "feuille-de-route-90-jours": {
     "label": "Hoja de ruta de 90 días",

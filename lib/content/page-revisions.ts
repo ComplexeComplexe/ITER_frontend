@@ -221,7 +221,7 @@ export const PAGE_REVISIONS: Record<string, string> = {
   "/daf-externalise/metier": "2026-10-02",
   "/ressources/glossaire/fractional-cfo": "2026-10-02",
   "/ressources/ia-finance/automatiser-reporting-financier": "2026-09-30",
-  "/ressources/ia-finance/chatgpt-finance": "2026-09-30",
+  "/ressources/ia-finance/chatgpt-finance": "2026-11-28",
   "/ressources/ia-finance/outils": "2026-11-28",
   "/ressources/ia-finance/claude-finance": "2026-11-28",
   "/ressources/ia-finance/agents-ia-finance": "2026-11-28",
