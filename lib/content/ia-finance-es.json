@@ -158,17 +158,22 @@
   },
   "llm-finance": {
     "label": "Elegir un LLM para finanzas",
-    "title": "LLM en finanzas: comparar ChatGPT, Claude y Gemini",
-    "description": "Elija un LLM para finanzas: pruebas, fuentes, cálculos, confidencialidad e integración. Un protocolo comparativo sin clasificación artificial.",
-    "dek": "El LLM adecuado para un equipo financiero es el que supera una prueba de negocio reproducible en un entorno autorizado. Compare la calidad de las respuestas, la trazabilidad de las cifras y el tiempo de corrección con los mismos documentos y las mismas instrucciones.",
+    "title": "LLM en finanzas: ChatGPT, Claude, Gemini, Copilot o Mistral",
+    "description": "ChatGPT, Claude, Gemini, Copilot o Mistral: qué LLM elegir para un equipo financiero según sus herramientas, sus datos y los precios a 28 de noviembre de 2026.",
+    "dek": "El LLM adecuado para un equipo financiero depende de su entorno (Microsoft 365 o Google Workspace), de los datos que se tratan y del tiempo de verificación. Esta guía compara cinco asistentes con criterios financieros, con los precios públicos consultados el 28 de noviembre de 2026, y propone un protocolo de prueba para aplicar a sus propios expedientes.",
     "published": "2026-09-01",
     "image": "/images/blog/tableau-de-bord-financier-startup-12-kpis.webp",
     "summary": [
-      "Evalúa por separado el modelo, la aplicación que lo aloja y sus conectores.",
-      "Compare respuestas sobre un mismo expediente, con solución preparada antes de la prueba.",
+      "En Microsoft 365, pruebe primero Copilot; en Google Workspace, Gemini; para analizar documentos y modelos, compare ChatGPT y Claude sobre el mismo expediente.",
+      "A 28 de noviembre de 2026, los planes de equipo van de 13,60 € por usuario y mes (Google Workspace con Gemini) a 29,99 € con IVA (Mistral Team), sin contar el tiempo de revisión.",
       "Conserve la versión de la herramienta y los ajustes: las ofertas evolucionan."
     ],
     "sections": [
+      {
+        "id": "choix",
+        "title": "ChatGPT, Claude, Gemini, Copilot o Mistral: ¿cuál elegir para finanzas?",
+        "html": "<div class=\"prose-table-wrapper\"><table class=\"min-w-[32rem]\"><caption>Cinco asistentes para un equipo financiero, a 28 de noviembre de 2026</caption><thead><tr><th scope=\"col\">Asistente</th><th scope=\"col\">Pruébelo primero si</th><th scope=\"col\">Ventaja documentada para finanzas</th><th scope=\"col\">Plan de equipo y precio público</th></tr></thead><tbody><tr><th scope=\"row\">ChatGPT</th><td>Su equipo analiza sobre todo exportaciones y hojas de cálculo</td><td>Análisis de archivos con código; ChatGPT para Excel y Google Sheets en beta</td><td>Business: 20 $ por usuario/mes con facturación anual</td></tr><tr><th scope=\"row\">Claude</th><td>Trabaja con expedientes largos y modelos en Excel</td><td>Claude en Excel, anunciado el 5 de mayo de 2026, con control de fórmulas entre libros vinculados</td><td>Team: 18 € por usuario/mes con facturación anual</td></tr><tr><th scope=\"row\">Microsoft 365 Copilot</th><td>La empresa ya utiliza Microsoft 365</td><td>Integrado en las aplicaciones de Microsoft 365, incluido Excel</td><td>Copilot Business: 18,20 € sin IVA por usuario/mes, además de Microsoft 365</td></tr><tr><th scope=\"row\">Gemini</th><td>La empresa utiliza Google Workspace</td><td>Incluido en los planes de Google Workspace según el nivel</td><td>Business Standard: 13,60 € por usuario/mes, Gemini incluido</td></tr><tr><th scope=\"row\">Mistral</th><td>Prefiere un proveedor francés</td><td>Entrenamiento con sus datos desactivable; más de 100 conectores anunciados</td><td>Team: 29,99 € con IVA por usuario/mes, a partir de dos usuarios</td></tr></tbody></table></div><p>Fuentes: <a href=\"https://chatgpt.com/fr-FR/pricing/\">precios de ChatGPT</a>, <a href=\"https://claude.com/fr/pricing\">precios de Claude</a>, <a href=\"https://www.microsoft.com/fr-fr/copilot/solutions/business\">planes de Copilot para pymes</a>, <a href=\"https://workspace.google.com/intl/fr/pricing\">precios de Google Workspace</a>, <a href=\"https://mistral.ai/fr/pricing\">precios de Mistral</a> y <a href=\"https://www.anthropic.com/news/finance-agents\">anuncio de Anthropic del 5 de mayo de 2026</a>. Esta tabla orienta la primera prueba; no clasifica la calidad de los modelos ni se basa en un benchmark realizado por Iter.</p><p>¿ChatGPT o Claude? Para un equipo financiero, la pregunta se resuelve con un expediente real: misma exportación, misma instrucción, misma solución. Mida los errores en las cifras, las referencias imposibles de localizar y los minutos de corrección con la tabla siguiente. Las condiciones de cada plan figuran en nuestra <a href=\"/ressources/ia-finance/outils\">comparativa de herramientas de IA para finanzas</a>.</p>"
+      },
       {
         "id": "comparatif",
         "title": "¿Qué criterios comparar entre asistentes?",
@@ -177,7 +182,7 @@
       {
         "id": "font-bien",
         "title": "¿Cómo organizar una prueba comparativa útil?",
-        "html": "<ol><li>Prepara un expediente autorizado: tabla de desviaciones, procedimiento de cierre y documentación.</li><li>Escribe una solución con cifras esperadas, fuentes y preguntas sin respuesta.</li><li>Envía las mismas instrucciones a cada herramienta y conserva respuestas completas.</li><li>Registra errores, referencias inventadas, omisiones y minutos de corrección.</li><li>Repite los casos sensibles: una sola respuesta correcta no demuestra fiabilidad.</li></ol><p>Un resultado exacto sin referencia verificable no basta para una nota de auditoría. Descarta un entorno si necesita permisos excesivos para realizar la prueba. Los <a href=\"/ressources/ia-finance/chatgpt-finance\">ejercicios de la guía ChatGPT</a> ofrecen un punto de partida reproducible.</p>"
+        "html": "<ol><li>Prepare un expediente autorizado: tabla de desviaciones, procedimiento de cierre y documentación.</li><li>Escriba una solución con cifras esperadas, fuentes y preguntas sin respuesta.</li><li>Envíe las mismas instrucciones a cada herramienta y conserve respuestas completas.</li><li>Registre errores, referencias inventadas, omisiones y minutos de corrección.</li><li>Repita los casos sensibles: una sola respuesta correcta no demuestra fiabilidad.</li></ol><p>Un resultado exacto sin referencia verificable no basta para una nota de auditoría. Descarte un entorno si necesita permisos excesivos para realizar la prueba. Los <a href=\"/ressources/ia-finance/chatgpt-finance\">ejercicios de la guía ChatGPT</a> ofrecen un punto de partida reproducible.</p>"
       },
       {
         "id": "cas",
@@ -187,12 +192,17 @@
       {
         "id": "jamais",
         "title": "¿Qué decisiones debe validar un responsable?",
-        "html": "<p>Las hipótesis presupuestarias, provisiones, aprobación de pagos y comunicación a inversores comprometen a la empresa. El asistente puede preparar una propuesta; conserva un responsable identificado y una pista de control.</p><p>Para una <a href=\"/ressources/blog/checklist-due-diligence-levee-de-fonds\">due diligence financiera</a>, utiliza el modelo para detectar documentos ausentes o preparar preguntas. Que el modelo no señale un riesgo no demuestra su ausencia. La revisión final también cubre lo que no se ha facilitado.</p>"
+        "html": "<p>Las hipótesis presupuestarias, provisiones, aprobación de pagos y comunicación a inversores comprometen a la empresa. El asistente puede preparar una propuesta; conserva un responsable identificado y una pista de control.</p><p>Para una <a href=\"/ressources/blog/checklist-due-diligence-levee-de-fonds\">due diligence financiera</a>, utilice el modelo para detectar documentos ausentes o preparar preguntas. Que el modelo no señale un riesgo no demuestra su ausencia. La revisión final también cubre lo que no se ha facilitado.</p>"
+      },
+      {
+        "id": "mistral",
+        "title": "¿Hace falta un LLM europeo como Mistral para finanzas?",
+        "html": "<p>Mistral AI es un proveedor francés. Su <a href=\"https://mistral.ai/fr/pricing\">página de precios</a>, consultada el 28 de noviembre de 2026, presenta el asistente Mistral Vibe en cuatro planes: Gratuito, Pro a 17,99 € con IVA al mes, Team a 29,99 € con IVA por usuario y mes, es decir, 60 € con IVA al mes para dos usuarios, y Enterprise bajo presupuesto. Indica que el entrenamiento de los modelos con sus datos puede desactivarse. Entre las funciones Team y Enterprise figuran despliegues personalizados: autoalojamiento, nube privada o instalación local.</p><p>La nacionalidad del proveedor no resuelve, por sí sola, la cuestión de los datos. La página de precios no indica dónde se alojan: pídalo por escrito, como a cualquier proveedor, junto con el acuerdo de tratamiento de datos, el plazo de conservación y el ajuste de entrenamiento. Pruebe después Mistral sobre el mismo expediente que los demás asistentes: una preferencia de soberanía no sustituye el control de calidad.</p>"
       },
       {
         "id": "confidentialite",
         "title": "¿Qué verificar antes de conectar datos financieros?",
-        "html": "<p>Documenta quién puede leer qué, qué acciones son posibles, dónde se conservan los datos y cómo retirar accesos. Lea los compromisos de <a href=\"https://openai.com/business-data/\">OpenAI para datos profesionales</a> y la política de <a href=\"https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training\">Anthropic sobre entrenamiento</a> para la oferta realmente elegida. No traslades una condición de un producto a otro.</p><p>En el piloto, prioriza solo lectura y limita la carpeta accesible. Un <a href=\"/daf-externalise\">CFO externo</a> puede definir la necesidad con IT y los responsables de datos. La <a href=\"/ressources/ia-finance/feuille-de-route-90-jours\">hoja de ruta</a> vincula la selección con el despliegue.</p>"
+        "html": "<p>Documente quién puede leer qué, qué acciones son posibles, dónde se conservan los datos y cómo retirar accesos. Lea los compromisos de <a href=\"https://openai.com/business-data/\">OpenAI para datos profesionales</a> y la política de <a href=\"https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training\">Anthropic sobre entrenamiento</a> para la oferta realmente elegida. No traslade una condición de un producto a otro.</p><p>En el piloto, priorice solo lectura y limite la carpeta accesible. Un <a href=\"/daf-externalise\">CFO externo</a> puede definir la necesidad con IT y los responsables de datos. La <a href=\"/ressources/ia-finance/feuille-de-route-90-jours\">hoja de ruta</a> vincula la selección con el despliegue.</p>"
       }
     ],
     "faq": [
@@ -207,9 +217,24 @@
       {
         "question": "¿Cómo medir la calidad de un resumen financiero?",
         "answer": "Compáralo con una solución: cifras exactas, fuentes localizables, ausencia de causas inventadas, puntos materiales cubiertos y tiempo de corrección. Prueba también la información ausente del expediente."
+      },
+      {
+        "question": "¿ChatGPT o Claude: cuál elegir para finanzas?",
+        "answer": "Ninguno de los dos gana en todas las tareas. ChatGPT documenta el análisis de archivos con código y una integración con Excel en beta; Anthropic anunció Claude en Excel el 5 de mayo de 2026. Pruebe ambos sobre el mismo expediente, con una solución preparada de antemano, y quédese con el que requiera menos corrección."
+      },
+      {
+        "question": "¿Mistral es adecuado para un equipo financiero?",
+        "answer": "Mistral AI, proveedor francés, ofrece un plan Team a 29,99 € con IVA por usuario y mes a 28 de noviembre de 2026, a partir de dos usuarios. Su página de precios indica que el entrenamiento con sus datos puede desactivarse, sin precisar dónde se alojan: compruebe este punto en el contrato y pruebe después Mistral sobre el mismo expediente que los demás asistentes."
       }
     ],
     "sources": [
+      "openaiPricing",
+      "claudePricing",
+      "copilotBusiness",
+      "workspacePricing",
+      "mistralPricing",
+      "anthropicFinanceAgents",
+      "openaiSpreadsheets",
       "dataAnalysis",
       "hebbia",
       "googleBi",
@@ -220,7 +245,9 @@
       "chatgpt-finance",
       "outils"
     ],
-    "metaTitle": "LLM para finanzas: ChatGPT, Claude y Gemini"
+    "metaTitle": "ChatGPT, Claude o Gemini: ¿qué LLM elegir para finanzas?",
+    "updated": "2026-11-28",
+    "updateNote": "Actualizado el 28 de noviembre de 2026: comparativa de ChatGPT, Claude, Gemini, Copilot y Mistral para finanzas, con precios públicos verificados en las páginas de los proveedores."
   },
   "outils": {
     "label": "Herramientas de IA para finanzas",

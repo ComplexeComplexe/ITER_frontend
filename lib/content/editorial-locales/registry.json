@@ -1313,8 +1313,8 @@
       "en": "/en/resources/ai-finance/llms-finance",
       "es": "/es/recursos/ia-finanzas/llm-finanzas"
     },
-    "title": "LLM en finance : comparer ChatGPT, Claude et Gemini",
-    "description": "Choisir un LLM pour la finance : grille de test, sources, calculs, confidentialité et intégration. Un protocole de comparaison sans classement artificiel.",
+    "title": "ChatGPT, Claude ou Gemini : quel LLM pour la finance ?",
+    "description": "ChatGPT, Claude, Gemini, Copilot ou Mistral : quel LLM choisir pour une équipe finance selon vos outils, vos données et les prix au 28 novembre 2026.",
     "noindex": false,
     "source": "/ressources/ia-finance/llm-finance",
     "sharedEditorial": false
