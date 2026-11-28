@@ -415,17 +415,22 @@
   },
   "retours-experience": {
     "label": "Casos reales y experiencias",
-    "title": "IA en finanzas: casos reales, resultados publicados y límites",
-    "description": "U.S. Venture, Armanino y Hebbia: tres casos de IA documentados y su alcance para pymes. Opti Digital, encargo financiero de Iter, se presenta aparte.",
-    "dek": "Tres casos públicos muestran usos concretos de IA en finanzas: conciliaciones, solicitudes de documentos y análisis documental. Indicamos quién publica el resultado, qué se mide y qué puede probar una pyme. No se presentan como clientes de Iter Advisors.",
+    "title": "IA en finanzas: 6 casos de uso reales, resultados y límites",
+    "description": "U.S. Venture, Armanino, Hebbia, Citadel, Hg y un encargo de Iter: seis casos de uso de la IA en finanzas, con lo que se mide, se estima o no se cifra.",
+    "dek": "Seis casos publicados muestran usos concretos de la IA en finanzas: conciliaciones, solicitudes de documentos, análisis documental, modelización en Excel y estructuración del reporting. Para cada uno indicamos quién publica el resultado, si está medido, estimado o ausente, y qué puede probar una pyme. Solo Opti Digital es cliente de Iter Advisors.",
     "published": "2026-09-05",
     "image": "/images/blog/tableau-de-bord-financier-startup-12-kpis.webp",
     "summary": [
-      "Los resultados de casos de proveedores no son auditorías independientes ni promesas de beneficio.",
+      "Los resultados publicados por los proveedores no son auditorías independientes ni promesas: de seis casos, solo una cifra de ahorro procede de un testimonio de cliente sobre una tarea financiera concreta.",
       "Las aplicaciones propuestas para pymes son nuestra interpretación y deben probarse localmente.",
       "El caso Iter Opti Digital documenta estructuración financiera sin atribuir beneficios a la IA."
     ],
     "sections": [
+      {
+        "id": "synthese",
+        "title": "¿Qué casos de uso de la IA en finanzas están documentados?",
+        "html": "<div class=\"prose-table-wrapper\"><table class=\"min-w-[32rem]\"><caption>Seis casos de uso de la IA en finanzas, revisados el 28 de noviembre de 2026</caption><thead><tr><th scope=\"col\">Empresa</th><th scope=\"col\">Tarea financiera</th><th scope=\"col\">Resultado publicado</th><th scope=\"col\">Naturaleza de la cifra</th></tr></thead><tbody><tr><th scope=\"row\">U.S. Venture</th><td>Conciliación de tarjetas y extractos bancarios con Copilot for Finance</td><td>Más de 30 horas ahorradas al mes; 80 % menos de tiempo en las conciliaciones de US Bank</td><td>Relato de Microsoft y testimonio de cliente tras tres meses</td></tr><tr><th scope=\"row\">Armanino</th><td>Notas de rechazo de documentos de auditoría redactadas con Claude</td><td>65 % menos de tiempo de redacción y 60 % menos de aclaraciones posteriores</td><td>Estimado o esperado, sin método de medición</td></tr><tr><th scope=\"row\">Hebbia</th><td>Análisis simultáneo de cientos de documentos financieros y jurídicos</td><td>95 % de reducción de tiempo en el encabezado, hasta un 85 % en tiempos de respuesta en el texto</td><td>Indicadores técnicos ligados a la caché, no productividad financiera</td></tr><tr><th scope=\"row\">Citadel</th><td>Construcción y actualización de modelos de cobertura en Excel con Claude</td><td>Ninguna cifra publicada</td><td>Testimonio de cliente</td></tr><tr><th scope=\"row\">Hg</th><td>Due diligence y modelización financiera con Claude en Excel</td><td>Ninguna cifra publicada</td><td>Testimonio de cliente</td></tr><tr><th scope=\"row\">Opti Digital, encargo de Iter</th><td>Migración de ERP, reporting mensual y procedimientos de cierre</td><td>Ningún beneficio atribuido a la IA</td><td>Caso de cliente de Iter Advisors</td></tr></tbody></table></div><p>Fuentes: <a href=\"https://www.microsoft.com/en/customers/story/20600-us-venture-microsoft-365-copilot-for-finance\">caso de Microsoft del 28 de enero de 2025</a>, <a href=\"https://claude.com/customers/armanino\">caso Armanino</a>, <a href=\"https://claude.com/customers/hebbia\">caso Hebbia</a>, <a href=\"https://www.anthropic.com/news/finance-agents\">anuncio de Anthropic del 5 de mayo de 2026</a> para Citadel y Hg, y la <a href=\"/ressources/cas-clients/opti-digital-structuration-financement\">ficha de Opti Digital</a>. Salvo Opti Digital, estas empresas no son clientes de Iter Advisors.</p><p>Ninguno de estos casos ofrece el retorno de la inversión completo de una dirección financiera. Para los flujos de trabajo que Iter utiliza en sus encargos, con su estado y el control previsto, consulte nuestra <a href=\"/ressources/ia-finance/agents-ia-finance\">guía de agentes de IA en la dirección financiera</a>.</p>"
+      },
       {
         "id": "us-venture",
         "title": "U.S. Venture: conciliar tarjetas y extractos bancarios",
@@ -442,40 +447,57 @@
         "html": "<p><strong>Caso publicado:</strong> <a href=\"https://claude.com/customers/hebbia\">Anthropic describe el uso de Claude en Hebbia</a>, plataforma que trata documentos complejos para profesionales financieros y jurídicos.</p><p><strong>Alcance:</strong> el modelo está integrado en una plataforma documental. Las cifras de la cabecera y del cuerpo del caso difieren y se refieren a caché y tiempos técnicos; no inferimos ningún porcentaje de productividad financiera.</p><p><strong>Aplicación propuesta para una pyme:</strong> construir una matriz de pregunta, respuesta, archivo, pasaje justificativo y validación. Empezar con una data room reducida y permisos limitados. Nuestra <a href=\"/ressources/ia-finance/llm-finance\">tabla de pruebas de LLM</a> explica cómo verificar referencias y omisiones.</p>"
       },
       {
+        "id": "modelisation",
+        "title": "Modelización financiera con IA: ¿qué muestran los casos publicados?",
+        "html": "<p>El 5 de mayo de 2026, <a href=\"https://www.anthropic.com/news/finance-agents\">Anthropic presentó Claude en Excel</a> con dos testimonios: Citadel, cuyos analistas construyen y actualizan modelos de cobertura, y Hg, que lo utiliza para due diligence y modelización financiera. Ninguno publica un ahorro cifrado. <a href=\"https://chatgpt.com/fr-FR/apps/spreadsheets/\">ChatGPT para Excel y Google Sheets</a> está, por su parte, en beta en los planes Business, Enterprise, Plus y Pro.</p><p>Estos testimonios proceden de la inversión, no de la dirección financiera de una pyme. Para trasladarlos, parta de una copia de un modelo existente, por ejemplo un presupuesto o una previsión de tesorería a 13 semanas. Pida la lista de celdas modificadas, recalcule los totales de control y haga validar las hipótesis por su responsable. Nuestras guías <a href=\"/ressources/ia-finance/claude-finance\">Claude para finanzas</a> y <a href=\"/ressources/ia-finance/chatgpt-finance#excel\">ChatGPT en Excel</a> detallan estos controles.</p>"
+      },
+      {
         "id": "opti-digital",
         "title": "Opti Digital: los fundamentos financieros de un encargo de Iter",
-        "html": "<p>El <a href=\"/ressources/cas-clients/opti-digital-structuration-financement\">encargo de Iter Advisors en Opti Digital</a> documenta la migración del ERP, el reporting mensual, los procedimientos de cierre y el apoyo financiero. El testimonio de la CEO describía cinco años de colaboración al publicarse el 12 de noviembre de 2025.</p><p>El caso muestra la organización previa a la automatización. No acredita uso de un modelo IA ni una productividad atribuible a la IA. La ficha enlaza al testimonio público y precisa los límites de los resultados disponibles.</p><p>Consulta también el <a href=\"/ressources/cas-clients/seasonly-marge-par-canal-bfr\">control de margen por canal de Seasonly</a> para definir los indicadores antes de elegir una tecnología.</p>"
+        "html": "<p>El <a href=\"/ressources/cas-clients/opti-digital-structuration-financement\">encargo de Iter Advisors en Opti Digital</a> documenta la migración del ERP, el reporting mensual, los procedimientos de cierre y el apoyo financiero. El testimonio de la CEO describía cinco años de colaboración al publicarse el 12 de noviembre de 2025.</p><p>El caso muestra la organización previa a la automatización. No acredita uso de un modelo IA ni una productividad atribuible a la IA. La ficha enlaza al testimonio público y precisa los límites de los resultados disponibles.</p><p>Consulte también el <a href=\"/ressources/cas-clients/seasonly-marge-par-canal-bfr\">control de margen por canal de Seasonly</a> para definir los indicadores antes de elegir una tecnología.</p>"
       },
       {
         "id": "transposer",
         "title": "¿Cómo adaptar los casos sin copiar sus promesas?",
-        "html": "<div class=\"prose-table-wrapper\"><table class=\"min-w-[32rem]\"><caption>Elegir el primer piloto</caption><thead><tr><th scope=\"col\">Su problema</th><th scope=\"col\">Caso útil</th><th scope=\"col\">Medición local</th></tr></thead><tbody><tr><th scope=\"row\">Conciliaciones largas</th><td>U.S. Venture</td><td>Tiempo total y tasa de excepciones</td></tr><tr><th scope=\"row\">Solicitudes de documentos imprecisas</th><td>Armanino</td><td>Tiempo de redacción e intercambios</td></tr><tr><th scope=\"row\">Expedientes voluminosos</th><td>Hebbia</td><td>Exactitud de referencias y omisiones</td></tr><tr><th scope=\"row\">Datos dispersos</th><td>Opti Digital, estructuración financiera</td><td>Fiabilidad del reporting y procedimiento de cierre</td></tr></tbody></table></div><p>La <a href=\"/ressources/ia-finance/feuille-de-route-90-jours\">hoja de ruta de 90 días</a> transforma una idea en una prueba medible. Un <a href=\"/daf-externalise\">CFO externo</a> puede dirigir alcance y controles con sus equipos.</p>"
+        "html": "<div class=\"prose-table-wrapper\"><table class=\"min-w-[32rem]\"><caption>Elegir el primer piloto</caption><thead><tr><th scope=\"col\">Su problema</th><th scope=\"col\">Caso útil</th><th scope=\"col\">Medición local</th></tr></thead><tbody><tr><th scope=\"row\">Conciliaciones largas</th><td>U.S. Venture</td><td>Tiempo total y tasa de excepciones</td></tr><tr><th scope=\"row\">Solicitudes de documentos imprecisas</th><td>Armanino</td><td>Tiempo de redacción e intercambios</td></tr><tr><th scope=\"row\">Expedientes voluminosos</th><td>Hebbia</td><td>Exactitud de referencias y omisiones</td></tr><tr><th scope=\"row\">Modelos financieros en Excel</th><td>Citadel, Hg</td><td>Celdas modificadas y totales de control</td></tr><tr><th scope=\"row\">Datos dispersos</th><td>Opti Digital, estructuración financiera</td><td>Fiabilidad del reporting y procedimiento de cierre</td></tr></tbody></table></div><p>La <a href=\"/ressources/ia-finance/feuille-de-route-90-jours\">hoja de ruta de 90 días</a> transforma una idea en una prueba medible. Un <a href=\"/daf-externalise\">CFO externo</a> puede dirigir alcance y controles con sus equipos.</p>"
       }
     ],
     "faq": [
       {
         "question": "¿Todas estas empresas son clientes de Iter Advisors?",
-        "answer": "No. U.S. Venture, Armanino y Hebbia son casos públicos publicados por proveedores. Opti Digital se presenta por separado como un encargo de Iter de estructuración financiera."
+        "answer": "No. U.S. Venture, Armanino, Hebbia, Citadel y Hg son casos públicos publicados por proveedores. Opti Digital se presenta por separado como un encargo de Iter de estructuración financiera."
       },
       {
         "question": "¿Son reproducibles los beneficios en una pyme?",
-        "answer": "No están garantizados. Los volúmenes, entornos técnicos y costes de control difieren. Mide el resultado en un alcance comparable antes de ampliar."
+        "answer": "No están garantizados. Los volúmenes, entornos técnicos y costes de control difieren. Mida el resultado en un alcance comparable antes de ampliar."
       },
       {
         "question": "¿Por qué distinguir resultado medido y beneficio estimado?",
         "answer": "Una estimación expresa potencial. Un resultado medido debe precisar proceso, periodo, referencia inicial y método. Sin esos elementos, la cifra no basta para establecer un ROI."
+      },
+      {
+        "question": "¿Cuáles son los casos de uso de la IA en las finanzas de empresa?",
+        "answer": "Los casos publicados tratan la conciliación bancaria (U.S. Venture), la redacción de solicitudes de documentos de auditoría (Armanino), el análisis de expedientes documentales (Hebbia) y la modelización en Excel (Citadel, Hg). Para una pyme, las primeras pruebas útiles suelen ser las conciliaciones, los comentarios de desviaciones y las solicitudes de documentos."
+      },
+      {
+        "question": "¿Qué ROI cabe esperar de la IA en finanzas?",
+        "answer": "Ningún caso publicado ofrece el ROI completo de una dirección financiera. La cifra más precisa se refiere a dos conciliaciones en U.S. Venture: más de 30 horas al mes. Calcule el suyo sobre una tarea: tiempo ahorrado, menos el tiempo de revisión y el coste de las licencias, medido en al menos un cierre."
       }
     ],
     "sources": [
       "usVenture",
       "armanino",
-      "hebbia"
+      "hebbia",
+      "anthropicFinanceAgents",
+      "openaiSpreadsheets"
     ],
     "related": [
       "feuille-de-route-90-jours",
       "automatiser-reporting-financier"
     ],
-    "metaTitle": "IA en finanzas: casos reales, resultados y límites"
+    "metaTitle": "IA en finanzas: 6 casos de uso reales y sus resultados",
+    "updated": "2026-11-28",
+    "updateNote": "Actualizado el 28 de noviembre de 2026: seis casos de uso revisados en las páginas de los proveedores, con la naturaleza de cada cifra publicada."
   },
   "agents-ia-finance": {
     "label": "Agentes de IA en la dirección financiera",

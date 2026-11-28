@@ -415,17 +415,22 @@
   },
   "retours-experience": {
     "label": "Real cases and experience reports",
-    "title": "AI in finance: real cases, published results and limits",
-    "description": "U.S. Venture, Armanino and Hebbia: three documented AI cases and their relevance to SMEs. Opti Digital is a separate Iter financial-structuring assignment.",
-    "dek": "Three public cases illustrate specific AI uses in finance: reconciliations, document requests and document analysis. We identify each result’s publisher, what is measured and what an SME can test. These companies are not presented as Iter Advisors clients.",
+    "title": "AI in finance: 6 real use cases, published results and limits",
+    "description": "U.S. Venture, Armanino, Hebbia, Citadel, Hg and an Iter assignment: six AI use cases in finance, showing what is measured, estimated or not quantified.",
+    "dek": "Six published cases show specific uses of AI in finance: reconciliations, document requests, document analysis, modelling in Excel and reporting structure. For each, we state who publishes the result, whether it is measured, estimated or absent, and what an SME can test. Only Opti Digital is an Iter Advisors client.",
     "published": "2026-09-05",
     "image": "/images/blog/tableau-de-bord-financier-startup-12-kpis.webp",
     "summary": [
-      "Vendor case results are neither independent audits nor promises of gains.",
+      "Vendor-published results are neither independent audits nor promises: of six cases, only one gain figure comes from a customer testimony about a specific finance task.",
       "Suggested SME applications are our interpretation of the cases and require local testing.",
       "Iter’s Opti Digital case documents financial structuring without claiming AI gains."
     ],
     "sections": [
+      {
+        "id": "synthese",
+        "title": "Which AI use cases in finance are documented?",
+        "html": "<div class=\"prose-table-wrapper\"><table class=\"min-w-[32rem]\"><caption>Six AI use cases in finance, re-read on 28 November 2026</caption><thead><tr><th scope=\"col\">Company</th><th scope=\"col\">Finance task</th><th scope=\"col\">Published result</th><th scope=\"col\">Nature of the figure</th></tr></thead><tbody><tr><th scope=\"row\">U.S. Venture</th><td>Reconciling card transactions and bank statements with Copilot for Finance</td><td>More than 30 hours saved per month; 80% less time on US Bank reconciliations</td><td>Microsoft’s account and a customer testimony after three months</td></tr><tr><th scope=\"row\">Armanino</th><td>Audit document rejection notes drafted with Claude</td><td>65% less drafting time and 60% fewer follow-up clarifications</td><td>Estimated or expected, with no measurement method</td></tr><tr><th scope=\"row\">Hebbia</th><td>Simultaneous analysis of hundreds of financial and legal documents</td><td>95% time reduction in the header, up to 85% on response times in the text</td><td>Technical indicators linked to caching, not finance productivity</td></tr><tr><th scope=\"row\">Citadel</th><td>Building and updating coverage models in Excel with Claude</td><td>No figure published</td><td>Customer testimony</td></tr><tr><th scope=\"row\">Hg</th><td>Due diligence and financial modelling with Claude in Excel</td><td>No figure published</td><td>Customer testimony</td></tr><tr><th scope=\"row\">Opti Digital, Iter assignment</th><td>ERP migration, monthly reporting and closing procedures</td><td>No AI gain claimed</td><td>Iter Advisors client case</td></tr></tbody></table></div><p>Sources: <a href=\"https://www.microsoft.com/en/customers/story/20600-us-venture-microsoft-365-copilot-for-finance\">Microsoft case of 28 January 2025</a>, <a href=\"https://claude.com/customers/armanino\">Armanino case</a>, <a href=\"https://claude.com/customers/hebbia\">Hebbia case</a>, <a href=\"https://www.anthropic.com/news/finance-agents\">Anthropic’s announcement of 5 May 2026</a> for Citadel and Hg, and the <a href=\"/ressources/cas-clients/opti-digital-structuration-financement\">Opti Digital case study</a>. Apart from Opti Digital, these companies are not Iter Advisors clients.</p><p>None of these cases gives the full return on investment of a finance function. For the workflows Iter uses on assignments, with their status and planned controls, see our <a href=\"/ressources/ia-finance/agents-ia-finance\">guide to AI agents in the finance function</a>.</p>"
+      },
       {
         "id": "us-venture",
         "title": "U.S. Venture: reconcile cards and bank statements",
@@ -442,6 +447,11 @@
         "html": "<p><strong>Published case:</strong> <a href=\"https://claude.com/customers/hebbia\">Anthropic describes Claude within the Hebbia platform</a>, which handles complex documents for finance and legal professionals.</p><p><strong>Scope:</strong> this is a model integrated into a document platform. Figures in the case’s banner and body differ and concern caching and technical response times; we infer no percentage gain in financial productivity.</p><p><strong>Suggested SME application:</strong> build a matrix of question, answer, file, supporting passage and validation. Start with a small data room and restricted permissions. Our <a href=\"/ressources/ia-finance/llm-finance\">LLM testing framework</a> explains how to verify references and omissions.</p>"
       },
       {
+        "id": "modelisation",
+        "title": "AI financial modelling: what do published cases show?",
+        "html": "<p>On 5 May 2026, <a href=\"https://www.anthropic.com/news/finance-agents\">Anthropic presented Claude in Excel</a> with two testimonies: Citadel, whose analysts build and update coverage models, and Hg, which uses it for due diligence and financial modelling. Neither publishes a quantified gain. <a href=\"https://chatgpt.com/fr-FR/apps/spreadsheets/\">ChatGPT for Excel and Google Sheets</a> is in beta on the Business, Enterprise, Plus and Pro plans.</p><p>These testimonies come from investment firms, not from an SME finance function. To transpose them, start from a copy of an existing model, such as a budget or a 13-week cash forecast. Ask for the list of changed cells, recalculate the control totals and have the assumptions approved by their owner. Our <a href=\"/ressources/ia-finance/claude-finance\">Claude for finance</a> and <a href=\"/ressources/ia-finance/chatgpt-finance#excel\">ChatGPT in Excel</a> guides detail these controls.</p>"
+      },
+      {
         "id": "opti-digital",
         "title": "Opti Digital: financial foundations in an Iter assignment",
         "html": "<p>The <a href=\"/ressources/cas-clients/opti-digital-structuration-financement\">Iter Advisors assignment at Opti Digital</a> documents ERP migration, monthly reporting, closing procedures and financing support. The CEO’s testimonial described five years of collaboration at publication on 12 November 2025.</p><p>This case shows organisational work before automation. It establishes neither use of an AI model nor an AI-related productivity gain. The profile links to the public testimonial and states the limits of available results.</p><p>Also see <a href=\"/ressources/cas-clients/seasonly-marge-par-canal-bfr\">Seasonly’s margin management by channel</a> to define indicators before choosing technology.</p>"
@@ -449,13 +459,13 @@
       {
         "id": "transposer",
         "title": "How do you adapt these cases without copying their promises?",
-        "html": "<div class=\"prose-table-wrapper\"><table class=\"min-w-[32rem]\"><caption>Decide on a first pilot</caption><thead><tr><th scope=\"col\">Your problem</th><th scope=\"col\">Useful case</th><th scope=\"col\">Local measure</th></tr></thead><tbody><tr><th scope=\"row\">Slow reconciliations</th><td>U.S. Venture</td><td>Complete time and exception rate</td></tr><tr><th scope=\"row\">Unclear document requests</th><td>Armanino</td><td>Drafting time and follow-up exchanges</td></tr><tr><th scope=\"row\">Large document sets</th><td>Hebbia</td><td>Reference accuracy and omissions</td></tr><tr><th scope=\"row\">Scattered data</th><td>Opti Digital, financial structuring</td><td>Reporting reliability and closing procedure</td></tr></tbody></table></div><p>The <a href=\"/ressources/ia-finance/feuille-de-route-90-jours\">90-day roadmap</a> turns an idea into a measurable test. A <a href=\"/daf-externalise\">Fractional CFO</a> can lead scoping and controls with your teams.</p>"
+        "html": "<div class=\"prose-table-wrapper\"><table class=\"min-w-[32rem]\"><caption>Decide on a first pilot</caption><thead><tr><th scope=\"col\">Your problem</th><th scope=\"col\">Useful case</th><th scope=\"col\">Local measure</th></tr></thead><tbody><tr><th scope=\"row\">Slow reconciliations</th><td>U.S. Venture</td><td>Complete time and exception rate</td></tr><tr><th scope=\"row\">Unclear document requests</th><td>Armanino</td><td>Drafting time and follow-up exchanges</td></tr><tr><th scope=\"row\">Large document sets</th><td>Hebbia</td><td>Reference accuracy and omissions</td></tr><tr><th scope=\"row\">Financial models in Excel</th><td>Citadel, Hg</td><td>Changed cells and control totals</td></tr><tr><th scope=\"row\">Scattered data</th><td>Opti Digital, financial structuring</td><td>Reporting reliability and closing procedure</td></tr></tbody></table></div><p>The <a href=\"/ressources/ia-finance/feuille-de-route-90-jours\">90-day roadmap</a> turns an idea into a measurable test. A <a href=\"/daf-externalise\">Fractional CFO</a> can lead scoping and controls with your teams.</p>"
       }
     ],
     "faq": [
       {
         "question": "Are all these companies Iter Advisors clients?",
-        "answer": "No. U.S. Venture, Armanino and Hebbia are public cases published by vendors. Opti Digital is separately presented as an Iter financial-structuring assignment."
+        "answer": "No. U.S. Venture, Armanino, Hebbia, Citadel and Hg are public cases published by vendors. Opti Digital is separately presented as an Iter financial-structuring assignment."
       },
       {
         "question": "Can the published benefits be reproduced at an SME?",
@@ -464,18 +474,30 @@
       {
         "question": "Why distinguish measured results from estimated benefits?",
         "answer": "An estimate expresses potential. A measured result should specify the process, period, baseline and method. Without these, a figure alone is insufficient to establish ROI."
+      },
+      {
+        "question": "What are the AI use cases in corporate finance?",
+        "answer": "Published cases cover bank reconciliation (U.S. Venture), drafting audit document requests (Armanino), analysing document sets (Hebbia) and modelling in Excel (Citadel, Hg). For an SME, the most useful first tests are often reconciliations, variance commentary and document requests."
+      },
+      {
+        "question": "What ROI can you expect from AI in finance?",
+        "answer": "No published case gives the full ROI of a finance function. The most precise figure concerns two reconciliations at U.S. Venture: more than 30 hours a month. Calculate your own on one task: time saved, minus review time and licence costs, measured over at least one close."
       }
     ],
     "sources": [
       "usVenture",
       "armanino",
-      "hebbia"
+      "hebbia",
+      "anthropicFinanceAgents",
+      "openaiSpreadsheets"
     ],
     "related": [
       "feuille-de-route-90-jours",
       "automatiser-reporting-financier"
     ],
-    "metaTitle": "AI in finance: real cases, results and limits"
+    "metaTitle": "AI in finance: 6 real use cases and their published results",
+    "updated": "2026-11-28",
+    "updateNote": "Updated on 28 November 2026: six use cases re-read on the vendors’ pages, with the nature of each published figure."
   },
   "agents-ia-finance": {
     "label": "AI agents in the finance function",
