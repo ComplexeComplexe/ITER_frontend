@@ -426,7 +426,7 @@ export const dafSubContent: Record<Locale, Record<DafSubPageSlug, DafSubContent>
         },
         {
           id: "grille-tarifaire",
-          heading: "Grille de Tarifs 2026",
+          heading: "Grille des tarifs 2026",
           table: {
             caption: "Trois formules mensuelles — prix HT, volumes moyens indicatifs",
             headers: ["Formule", "Tarif mensuel HT", "Volume indicatif", "Livrables inclus", "Profil"],
@@ -478,7 +478,7 @@ export const dafSubContent: Record<Locale, Record<DafSubPageSlug, DafSubContent>
           ],
         },
         {
-          heading: "Qu'est-ce qui Fait Varier le Prix ?",
+          heading: "Qu’est-ce qui fait varier le prix d’un DAF externalisé ?",
           content: [
             "Plusieurs facteurs influencent le coût final d'un DAF externalisé. L'expérience du DAF : un DAF avec 5 ans d'expérience ne coûte pas le même prix qu'un DAF avec 20 ans d'expérience. Chez Iter Advisors, tous nos associés ont plus de 10 ans d'expérience en finance d'entreprise.",
             "La complexité de la situation : une comptabilité simple avec une seule entité juridique nécessite moins de temps qu'une structure multi-pays avec opérations en devises, filiales et obligations de consolidation.",
@@ -487,7 +487,7 @@ export const dafSubContent: Record<Locale, Record<DafSubPageSlug, DafSubContent>
           ],
         },
         {
-          heading: "Comparaison avec les Alternatives",
+          heading: "Comment comparer ce coût avec les alternatives ?",
           content: [
             "Le [tarif comptabilité externalisée](/ressources/blog/externalisation-comptable) dépend d’une mission distincte, précisée avec le cabinet comptable.",
             `DAF externalisé vs DAF salarié : établissez le coût employeur du recrutement envisagé à partir du salaire brut, des cotisations patronales, du variable et des avantages. Aucun pourcentage d’économie universel n’est annoncé. Les formules Iter représentent ${offerFr.annualPrice} € HT/an pour un périmètre à temps partagé. Le choix dépend du besoin réel : un accompagnement partiel et un poste à temps plein ne couvrent pas la même disponibilité.`,
@@ -499,14 +499,14 @@ export const dafSubContent: Record<Locale, Record<DafSubPageSlug, DafSubContent>
           ],
         },
         {
-          heading: "Comment se Passe la Facturation ?",
+          heading: "Comment se passe la facturation ?",
           content: [
             "Le contrat de prestation fixe le périmètre, les livrables, les interlocuteurs et le tarif mensuel. Le volume de jours donne un repère de disponibilité ; il ne constitue pas un forfait contractuel.",
             `La facturation est mensuelle, avec paiement à 30 jours. Les échanges liés au périmètre convenu sont inclus. Aucun dépassement n'est facturé sans avenant signé. ${offerFr.commitment}`,
           ],
         },
         {
-          heading: "Comment Obtenir un Devis ?",
+          heading: "Comment obtenir un devis ?",
           content: [
             "Pour obtenir un devis personnalisé, le plus simple est de nous contacter pour un premier échange de 30 minutes. Lors de cet appel, nous évaluons ensemble vos besoins, votre situation financière actuelle, et le nombre de jours d'intervention adapté.",
             "Nous préparons ensuite une proposition commerciale détaillée, avec un périmètre et un calendrier convenus ensemble.",
@@ -523,7 +523,7 @@ export const dafSubContent: Record<Locale, Record<DafSubPageSlug, DafSubContent>
           ],
         },
         {
-          heading: "FAQ - Tarifs du DAF Externalisé",
+          heading: "FAQ : tarifs du DAF externalisé",
           content: [
             "Le tarif est-il déductible fiscalement ? À vérifier avec votre conseil fiscal selon la situation de l'entreprise, les règles applicables et les justificatifs. Cette page ne constitue pas une évaluation fiscale.",
             "Peut-on négocier le tarif ? Les fourchettes donnent un repère de budget, pas un prix fixe. Nous pouvons adapter le périmètre, les livrables et le rythme à vos priorités. Le devis précise les travaux retenus et le profil mobilisé.",
