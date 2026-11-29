@@ -675,7 +675,11 @@
     "Prix publié par l’éditeur": "Price published by the vendor",
     "Prix publics": "Public prices",
     "Outils financiers 2026 : avis de DAF et prix publics": "Finance software 2026: CFO reviews and public prices",
-    "Comparez 20 outils de comptabilité, trésorerie, dépenses, paie et reporting : avis de DAF, prix publics relevés le 28 novembre 2026 et critères pour préparer vos devis.": "Compare 20 accounting, cash, expense, payroll and reporting tools: CFO reviews, public prices checked on 28 November 2026 and criteria to prepare your quotes."
+    "Comparez 20 outils de comptabilité, trésorerie, dépenses, paie et reporting : avis de DAF, prix publics relevés le 28 novembre 2026 et critères pour préparer vos devis.": "Compare 20 accounting, cash, expense, payroll and reporting tools: CFO reviews, public prices checked on 28 November 2026 and criteria to prepare your quotes.",
+    "page des tarifs DAF externalisé": "fractional CFO pricing page",
+    "Où trouver les formules et tarifs d’Iter ?": "Where can you find Iter’s plans and prices?",
+    "Les trois formules d’Iter, leurs livrables, la répartition de nos clients par formule et les conditions de facturation sont détaillés sur la": "Iter’s three plans, their deliverables, how our clients are spread across plans and the billing terms are set out on the",
+    ". Cet article reste consacré à la méthode de comparaison des devis.": ". This article focuses on how to compare quotes."
   },
   "es": {
     "peut assurer ce pilotage et vous aider à structurer le suivi financier.": "puede coordinar este trabajo y ayudarte a organizar el seguimiento financiero.",
@@ -1393,6 +1397,10 @@
     "Prix publié par l’éditeur": "Precio publicado por el editor",
     "Prix publics": "Precios públicos",
     "Outils financiers 2026 : avis de DAF et prix publics": "Herramientas financieras 2026: opinión de CFO y precios",
-    "Comparez 20 outils de comptabilité, trésorerie, dépenses, paie et reporting : avis de DAF, prix publics relevés le 28 novembre 2026 et critères pour préparer vos devis.": "Compare 20 herramientas de contabilidad, tesorería, gastos, nómina y reporting: opinión de CFO, precios públicos a 28 de noviembre de 2026 y criterios para pedir presupuestos."
+    "Comparez 20 outils de comptabilité, trésorerie, dépenses, paie et reporting : avis de DAF, prix publics relevés le 28 novembre 2026 et critères pour préparer vos devis.": "Compare 20 herramientas de contabilidad, tesorería, gastos, nómina y reporting: opinión de CFO, precios públicos a 28 de noviembre de 2026 y criterios para pedir presupuestos.",
+    "page des tarifs DAF externalisé": "página de precios del CFO externo",
+    "Où trouver les formules et tarifs d’Iter ?": "¿Dónde consultar las fórmulas y precios de Iter?",
+    "Les trois formules d’Iter, leurs livrables, la répartition de nos clients par formule et les conditions de facturation sont détaillés sur la": "Las tres fórmulas de Iter, sus entregables, la distribución de nuestros clientes por fórmula y las condiciones de facturación se detallan en la",
+    ". Cet article reste consacré à la méthode de comparaison des devis.": ". Este artículo se centra en el método para comparar presupuestos."
   }
 }
