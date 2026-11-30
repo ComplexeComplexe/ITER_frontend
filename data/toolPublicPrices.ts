@@ -355,25 +355,25 @@ export const TOOL_SEO_TITLES: Record<string, string> = {
   "equify": "Avis Equify 2026 : tarifs, points forts et limites"
 };
 export const TOOL_SEO_DESCRIPTIONS: Record<string, string> = {
-  "pennylane": "Avis et tarifs Pennylane 2026 : dès 7 € HT/mois. Retour de Florent Greth, utilisateur depuis février 2024 : clôture, reporting sur Excel, stocks. Iter est partenaire.",
+  "pennylane": "Avis Pennylane 2026 : dès 7 € HT/mois. Florent Greth, utilisateur depuis février 2024 : clôture et reporting Excel. Iter est partenaire.",
   "agicap": "Avis Agicap par un DAF : tarifs au 28 novembre 2026 (sur devis (aucun prix publié)), points forts, limites, intégrations et alternatives pour PME et startups.",
-  "spendesk": "Avis Spendesk par un DAF : tarifs au 28 novembre 2026 (abonnement fixe + frais variables, sur devis), points forts, limites, intégrations et alternatives pour PME et startups.",
-  "payfit": "Avis PayFit par un DAF : tarifs au 28 novembre 2026 (dès 20 € par collaborateur/mois + abonnement), points forts, limites, intégrations et alternatives pour PME et startups.",
-  "cegid-loop": "Avis Cegid Loop par un DAF : tarifs au 28 novembre 2026 (à confirmer auprès de Cegid (aucun prix publié)), points forts, limites, intégrations et alternatives pour PME et startups.",
+  "spendesk": "Avis Spendesk par un DAF : tarifs au 28/11/2026 (abonnement fixe + frais variables, sur devis), points forts, limites et alternatives.",
+  "payfit": "Avis PayFit par un DAF : tarifs au 28/11/2026 (dès 20 € par collaborateur/mois + abonnement), points forts, limites et alternatives.",
+  "cegid-loop": "Avis Cegid Loop par un DAF : tarifs au 28/11/2026 (aucun prix publié, à confirmer auprès de Cegid), points forts, limites et alternatives.",
   "okimia": "Avis Okimia par un DAF : tarifs au 28 novembre 2026 (dès 69 € HT/mois), points forts, limites, intégrations et alternatives pour PME et startups.",
   "pleo": "Avis Pleo par un DAF : tarifs au 28 novembre 2026 (dès 8 € par utilisateur/mois), points forts, limites, intégrations et alternatives pour PME et startups.",
-  "silae": "Avis Silae par un DAF : tarifs au 28 novembre 2026 (via un partenaire (aucun prix publié)), points forts, limites, intégrations et alternatives pour PME et startups.",
-  "lucca": "Avis Lucca par un DAF : tarifs au 28 novembre 2026 (par module, dès 3,11 € HT par collaborateur/mois), points forts, limites, intégrations et alternatives pour PME et startups.",
-  "qonto": "Avis Qonto par un DAF : tarifs au 28 novembre 2026 (dès 9 € HT/mois (indépendants), 49 € HT/mois (PME)), points forts, limites, intégrations et alternatives pour PME et startups.",
+  "silae": "Avis Silae par un DAF : tarifs au 28/11/2026 (via un partenaire, aucun prix publié), points forts, limites, intégrations et alternatives.",
+  "lucca": "Avis Lucca par un DAF : tarifs au 28/11/2026 (par module, dès 3,11 € HT par collaborateur/mois), points forts, limites et alternatives.",
+  "qonto": "Avis Qonto : dès 9 € HT/mois en indépendant, 49 € HT/mois en PME, facturés annuellement. Tarifs au 28/11/2026, limites et alternatives.",
   "revolut-business": "Avis Revolut Business par un DAF : tarifs au 28 novembre 2026 (dès 10 €/mois), points forts, limites, intégrations et alternatives pour PME et startups.",
-  "payhawk": "Avis Payhawk par un DAF : tarifs au 28 novembre 2026 (sur devis ; Growth Program à 149 €/mois), points forts, limites, intégrations et alternatives pour PME et startups.",
+  "payhawk": "Avis Payhawk par un DAF : tarifs au 28/11/2026 (sur devis ; Growth Program à 149 €/mois), points forts, limites et alternatives pour PME.",
   "kyriba": "Avis Kyriba par un DAF : tarifs au 28 novembre 2026 (sur devis (aucun prix publié)), points forts, limites, intégrations et alternatives pour PME et startups.",
-  "power-bi": "Avis Power BI par un DAF : tarifs au 28 novembre 2026 (pro à 12,10 € HT par utilisateur/mois), points forts, limites, intégrations et alternatives pour PME et startups.",
-  "upflow": "Avis Upflow par un DAF : tarifs au 28 novembre 2026 (sur devis ; offre Discover gratuite), points forts, limites, intégrations et alternatives pour PME et startups.",
-  "leanpay": "Avis LeanPay par un DAF : tarifs au 28 novembre 2026 (sur devis, frais d’intégration uniques), points forts, limites, intégrations et alternatives pour PME et startups.",
-  "factorial": "Avis Factorial par un DAF : tarifs au 28 novembre 2026 (dès 2,9 € par utilisateur/mois, sur mesure), points forts, limites, intégrations et alternatives pour PME et startups.",
-  "carta": "Avis Carta par un DAF : tarifs au 28 novembre 2026 (gratuit jusqu’à 25 parties prenantes, puis sur devis), points forts, limites, intégrations et alternatives pour PME et startups.",
-  "equify": "Avis Equify par un DAF : tarifs au 28 novembre 2026 (dès 500 € par an (20 titulaires)), points forts, limites, intégrations et alternatives pour PME et startups."
+  "power-bi": "Avis Power BI par un DAF : tarifs au 28/11/2026 (pro à 12,10 € HT par utilisateur/mois), points forts, limites et alternatives pour PME.",
+  "upflow": "Avis Upflow par un DAF : tarifs au 28/11/2026 (sur devis ; offre Discover gratuite), points forts, limites et alternatives pour PME.",
+  "leanpay": "Avis LeanPay par un DAF : tarifs au 28/11/2026 (sur devis, frais d’intégration uniques), points forts, limites et alternatives pour PME.",
+  "factorial": "Avis Factorial par un DAF : tarifs au 28/11/2026 (dès 2,9 € par utilisateur/mois, sur mesure), points forts, limites et alternatives.",
+  "carta": "Avis Carta par un DAF : tarifs au 28/11/2026 (gratuit jusqu’à 25 parties prenantes, puis sur devis), points forts, limites et alternatives.",
+  "equify": "Avis Equify par un DAF : tarifs au 28/11/2026 (dès 500 € par an pour 20 titulaires), points forts, limites et alternatives pour PME."
 };
 export const PUBLIC_PRICE_UI = {
   "head_plan": "Formule",
