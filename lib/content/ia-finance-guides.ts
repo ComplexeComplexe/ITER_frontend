@@ -75,7 +75,7 @@ export const IA_GUIDES: Record<string, IaGuide> = {
   },
   "outils": {
     label:"Outils IA pour la finance",title:"Outils IA pour la finance : comparatif 2026 des assistants, d’Excel et du reporting",metaTitle:"Outils IA pour la finance : comparatif et prix 2026",
-    description:"ChatGPT, Claude, Copilot, Gemini, Power BI : quels outils d’IA pour l’équipe finance d’une PME, avec les prix publics au 28 novembre 2026 et les critères de choix.",
+    description:"ChatGPT, Claude, Copilot, Gemini, Power BI : quels outils d’IA pour l’équipe finance d’une PME, avec les prix publics et les critères de choix.",
     dek:"Équiper une équipe finance en IA revient à choisir quatre familles d’outils : un assistant généraliste, l’IA intégrée à Excel et à la bureautique, les fonctions des logiciels finance et le reporting. Ce comparatif donne les prix publics relevés le 28 novembre 2026 et les contrôles à prévoir avant d’acheter.",
     published:"2026-09-01",updated:"2026-11-28",updateNote:"Mise à jour du 28 novembre 2026 : comparatif des assistants IA et prix publics vérifiés sur les pages des éditeurs.",image:financeImage,
     summary:["Choisissez d’abord la famille d’outils selon la tâche, puis l’éditeur selon votre environnement Microsoft ou Google.", "Au 28 novembre 2026, un assistant professionnel coûte entre 13,60 € et 20 $ par utilisateur et par mois en engagement annuel, hors intégration.", "Une API disponible n’est pas un connecteur prêt à l’emploi : testez sur un export autorisé avant de vous engager."],
