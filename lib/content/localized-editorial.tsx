@@ -10,6 +10,7 @@ import registry from './editorial-locales/registry.json';
 import { editorialText, editorialHtml } from './editorial-text';
 import { editorialAsset } from './editorial-assets';
 import { EDITORIAL_SOURCE_PAGES } from './editorial-source-pages';
+import { withInsightImage } from './insights';
 
 type TargetLocale = Exclude<Locale, 'fr'>;
 const technical = new Set(['locale', 'slug', 'id', 'key', 'className', 'class', 'style', 'categorySlug', 'type', 'role', 'variant', 'icon', 'color', 'size', 'width', 'height', 'sizes', 'src', 'srcSet',    'dateTime', 'publishedDate', 'updatedDate', 'modifiedDate', 'referencesKey', 'code', '@type', '@context', 'datePublished', 'dateModified', 'datePosted', 'validThrough', 'employmentType', 'unitText', 'currency', 'addressCountry', 'postalCode', 'streetAddress']);
@@ -87,7 +88,7 @@ export function editorialSourceFor(path: string) {
 export function editorialMetadata(source: string, locale: TargetLocale) {
   const page = registry[source as keyof typeof registry];
   if (!page) notFound();
-  return buildMetadata({ locale, title: editorialText(page.title, locale), description: editorialText(page.description, locale), path: page.paths[locale], localizedPaths: page.paths, noindex: page.noindex });
+  return withInsightImage(buildMetadata({ locale, title: editorialText(page.title, locale), description: editorialText(page.description, locale), path: page.paths[locale], localizedPaths: page.paths, noindex: page.noindex }), source, locale);
 }
 export default async function LocalizedEditorialPage({ source, locale, searchParams }: { source: string; locale: TargetLocale; searchParams?: Promise<Record<string, string | string[] | undefined>> }) {
   const entry = EDITORIAL_SOURCE_PAGES[source as keyof typeof EDITORIAL_SOURCE_PAGES];

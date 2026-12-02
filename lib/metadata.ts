@@ -3,6 +3,7 @@ import { Metadata } from "next";
 import { Locale } from "./i18n";
 import { getLocalizedPath } from "./path-localization";
 import { publishedPaths } from "./locale-route-map";
+import { withInsightImage } from './content/insights';
 
 
 const localeMap: Record<Locale, string> = {
@@ -224,14 +225,14 @@ export async function buildStrapiCollectionMetadata({
 }): Promise<Metadata> {
   // Local titles and descriptions are the sole published SEO source.
 
-  return buildMetadata({
+  return withInsightImage(buildMetadata({
     locale,
     title: fallbackTitle,
     description: fallbackDescription,
     path,
     localizedPaths,
     disableHreflang,
-  });
+  }), path, locale);
 }
 
 /** Static route metadata uses the same truthful cluster as the language menu. */

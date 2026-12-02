@@ -4,6 +4,7 @@ import registry from "@/lib/content/editorial-locales/registry.json";
 import { ALIGNED_PAGE_IDS, localeAlignmentDate, alignedPaths } from "@/lib/content/locale-publication";
 import { DAF_PILLAR_MODIFIED } from "@/lib/content/daf-pillar";
 import { TAX_COMPARISON_MODIFIED } from "@/lib/content/tax-comparison";
+import { INSIGHT_PATHS, INSIGHTS_MODIFIED } from '@/lib/content/insights';
 import type { MetadataRoute } from "next";
 import { PAGE_REVISIONS, latestRevision } from "@/lib/content/page-revisions";
 import { DOCUMENTED_CASES } from "@/lib/content/documented-cases";
@@ -303,6 +304,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   );
 
   // ── Ressources ────────────────────────────────────────────────────────────
+  const insightAlternates = { languages: { 'fr-FR': BASE + INSIGHT_PATHS.fr, 'en-GB': BASE + INSIGHT_PATHS.en, 'es-ES': BASE + INSIGHT_PATHS.es, 'x-default': BASE + INSIGHT_PATHS.fr } };
+  for (const path of Object.values(INSIGHT_PATHS)) entries.push({ url: BASE + path, lastModified: INSIGHTS_MODIFIED, alternates: insightAlternates });
   // SITEMAP-FIX: ES canonical for /ressources/ is /es/recursos/ — explicit per-locale paths below.
   entries.push(
     ...entryAllLocales({ fr: "/ressources", en: "/ressources", es: "/recursos" }, D.institutional)

@@ -9,6 +9,7 @@ import Breadcrumb from "@/components/Breadcrumb";
 import CTASection from "@/components/CTASection";
 import { getReviewedCases } from "@/lib/content/documented-case-locales";
 import type { CmsNavItem } from "@/lib/static-content";
+import { INSIGHT_COPY, INSIGHT_PATHS } from '@/lib/content/insights';
 
 const needs = [
   { title: "Anticiper la trésorerie", text: "Comprendre le BFR, suivre le cash et préparer vos décisions de financement.", links: [
@@ -57,6 +58,7 @@ const linkStyle = "inline-flex items-center gap-2 text-sm font-medium text-iter-
 export default function ResourcesDecisionHub({ locale, cmsNavigation }: { locale: Locale; cmsNavigation?: CmsNavItem[] }) {
   const tr = (source: string) => resourceText(locale, source);
   const cases = getReviewedCases(locale);
+  const insight = INSIGHT_COPY[locale];
   return (
     <PageLayout locale={locale} cmsNavigation={cmsNavigation}>
       <section data-block-key="hero" className="site-hero bg-gradient-to-br from-background to-iter-violet/5 pt-24 sm:pt-32 pb-8 sm:pb-12">
@@ -77,6 +79,11 @@ export default function ResourcesDecisionHub({ locale, cmsNavigation }: { locale
       </nav>
       <section data-block-key="needs" id="blog" className="site-section py-10 sm:py-14 scroll-mt-36">
         <div className="container max-w-6xl">
+          <Link locale={locale} href={INSIGHT_PATHS[locale]} className="site-card block border border-border rounded-2xl bg-muted/40 p-5 sm:p-6 mb-8 hover:border-iter-violet focus-visible:outline-2 focus-visible:outline-iter-violet">
+            <h2 className="text-2xl font-bold font-heading mb-2">{insight.label}</h2>
+            <p className="text-base text-muted-foreground max-w-3xl leading-relaxed">{insight.teaser}</p>
+            <span className="inline-block text-base font-semibold text-iter-violet underline underline-offset-4 mt-3">{insight.read}</span>
+          </Link>
           <h2 className="text-2xl sm:text-3xl font-bold font-heading mb-6">{tr("Sur quel sujet souhaitez-vous avancer ?")}</h2>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
             {needs.map(need => (
