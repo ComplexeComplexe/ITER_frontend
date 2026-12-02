@@ -6,6 +6,7 @@ import aliases from "./content/editorial-locales/aliases.json";
 
 /** Published routes only. The proposed translations are not navigation targets. */
 const LEGACY_LOCALE_ROUTES: Record<string, Record<Locale, string>> = {
+  '/ressources/decryptages': { fr: '/ressources/decryptages', en: '/en/resources/insights', es: '/es/recursos/analisis' },
   "/ressources/outils/methodologie": { fr: "/ressources/outils/methodologie", en: "/en/resources/tools/methodology", es: "/es/recursos/herramientas/metodologia" },
   "/": {
     "fr": "/",

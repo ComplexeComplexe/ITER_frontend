@@ -24,6 +24,7 @@ import { linkGlossaryTerms } from "@/lib/glossary-links";
 import { getRelatedArticles } from "@/lib/related-articles";
 import { extractToc, injectHeadingIds } from "@/lib/blog-toc";
 import { PAGE_REVISIONS, latestRevision } from "@/lib/content/page-revisions";
+import { insightForPath } from '@/lib/content/insights';
 
 interface BlogPostPageProps {
   locale: Locale;
@@ -126,7 +127,10 @@ export default function BlogPostPage({
   const authorUrl = authorMember ? aboutHref(locale, authorMember.slug) : knownAuthorUrl ? parityHref(knownAuthorUrl, locale) : undefined;
 
   /* ── Schema.org Article structured data ────────────────────────── */
-  const articleUrl = slug ? `${breadcrumbs.blogHref}/${slug}` : breadcrumbs.blogHref;
+  const candidateUrl = slug ? `${breadcrumbs.blogHref}/${slug}` : breadcrumbs.blogHref;
+  const insight = insightForPath(candidateUrl);
+  const articleUrl = insight?.paths[locale] ?? candidateUrl;
+  const illustration = insight ? { src: insight.image.src, alt: insight.image.alt[locale] } : bodyImage;
   const modified = latestRevision(updatedDate, publishedDate, PAGE_REVISIONS[articleUrl]) || undefined;
   const structuredData = articleSchema({
     headline: title,
@@ -136,7 +140,7 @@ export default function BlogPostPage({
     dateModified: modified,
     authorName: author || "Iter Advisors",
     authorUrl,
-    imageSrc: featuredImageUrl,
+    imageSrc: insight?.image.src ?? featuredImageUrl,
     wordCount: wordCount > 0 ? wordCount : undefined,
     articleSection: category,
   });
@@ -199,7 +203,7 @@ export default function BlogPostPage({
       <BlogHero locale={locale} title={title} dek={metaDescription}
         author={{ name: author || "Iter Advisors", avatar: authorMember?.photo?.url, jobTitle: authorRole, url: authorUrl || aboutHref(locale) }}
         readingTime={readMinutes || undefined} dateModified={modified} articleUrl={articleUrl}
-        image={bodyImage?.src} imageAlt={bodyImage?.alt} />
+        image={illustration?.src} imageAlt={illustration?.alt} />
       <ArticleBodyLayout locale={locale} headings={tocHeadings}>
               {blocks && blocks.length > 0 ? (
                 <StrapiBlocks
