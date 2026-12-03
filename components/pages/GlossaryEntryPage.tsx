@@ -1,3 +1,4 @@
+import SeoDecisionAnswers from '@/components/SeoDecisionAnswers';
 import Link from "next/link";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import ReactMarkdown from "react-markdown";
@@ -172,6 +173,9 @@ export default function GlossaryEntryPage({
       <section className="bg-background py-8 sm:py-10">
         <div className="container max-w-3xl">
           <div className="prose-iter-blog max-w-[72ch]">
+            {slug === "cfo" && <SeoDecisionAnswers topic="cfo" locale={locale} />}
+            {slug === "fractional-cfo" && <SeoDecisionAnswers topic="fractional" locale={locale} />}
+            {slug === "ebitda" && <SeoDecisionAnswers topic="ebitda" locale={locale} />}
             {firstRest.map((p, j) => (
               <ReactMarkdown key={`intro-${j}`} components={md}>
                 {p}

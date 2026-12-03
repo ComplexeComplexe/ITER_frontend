@@ -1,3 +1,4 @@
+import featureEvidence from '@/data/toolFeatureEvidence.json';
 import { TOOL_SEO_DESCRIPTIONS } from '@/data/toolPublicPrices';
 import { PEOPLE, personId } from "@/lib/company-facts";
 import { getToolReviewTitle } from '@/data/toolReviews';
@@ -42,6 +43,7 @@ export function getToolAuthor(tool: Tool) {
 export function generateToolArticleSchema(tool: Tool) {
   const author = getToolAuthor(tool);
   const url = `https://www.iteradvisors.com/ressources/outils/${tool.slug}`;
+  const features = (featureEvidence[tool.slug as keyof typeof featureEvidence]?.locales.fr.rows ?? []).filter(row => row.status === 'yes').map(row => row.feature);
   return {
     '@context': 'https://schema.org',
     '@type': 'Article',
@@ -55,6 +57,7 @@ export function generateToolArticleSchema(tool: Tool) {
       '@id': `${tool.website.replace(/\/$/, '')}#software`,
       name: tool.name,
       url: tool.website,
+      ...(features.length ? { featureList: features } : {}),
       applicationCategory: 'BusinessApplication', operatingSystem: 'Web', sameAs: [tool.website],
     },
     author: { '@id': editorialPersonId(author.url) },

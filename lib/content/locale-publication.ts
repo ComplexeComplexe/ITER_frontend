@@ -3,6 +3,8 @@ import { LOCALE_ROUTES } from "@/lib/locale-route-map";
 /** Reviewed page families implemented in the shared templates, 2 October 2026.
  * Other existing translations stay live but are not declared aligned. */
 export const ALIGNED_PAGE_IDS = [
+  "/ressources/blog/alternatives-pennylane",
+  "/ressources/blog/iter-advisors-alternatives",
   "/",
   "/daf-externalise", "/services", "/fractional-cfo-startups", "/daf-externalise-paris",
   "/daf-externalise/temps-partage", "/daf-externalise/transition",

@@ -1,0 +1,1037 @@
+{
+  "pennylane": {
+    "source": "https://www.pennylane.com/fr/toutes-nos-fonctionnalites",
+    "checkedAt": "2026-12-03",
+    "locales": {
+      "fr": {
+        "rows": [
+          {
+            "feature": "Synchronisation bancaire",
+            "status": "yes",
+            "scope": "Banques, historique et droits d’accès à contrôler."
+          },
+          {
+            "feature": "Accès à la comptabilité",
+            "status": "partial",
+            "scope": "Dépend du plan et des droits, notamment pour la comptabilité internalisée."
+          }
+        ],
+        "comparison": "Choisissez selon le fonctionnement avec votre cabinet : comparez Pennylane, l’édition Sage envisagée et Cegid Loop sur les droits, la reprise et la clôture. Un outil de BI complète ce périmètre, sans remplacer la comptabilité."
+      },
+      "en": {
+        "rows": [
+          {
+            "feature": "Bank synchronisation",
+            "status": "yes",
+            "scope": "Check banks, history and access permissions."
+          },
+          {
+            "feature": "Accounting access",
+            "status": "partial",
+            "scope": "Depends on plan and permissions, including in-house accounting access."
+          }
+        ],
+        "comparison": "Choose around your accounting workflow: compare Pennylane, the specific Sage edition and Cegid Loop on permissions, migration and close. A BI tool complements this scope; it does not replace accounting."
+      },
+      "es": {
+        "rows": [
+          {
+            "feature": "Sincronización bancaria",
+            "status": "yes",
+            "scope": "Compruebe bancos, histórico y permisos."
+          },
+          {
+            "feature": "Acceso a contabilidad",
+            "status": "partial",
+            "scope": "Depende del plan y de los permisos, incluida la contabilidad interna."
+          }
+        ],
+        "comparison": "Elija según el trabajo con su asesoría: compare Pennylane, la edición concreta de Sage y Cegid Loop en permisos, migración y cierre. Una herramienta BI complementa ese alcance, sin sustituir la contabilidad."
+      }
+    }
+  },
+  "lucca": {
+    "source": "https://www.lucca.fr/tarifs/",
+    "checkedAt": "2026-12-03",
+    "locales": {
+      "fr": {
+        "rows": [
+          {
+            "feature": "Données RH",
+            "status": "yes",
+            "scope": "Module Socle RH."
+          },
+          {
+            "feature": "Temps et absences",
+            "status": "yes",
+            "scope": "Modules distincts, à inclure au devis."
+          },
+          {
+            "feature": "Notes de frais",
+            "status": "yes",
+            "scope": "Module dédié ; configuration et déploiement à chiffrer."
+          }
+        ],
+        "comparison": "Comparez Lucca à Factorial si vous cherchez une suite RH ; comparez le parcours paie à PayFit ou Silae sans confondre préparation et production de la paie."
+      },
+      "en": {
+        "rows": [
+          {
+            "feature": "HR data",
+            "status": "yes",
+            "scope": "Core HR module."
+          },
+          {
+            "feature": "Time and leave",
+            "status": "yes",
+            "scope": "Separate modules to include in the quote."
+          },
+          {
+            "feature": "Expenses",
+            "status": "yes",
+            "scope": "Dedicated module; quote configuration and rollout separately."
+          }
+        ],
+        "comparison": "Compare Lucca with Factorial for an HR suite; compare payroll workflows with PayFit or Silae while separating payroll preparation from production."
+      },
+      "es": {
+        "rows": [
+          {
+            "feature": "Datos de RR. HH.",
+            "status": "yes",
+            "scope": "Módulo de datos de RR. HH."
+          },
+          {
+            "feature": "Tiempo y ausencias",
+            "status": "yes",
+            "scope": "Módulos separados que deben figurar en el presupuesto."
+          },
+          {
+            "feature": "Gastos",
+            "status": "yes",
+            "scope": "Módulo específico; presupueste configuración e implantación."
+          }
+        ],
+        "comparison": "Compare Lucca con Factorial para una suite de RR. HH.; distinga preparación y producción de nóminas al comparar con PayFit o Silae."
+      }
+    }
+  },
+  "carta": {
+    "source": "https://carta.com/api/",
+    "checkedAt": "2026-12-03",
+    "locales": {
+      "fr": {
+        "rows": [
+          {
+            "feature": "API et intégrations",
+            "status": "yes",
+            "scope": "Les API ont des périmètres et accès distincts ; vérifiez votre cas d’usage."
+          },
+          {
+            "feature": "Données de cap table via Issuer API",
+            "status": "yes",
+            "scope": "Accès et autorisations à confirmer pour l’entreprise concernée."
+          }
+        ],
+        "comparison": "Comparez Carta à Equify selon le droit applicable, les instruments, les droits d’accès et les exports ; la compatibilité juridique prime sur le nombre d’intégrations."
+      },
+      "en": {
+        "rows": [
+          {
+            "feature": "API and integrations",
+            "status": "yes",
+            "scope": "APIs have separate scopes and access conditions; verify your use case."
+          },
+          {
+            "feature": "Cap table data through Issuer API",
+            "status": "yes",
+            "scope": "Confirm access and authorisation for the company concerned."
+          }
+        ],
+        "comparison": "Compare Carta with Equify on governing law, instruments, permissions and exports; legal compatibility matters more than integration counts."
+      },
+      "es": {
+        "rows": [
+          {
+            "feature": "API e integraciones",
+            "status": "yes",
+            "scope": "Las API tienen alcances y accesos distintos; valide su caso de uso."
+          },
+          {
+            "feature": "Datos de cap table mediante Issuer API",
+            "status": "yes",
+            "scope": "Confirme acceso y autorización para la empresa correspondiente."
+          }
+        ],
+        "comparison": "Compare Carta con Equify según normativa aplicable, instrumentos, permisos y exportaciones; la compatibilidad jurídica prima sobre el número de integraciones."
+      }
+    }
+  },
+  "kyriba": {
+    "source": "https://www.kyriba.com/resources/fact-sheets/kyriba-liquidity-planning/",
+    "checkedAt": "2026-12-03",
+    "locales": {
+      "fr": {
+        "rows": [
+          {
+            "feature": "Analyse de scénarios",
+            "status": "yes",
+            "scope": "Fonction du périmètre Liquidity Planning ; hypothèses à paramétrer."
+          },
+          {
+            "feature": "Prévisions parallèles",
+            "status": "yes",
+            "scope": "Cycles et sources de données à définir."
+          }
+        ],
+        "comparison": "Évaluez Kyriba pour un projet de trésorerie structuré ; confrontez Agicap ou Okimia au même scénario pour vérifier si un périmètre plus simple suffit."
+      },
+      "en": {
+        "rows": [
+          {
+            "feature": "Scenario analysis",
+            "status": "yes",
+            "scope": "Within Liquidity Planning; assumptions require configuration."
+          },
+          {
+            "feature": "Parallel forecasts",
+            "status": "yes",
+            "scope": "Define forecast cycles and data sources."
+          }
+        ],
+        "comparison": "Evaluate Kyriba for a structured treasury project; test Agicap or Okimia against the same scenario to see whether a simpler scope is sufficient."
+      },
+      "es": {
+        "rows": [
+          {
+            "feature": "Análisis de escenarios",
+            "status": "yes",
+            "scope": "Dentro de Liquidity Planning; requiere configurar hipótesis."
+          },
+          {
+            "feature": "Previsiones paralelas",
+            "status": "yes",
+            "scope": "Defina ciclos de previsión y fuentes de datos."
+          }
+        ],
+        "comparison": "Evalúe Kyriba para un proyecto de tesorería estructurado; contraste Agicap u Okimia con el mismo escenario para comprobar si basta un alcance más sencillo."
+      }
+    }
+  },
+  "payfit": {
+    "source": "https://payfit.com/fr/list-services/",
+    "checkedAt": "2026-12-03",
+    "locales": {
+      "fr": {
+        "rows": [
+          {
+            "feature": "Paie",
+            "status": "yes",
+            "scope": "Offre France : convention collective et périmètre à confirmer."
+          },
+          {
+            "feature": "Accompagnement en droit social",
+            "status": "partial",
+            "scope": "Décrit dans le plan Premium ; ne pas le supposer dans tous les abonnements."
+          }
+        ],
+        "comparison": "Comparez PayFit et Silae sur votre convention et le responsable de production ; ajoutez Lucca ou Factorial si le besoin principal est la gestion RH."
+      },
+      "en": {
+        "rows": [
+          {
+            "feature": "Payroll",
+            "status": "yes",
+            "scope": "French offering: confirm collective agreement and scope."
+          },
+          {
+            "feature": "Employment-law support",
+            "status": "partial",
+            "scope": "Listed in the Premium plan; do not assume every subscription includes it."
+          }
+        ],
+        "comparison": "Compare PayFit and Silae using your collective agreement and payroll ownership; include Lucca or Factorial when HR management is the main need."
+      },
+      "es": {
+        "rows": [
+          {
+            "feature": "Nóminas",
+            "status": "yes",
+            "scope": "Oferta francesa: confirme convenio colectivo y alcance."
+          },
+          {
+            "feature": "Asesoramiento en derecho laboral",
+            "status": "partial",
+            "scope": "Figura en el plan Premium; no presuponga que todos los planes lo incluyen."
+          }
+        ],
+        "comparison": "Compare PayFit y Silae según convenio y responsable de nóminas; incluya Lucca o Factorial si la necesidad principal es la gestión de RR. HH."
+      }
+    }
+  },
+  "spendesk": {
+    "source": "https://www.spendesk.com/fr/integrations/",
+    "checkedAt": "2026-12-03",
+    "locales": {
+      "fr": {
+        "rows": [
+          {
+            "feature": "Intégrations comptables",
+            "status": "yes",
+            "scope": "Le connecteur exact et ses limitations doivent être testés."
+          },
+          {
+            "feature": "Connexions RH",
+            "status": "yes",
+            "scope": "Des connecteurs sont documentés, dont Lucca et PayFit."
+          }
+        ],
+        "comparison": "Comparez Spendesk et Pleo sur vos approbations, paiements et exports comptables ; le meilleur choix dépend du circuit réellement utilisé."
+      },
+      "en": {
+        "rows": [
+          {
+            "feature": "Accounting integrations",
+            "status": "yes",
+            "scope": "Test the exact connector and its limitations."
+          },
+          {
+            "feature": "HR connections",
+            "status": "yes",
+            "scope": "Documented connectors include Lucca and PayFit."
+          }
+        ],
+        "comparison": "Compare Spendesk and Pleo on your approvals, payments and accounting exports; the better fit depends on the workflow you actually use."
+      },
+      "es": {
+        "rows": [
+          {
+            "feature": "Integraciones contables",
+            "status": "yes",
+            "scope": "Pruebe el conector concreto y sus limitaciones."
+          },
+          {
+            "feature": "Conexiones de RR. HH.",
+            "status": "yes",
+            "scope": "Hay conectores documentados, entre ellos Lucca y PayFit."
+          }
+        ],
+        "comparison": "Compare Spendesk y Pleo según aprobaciones, pagos y exportaciones contables; la elección depende del circuito que utiliza realmente."
+      }
+    }
+  },
+  "pleo": {
+    "source": "https://www.pleo.io/fr/integrations",
+    "checkedAt": "2026-12-03",
+    "locales": {
+      "fr": {
+        "rows": [
+          {
+            "feature": "Intégrations comptables",
+            "status": "yes",
+            "scope": "Vérifiez le logiciel, le pays et le sens des échanges."
+          },
+          {
+            "feature": "Intégrations SIRH",
+            "status": "yes",
+            "scope": "Vérifiez la gestion des arrivées et départs avec votre outil."
+          }
+        ],
+        "comparison": "Comparez Pleo et Spendesk sur le parcours complet, de la demande à l’écriture comptable, avec les mêmes utilisateurs et entités."
+      },
+      "en": {
+        "rows": [
+          {
+            "feature": "Accounting integrations",
+            "status": "yes",
+            "scope": "Check software, country and data-flow direction."
+          },
+          {
+            "feature": "HRIS integrations",
+            "status": "yes",
+            "scope": "Verify joiner and leaver workflows with your system."
+          }
+        ],
+        "comparison": "Compare Pleo and Spendesk across the full journey, from request to accounting entry, with the same users and entities."
+      },
+      "es": {
+        "rows": [
+          {
+            "feature": "Integraciones contables",
+            "status": "yes",
+            "scope": "Compruebe software, país y dirección del intercambio."
+          },
+          {
+            "feature": "Integraciones SIRH",
+            "status": "yes",
+            "scope": "Compruebe altas y bajas con su sistema."
+          }
+        ],
+        "comparison": "Compare Pleo y Spendesk en el recorrido completo, desde solicitud hasta asiento contable, con los mismos usuarios y entidades."
+      }
+    }
+  },
+  "agicap": {
+    "source": "https://agicap.com/fr/",
+    "checkedAt": "2026-12-03",
+    "locales": {
+      "fr": {
+        "rows": [
+          {
+            "feature": "Connectivité bancaire",
+            "status": "yes",
+            "scope": "Banques, ERP et modules à inclure au devis."
+          },
+          {
+            "feature": "Prévisions de trésorerie",
+            "status": "yes",
+            "scope": "Banques, ERP et modules à inclure au devis."
+          }
+        ],
+        "comparison": "Comparez Agicap et Okimia sur les mêmes banques, hypothèses de paiement et exports ; retenez le périmètre que votre équipe peut maintenir."
+      },
+      "en": {
+        "rows": [
+          {
+            "feature": "Bank connectivity",
+            "status": "yes",
+            "scope": "Include banks, ERP and modules in the quote."
+          },
+          {
+            "feature": "Cash forecasting",
+            "status": "yes",
+            "scope": "Include banks, ERP and modules in the quote."
+          }
+        ],
+        "comparison": "Compare Agicap and Okimia using the same banks, payment assumptions and exports; choose a scope your team can maintain."
+      },
+      "es": {
+        "rows": [
+          {
+            "feature": "Conectividad bancaria",
+            "status": "yes",
+            "scope": "Incluya bancos, ERP y módulos en el presupuesto."
+          },
+          {
+            "feature": "Previsiones de tesorería",
+            "status": "yes",
+            "scope": "Incluya bancos, ERP y módulos en el presupuesto."
+          }
+        ],
+        "comparison": "Compare Agicap y Okimia con los mismos bancos, hipótesis de pago y exportaciones; elija un alcance que su equipo pueda mantener."
+      }
+    }
+  },
+  "sage": {
+    "source": "https://www.sage.com/fr-fr/produits/",
+    "checkedAt": "2026-12-03",
+    "locales": {
+      "fr": {
+        "rows": [
+          {
+            "feature": "Comptabilité et facturation",
+            "status": "partial",
+            "scope": "Disponibilité selon le produit Sage, la version et les modules ; pas une fonction universelle de la marque."
+          },
+          {
+            "feature": "Paie",
+            "status": "partial",
+            "scope": "Disponibilité selon le produit Sage, la version et les modules ; pas une fonction universelle de la marque."
+          }
+        ],
+        "comparison": "Comparez l’édition Sage choisie à Pennylane sur vos entités, vos droits comptables et les reprises nécessaires, sans comparer des marques à périmètres différents."
+      },
+      "en": {
+        "rows": [
+          {
+            "feature": "Accounting and invoicing",
+            "status": "partial",
+            "scope": "Availability depends on the Sage product, version and modules; not a universal brand-level feature."
+          },
+          {
+            "feature": "Payroll",
+            "status": "partial",
+            "scope": "Availability depends on the Sage product, version and modules; not a universal brand-level feature."
+          }
+        ],
+        "comparison": "Compare the selected Sage edition with Pennylane on entities, accounting permissions and migration, rather than comparing brands with different scopes."
+      },
+      "es": {
+        "rows": [
+          {
+            "feature": "Contabilidad y facturación",
+            "status": "partial",
+            "scope": "Disponibilidad según producto Sage, versión y módulos; no es una función universal de la marca."
+          },
+          {
+            "feature": "Nóminas",
+            "status": "partial",
+            "scope": "Disponibilidad según producto Sage, versión y módulos; no es una función universal de la marca."
+          }
+        ],
+        "comparison": "Compare la edición Sage elegida con Pennylane según entidades, permisos contables y migración, sin confundir marcas con alcances distintos."
+      }
+    }
+  },
+  "cegid-loop": {
+    "source": "https://www.cegid.com/fr/solutions/expertise-comptable/",
+    "checkedAt": "2026-12-03",
+    "locales": {
+      "fr": {
+        "rows": [
+          {
+            "feature": "Production comptable cabinet",
+            "status": "yes",
+            "scope": "Vérifier le produit Loop, les accès et le partage des tâches avec le cabinet."
+          },
+          {
+            "feature": "Collaboration entreprise et cabinet",
+            "status": "partial",
+            "scope": "Vérifier le produit Loop, les accès et le partage des tâches avec le cabinet."
+          }
+        ],
+        "comparison": "Comparez Cegid Loop à Pennylane selon le logiciel du cabinet, la production retenue en interne et les accès de chacun."
+      },
+      "en": {
+        "rows": [
+          {
+            "feature": "Accounting-firm production",
+            "status": "yes",
+            "scope": "Verify the Loop product, permissions and division of work with the accountant."
+          },
+          {
+            "feature": "Company–accountant collaboration",
+            "status": "partial",
+            "scope": "Verify the Loop product, permissions and division of work with the accountant."
+          }
+        ],
+        "comparison": "Compare Cegid Loop with Pennylane around your accountant’s software, retained in-house production and permissions."
+      },
+      "es": {
+        "rows": [
+          {
+            "feature": "Producción contable para asesorías",
+            "status": "yes",
+            "scope": "Verifique el producto Loop, permisos y reparto de tareas con la asesoría."
+          },
+          {
+            "feature": "Colaboración empresa–asesoría",
+            "status": "partial",
+            "scope": "Verifique el producto Loop, permisos y reparto de tareas con la asesoría."
+          }
+        ],
+        "comparison": "Compare Cegid Loop con Pennylane según software de la asesoría, producción interna y accesos."
+      }
+    }
+  },
+  "okimia": {
+    "source": "https://www.okimia.com/fr",
+    "checkedAt": "2026-12-03",
+    "locales": {
+      "fr": {
+        "rows": [
+          {
+            "feature": "Connexion des comptes bancaires",
+            "status": "yes",
+            "scope": "Vérifier les banques, l’ERP et les scénarios nécessaires dans l’offre retenue."
+          },
+          {
+            "feature": "Prévision de trésorerie",
+            "status": "yes",
+            "scope": "Vérifier les banques, l’ERP et les scénarios nécessaires dans l’offre retenue."
+          }
+        ],
+        "comparison": "Comparez Okimia et Agicap avec votre prévision réelle et vos comptes, avant de choisir la profondeur de paramétrage nécessaire."
+      },
+      "en": {
+        "rows": [
+          {
+            "feature": "Bank-account connection",
+            "status": "yes",
+            "scope": "Verify banks, ERP and required scenarios in the chosen offer."
+          },
+          {
+            "feature": "Cash forecasting",
+            "status": "yes",
+            "scope": "Verify banks, ERP and required scenarios in the chosen offer."
+          }
+        ],
+        "comparison": "Compare Okimia and Agicap using your actual forecast and accounts before choosing the configuration depth you need."
+      },
+      "es": {
+        "rows": [
+          {
+            "feature": "Conexión de cuentas bancarias",
+            "status": "yes",
+            "scope": "Verifique bancos, ERP y escenarios necesarios en la oferta elegida."
+          },
+          {
+            "feature": "Previsión de tesorería",
+            "status": "yes",
+            "scope": "Verifique bancos, ERP y escenarios necesarios en la oferta elegida."
+          }
+        ],
+        "comparison": "Compare Okimia y Agicap con su previsión y cuentas reales antes de elegir la profundidad de configuración necesaria."
+      }
+    }
+  },
+  "silae": {
+    "source": "https://www.silae.fr/",
+    "checkedAt": "2026-12-03",
+    "locales": {
+      "fr": {
+        "rows": [
+          {
+            "feature": "Production de paie",
+            "status": "yes",
+            "scope": "Périmètre France, modules et rôle du prestataire à confirmer."
+          },
+          {
+            "feature": "Gestion des temps et absences",
+            "status": "yes",
+            "scope": "Périmètre France, modules et rôle du prestataire à confirmer."
+          }
+        ],
+        "comparison": "Comparez Silae et PayFit avec la même convention collective et le même responsable de production ; les modules RH se chiffrent à part si nécessaire."
+      },
+      "en": {
+        "rows": [
+          {
+            "feature": "Payroll production",
+            "status": "yes",
+            "scope": "Confirm French scope, modules and the provider’s role."
+          },
+          {
+            "feature": "Time and leave management",
+            "status": "yes",
+            "scope": "Confirm French scope, modules and the provider’s role."
+          }
+        ],
+        "comparison": "Compare Silae and PayFit with the same collective agreement and payroll ownership; price HR modules separately where needed."
+      },
+      "es": {
+        "rows": [
+          {
+            "feature": "Producción de nóminas",
+            "status": "yes",
+            "scope": "Confirme alcance francés, módulos y papel del proveedor."
+          },
+          {
+            "feature": "Gestión de tiempo y ausencias",
+            "status": "yes",
+            "scope": "Confirme alcance francés, módulos y papel del proveedor."
+          }
+        ],
+        "comparison": "Compare Silae y PayFit con el mismo convenio y responsable de nóminas; presupueste módulos de RR. HH. por separado si procede."
+      }
+    }
+  },
+  "qonto": {
+    "source": "https://qonto.com/fr",
+    "checkedAt": "2026-12-03",
+    "locales": {
+      "fr": {
+        "rows": [
+          {
+            "feature": "Compte professionnel et paiements",
+            "status": "yes",
+            "scope": "Conditions de compte, pays et services inclus à vérifier."
+          },
+          {
+            "feature": "Facturation",
+            "status": "yes",
+            "scope": "Conditions de compte, pays et services inclus à vérifier."
+          }
+        ],
+        "comparison": "Comparez Qonto et Revolut Business sur vos paiements, devises, frais et intégrations ; un compte pro ne remplace pas automatiquement un logiciel de comptabilité."
+      },
+      "en": {
+        "rows": [
+          {
+            "feature": "Business account and payments",
+            "status": "yes",
+            "scope": "Check account conditions, country and included services."
+          },
+          {
+            "feature": "Invoicing",
+            "status": "yes",
+            "scope": "Check account conditions, country and included services."
+          }
+        ],
+        "comparison": "Compare Qonto and Revolut Business on payments, currencies, fees and integrations; a business account does not automatically replace accounting software."
+      },
+      "es": {
+        "rows": [
+          {
+            "feature": "Cuenta profesional y pagos",
+            "status": "yes",
+            "scope": "Compruebe condiciones de cuenta, país y servicios incluidos."
+          },
+          {
+            "feature": "Facturación",
+            "status": "yes",
+            "scope": "Compruebe condiciones de cuenta, país y servicios incluidos."
+          }
+        ],
+        "comparison": "Compare Qonto y Revolut Business en pagos, divisas, comisiones e integraciones; una cuenta profesional no sustituye automáticamente la contabilidad."
+      }
+    }
+  },
+  "revolut-business": {
+    "source": "https://www.revolut.com/business/",
+    "checkedAt": "2026-12-03",
+    "locales": {
+      "fr": {
+        "rows": [
+          {
+            "feature": "Paiements multidevises",
+            "status": "yes",
+            "scope": "Pays, devises, plafonds et frais selon le plan et les conditions du compte."
+          },
+          {
+            "feature": "Cartes et contrôles de dépenses",
+            "status": "yes",
+            "scope": "Pays, devises, plafonds et frais selon le plan et les conditions du compte."
+          }
+        ],
+        "comparison": "Comparez Revolut Business et Qonto en simulant les mêmes flux internationaux et les frais hors forfait ; vérifiez aussi les exports comptables."
+      },
+      "en": {
+        "rows": [
+          {
+            "feature": "Multi-currency payments",
+            "status": "yes",
+            "scope": "Country, currencies, allowances and fees depend on plan and account terms."
+          },
+          {
+            "feature": "Cards and expense controls",
+            "status": "yes",
+            "scope": "Country, currencies, allowances and fees depend on plan and account terms."
+          }
+        ],
+        "comparison": "Compare Revolut Business and Qonto using the same international flows and out-of-plan fees; also verify accounting exports."
+      },
+      "es": {
+        "rows": [
+          {
+            "feature": "Pagos multidivisa",
+            "status": "yes",
+            "scope": "País, divisas, límites y comisiones dependen del plan y las condiciones."
+          },
+          {
+            "feature": "Tarjetas y controles de gastos",
+            "status": "yes",
+            "scope": "País, divisas, límites y comisiones dependen del plan y las condiciones."
+          }
+        ],
+        "comparison": "Compare Revolut Business y Qonto con los mismos flujos internacionales y comisiones fuera del plan; verifique también exportaciones contables."
+      }
+    }
+  },
+  "payhawk": {
+    "source": "https://payhawk.com/",
+    "checkedAt": "2026-12-03",
+    "locales": {
+      "fr": {
+        "rows": [
+          {
+            "feature": "Gestion des dépenses",
+            "status": "yes",
+            "scope": "Entités, pays, ERP et validations à paramétrer dans le projet."
+          },
+          {
+            "feature": "Gestion multi-entités",
+            "status": "yes",
+            "scope": "Entités, pays, ERP et validations à paramétrer dans le projet."
+          }
+        ],
+        "comparison": "Comparez Payhawk à Spendesk et Pleo sur vos entités, délégations et intégrations ERP ; testez le même circuit d’achat."
+      },
+      "en": {
+        "rows": [
+          {
+            "feature": "Expense management",
+            "status": "yes",
+            "scope": "Configure entities, countries, ERP and approvals within the project."
+          },
+          {
+            "feature": "Multi-entity management",
+            "status": "yes",
+            "scope": "Configure entities, countries, ERP and approvals within the project."
+          }
+        ],
+        "comparison": "Compare Payhawk with Spendesk and Pleo on entities, delegated approvals and ERP integrations; test the same purchasing workflow."
+      },
+      "es": {
+        "rows": [
+          {
+            "feature": "Gestión de gastos",
+            "status": "yes",
+            "scope": "Configure entidades, países, ERP y aprobaciones en el proyecto."
+          },
+          {
+            "feature": "Gestión multientidad",
+            "status": "yes",
+            "scope": "Configure entidades, países, ERP y aprobaciones en el proyecto."
+          }
+        ],
+        "comparison": "Compare Payhawk con Spendesk y Pleo según entidades, delegaciones e integraciones ERP; pruebe el mismo circuito de compras."
+      }
+    }
+  },
+  "power-bi": {
+    "source": "https://learn.microsoft.com/fr-fr/power-bi/fundamentals/power-bi-overview",
+    "checkedAt": "2026-12-03",
+    "locales": {
+      "fr": {
+        "rows": [
+          {
+            "feature": "Connexion et visualisation des données",
+            "status": "yes",
+            "scope": "Connecteurs, licences, droits et actualisation des données à confirmer."
+          },
+          {
+            "feature": "Partage de rapports",
+            "status": "yes",
+            "scope": "Connecteurs, licences, droits et actualisation des données à confirmer."
+          }
+        ],
+        "comparison": "Comparez Power BI à un reporting Excel ou Sheets sur la gouvernance, l’actualisation et les destinataires ; aucune licence BI ne remplace la préparation des données."
+      },
+      "en": {
+        "rows": [
+          {
+            "feature": "Data connection and visualisation",
+            "status": "yes",
+            "scope": "Confirm connectors, licences, permissions and data refresh."
+          },
+          {
+            "feature": "Report sharing",
+            "status": "yes",
+            "scope": "Confirm connectors, licences, permissions and data refresh."
+          }
+        ],
+        "comparison": "Compare Power BI with Excel or Sheets reporting on governance, refresh and audience; a BI licence does not replace data preparation."
+      },
+      "es": {
+        "rows": [
+          {
+            "feature": "Conexión y visualización de datos",
+            "status": "yes",
+            "scope": "Confirme conectores, licencias, permisos y actualización de datos."
+          },
+          {
+            "feature": "Compartir informes",
+            "status": "yes",
+            "scope": "Confirme conectores, licencias, permisos y actualización de datos."
+          }
+        ],
+        "comparison": "Compare Power BI con informes Excel o Sheets según gobierno, actualización y destinatarios; una licencia BI no sustituye la preparación de datos."
+      }
+    }
+  },
+  "upflow": {
+    "source": "https://upflow.io/",
+    "checkedAt": "2026-12-03",
+    "locales": {
+      "fr": {
+        "rows": [
+          {
+            "feature": "Relances et recouvrement",
+            "status": "yes",
+            "scope": "Vérifier le connecteur, les données synchronisées et le processus de recouvrement."
+          },
+          {
+            "feature": "Intégrations comptables",
+            "status": "yes",
+            "scope": "Vérifier le connecteur, les données synchronisées et le processus de recouvrement."
+          }
+        ],
+        "comparison": "Comparez Upflow et LeanPay sur les encours importés, les litiges, les relances et le rapprochement des paiements."
+      },
+      "en": {
+        "rows": [
+          {
+            "feature": "Reminders and collections",
+            "status": "yes",
+            "scope": "Verify the connector, synchronised data and collections workflow."
+          },
+          {
+            "feature": "Accounting integrations",
+            "status": "yes",
+            "scope": "Verify the connector, synchronised data and collections workflow."
+          }
+        ],
+        "comparison": "Compare Upflow and LeanPay on imported receivables, disputes, reminders and payment reconciliation."
+      },
+      "es": {
+        "rows": [
+          {
+            "feature": "Recordatorios y cobro",
+            "status": "yes",
+            "scope": "Verifique conector, datos sincronizados y circuito de cobro."
+          },
+          {
+            "feature": "Integraciones contables",
+            "status": "yes",
+            "scope": "Verifique conector, datos sincronizados y circuito de cobro."
+          }
+        ],
+        "comparison": "Compare Upflow y LeanPay en saldos importados, incidencias, recordatorios y conciliación de pagos."
+      }
+    }
+  },
+  "leanpay": {
+    "source": "https://www.leanpay.io/",
+    "checkedAt": "2026-12-03",
+    "locales": {
+      "fr": {
+        "rows": [
+          {
+            "feature": "Relances clients",
+            "status": "yes",
+            "scope": "Sources comptables, droits et scénarios de relance à confirmer."
+          },
+          {
+            "feature": "Gestion des litiges",
+            "status": "yes",
+            "scope": "Sources comptables, droits et scénarios de relance à confirmer."
+          }
+        ],
+        "comparison": "Comparez LeanPay et Upflow sur votre balance âgée, vos circuits de validation et vos moyens d’encaissement."
+      },
+      "en": {
+        "rows": [
+          {
+            "feature": "Customer reminders",
+            "status": "yes",
+            "scope": "Confirm accounting sources, permissions and reminder scenarios."
+          },
+          {
+            "feature": "Dispute management",
+            "status": "yes",
+            "scope": "Confirm accounting sources, permissions and reminder scenarios."
+          }
+        ],
+        "comparison": "Compare LeanPay and Upflow using your aged receivables, approval workflows and collection methods."
+      },
+      "es": {
+        "rows": [
+          {
+            "feature": "Recordatorios a clientes",
+            "status": "yes",
+            "scope": "Confirme fuentes contables, permisos y escenarios de recordatorio."
+          },
+          {
+            "feature": "Gestión de incidencias",
+            "status": "yes",
+            "scope": "Confirme fuentes contables, permisos y escenarios de recordatorio."
+          }
+        ],
+        "comparison": "Compare LeanPay y Upflow según antigüedad de saldos, validaciones y medios de cobro."
+      }
+    }
+  },
+  "factorial": {
+    "source": "https://factorial.fr/",
+    "checkedAt": "2026-12-03",
+    "locales": {
+      "fr": {
+        "rows": [
+          {
+            "feature": "Temps et absences",
+            "status": "yes",
+            "scope": "Modules, droits et pays de déploiement à confirmer au devis."
+          },
+          {
+            "feature": "Onboarding et offboarding",
+            "status": "yes",
+            "scope": "Modules, droits et pays de déploiement à confirmer au devis."
+          }
+        ],
+        "comparison": "Comparez Factorial et Lucca sur le parcours collaborateur complet et les interfaces paie, avec le même périmètre de modules."
+      },
+      "en": {
+        "rows": [
+          {
+            "feature": "Time and leave",
+            "status": "yes",
+            "scope": "Confirm modules, permissions and rollout countries in the quote."
+          },
+          {
+            "feature": "Onboarding and offboarding",
+            "status": "yes",
+            "scope": "Confirm modules, permissions and rollout countries in the quote."
+          }
+        ],
+        "comparison": "Compare Factorial and Lucca across the employee journey and payroll interfaces with the same module scope."
+      },
+      "es": {
+        "rows": [
+          {
+            "feature": "Tiempo y ausencias",
+            "status": "yes",
+            "scope": "Confirme módulos, permisos y países de implantación en el presupuesto."
+          },
+          {
+            "feature": "Incorporación y salida",
+            "status": "yes",
+            "scope": "Confirme módulos, permisos y países de implantación en el presupuesto."
+          }
+        ],
+        "comparison": "Compare Factorial y Lucca en el recorrido del empleado y las interfaces de nómina con el mismo alcance de módulos."
+      }
+    }
+  },
+  "equify": {
+    "source": "https://www.equify.eu/fr/produit-table-de-capitalisation",
+    "checkedAt": "2026-12-03",
+    "locales": {
+      "fr": {
+        "rows": [
+          {
+            "feature": "Table de capitalisation",
+            "status": "yes",
+            "scope": "Instruments, droit applicable, registres et droits d’accès à confirmer."
+          },
+          {
+            "feature": "Plans d’actionnariat",
+            "status": "yes",
+            "scope": "Instruments, droit applicable, registres et droits d’accès à confirmer."
+          }
+        ],
+        "comparison": "Comparez Equify et Carta selon vos instruments, votre droit applicable et le besoin de suivi juridique, avec un export de cap table identique."
+      },
+      "en": {
+        "rows": [
+          {
+            "feature": "Cap table",
+            "status": "yes",
+            "scope": "Confirm instruments, governing law, registers and access permissions."
+          },
+          {
+            "feature": "Equity plans",
+            "status": "yes",
+            "scope": "Confirm instruments, governing law, registers and access permissions."
+          }
+        ],
+        "comparison": "Compare Equify and Carta on instruments, governing law and legal-tracking needs using the same cap table export."
+      },
+      "es": {
+        "rows": [
+          {
+            "feature": "Tabla de capitalización",
+            "status": "yes",
+            "scope": "Confirme instrumentos, normativa aplicable, registros y permisos."
+          },
+          {
+            "feature": "Planes de participación",
+            "status": "yes",
+            "scope": "Confirme instrumentos, normativa aplicable, registros y permisos."
+          }
+        ],
+        "comparison": "Compare Equify y Carta según instrumentos, normativa y seguimiento jurídico, con la misma exportación de cap table."
+      }
+    }
+  }
+}

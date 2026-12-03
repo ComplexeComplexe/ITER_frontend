@@ -119,6 +119,9 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return migratedRedirects(correctedGscRedirects(localeRedirects([
+      { source: "/tarifs-daf-externalise", destination: "/daf-externalise/tarifs", statusCode: 301 },
+      { source: "/es/precios-cfo-externo", destination: "/es/externalizacion-daf/precios", statusCode: 301 },
+      { source: "/es/cfo-externo-barcelona", destination: "/es/cfo-externalizado-barcelona", statusCode: 301 },
       // HYGIENE-2 (2026-10-18) — doublons de l'accueil relevés par l'audit du
       // 18/10 : `/index` répondait 200 (Next.js normalise /index vers la page
       // racine, x-matched-path: /) et `/fr` passait par une 301 du proxy. Les

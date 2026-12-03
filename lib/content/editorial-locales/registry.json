@@ -1810,5 +1810,27 @@
     "noindex": false,
     "source": "/ressources/blog/remuneration-dirigeant-tresorerie-pme",
     "sharedEditorial": false
+  },
+  "/ressources/blog/iter-advisors-alternatives": {
+    "title": "Iter Advisors : alternatives et organisation financière",
+    "description": "Comparez DAF externalisé, transition, recrutement et expert-comptable : périmètre, disponibilité et coût. Quand choisir Iter ou une autre organisation.",
+    "paths": {
+      "fr": "/ressources/blog/iter-advisors-alternatives",
+      "en": "/en/resources/blog/iter-advisors-alternatives",
+      "es": "/es/recursos/blog/iter-advisors-alternativas"
+    },
+    "noindex": false,
+    "sharedEditorial": false
+  },
+  "/ressources/blog/alternatives-pennylane": {
+    "title": "Alternatives à Pennylane : quel outil choisir ?",
+    "description": "Sage, Cegid Loop, Qonto ou Power BI : distinguez un remplacement de Pennylane d’un complément. Comparez comptabilité, reporting, droits et migration.",
+    "paths": {
+      "fr": "/ressources/blog/alternatives-pennylane",
+      "en": "/en/resources/blog/pennylane-alternatives",
+      "es": "/es/recursos/blog/alternativas-pennylane"
+    },
+    "noindex": false,
+    "sharedEditorial": false
   }
 }

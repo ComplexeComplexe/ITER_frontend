@@ -1,3 +1,6 @@
+import { CFO_ALTERNATIVE_PATHS } from '@/lib/content/cfo-alternatives';
+import { PAGE_REVISIONS } from '@/lib/content/page-revisions';
+import { cfoHiringFaq } from '@/lib/content/cfo-hiring-faq';
 import ScopeResponsibilities from "@/components/finance/ScopeResponsibilities";
 import { indicativePriceSpecification } from "@/lib/schemas/identity";
 import PublishedLocaleLink from "@/components/PublishedLocaleLink";
@@ -34,9 +37,10 @@ const link = "inline-flex min-h-11 items-center text-iter-violet underline under
 /** Server-rendered content and native FAQ; shared navigation remains interactive. */
 export default function DafPillarPage({ cmsNavigation, teamMembers, locale = "fr" }: { locale?: Locale; cmsNavigation?: CmsNavItem[]; teamMembers?: StrapiTeamMember[] }) {
   const t = getDafPillarContent(locale);
+  const faq = [...t.faq, ...cfoHiringFaq(locale).slice(0, 1)];
   const ui = pillarInterface[locale];
   const decisions = PILLAR_DECISIONS[locale];
-  const dateModified = locale === "fr" ? DAF_PILLAR_MODIFIED : DAF_PILLAR_TRANSLATIONS_MODIFIED;
+  const dateModified = PAGE_REVISIONS[parityHref(DAF_PILLAR_PATH, locale)] ?? (locale === "fr" ? DAF_PILLAR_MODIFIED : DAF_PILLAR_TRANSLATIONS_MODIFIED);
   const href = (path: string) => parityHref(path, locale);
   const path = href(DAF_PILLAR_PATH);
   const teamSource = teamMembers?.length ? teamMembers : getFallbackTeamMembers(locale);
@@ -161,11 +165,12 @@ export default function DafPillarPage({ cmsNavigation, teamMembers, locale = "fr
       {t.experts.paragraphs.map(text => <p className={body} key={text}>{text}</p>)}
       <PublishedLocaleLink locale={locale} href={href("/ressources/ia-finance")} className={link}>{ui.ai}</PublishedLocaleLink>
       <p className="text-sm text-muted-foreground">{locale === "fr" ? "Cette révision : présentation des missions simplifiée et détail des travaux réalisés chez Opti Digital et SolarMente." : decisions.financeRevision}</p>
-      <PageByline locale={locale} author={AUTHOR} dateModified={dateModified} dateLabel={locale === "fr" ? DAF_PILLAR_MODIFIED_LABEL : undefined} />
+      <PageByline locale={locale} author={AUTHOR} dateModified={dateModified} dateLabel={locale === "fr" && dateModified === DAF_PILLAR_MODIFIED ? DAF_PILLAR_MODIFIED_LABEL : undefined} />
     </Section>
 
     <Section id="faq" title={ui.faq}>
-      <ServiceFaq items={t.faq.map(item => ({ question: item.question, answer: renderInlineMarkdownLinks(item.answer.replace(/\]\((\/[^)]+)\)/g, (_, linkPath: string) => `](${href(linkPath)})`)) }))} />
+      <ServiceFaq items={faq.map(item => ({ question: item.question, answer: renderInlineMarkdownLinks(item.answer.replace(/\]\((\/[^)]+)\)/g, (_, linkPath: string) => `](${href(linkPath)})`)) }))} />
+      <p className="my-5"><PublishedLocaleLink locale={locale} href={CFO_ALTERNATIVE_PATHS[locale]} className={link}>{{ fr: "Iter Advisors et les autres organisations financières : comparer", en: "Compare Iter Advisors with other finance setups", es: "Comparar Iter Advisors con otras organizaciones financieras" }[locale]}</PublishedLocaleLink></p>
       <nav id="secteurs" aria-label={ui.sectors} className="scroll-mt-24 text-sm"><p className="font-semibold mb-3">{ui.explore}</p><ul className="flex flex-wrap gap-x-5 gap-y-3">{[[locale === "fr" ? "Startups et SaaS" : locale === "en" ? "Startups and SaaS" : "Startups y SaaS", "/fractional-cfo-startups"], ["E-commerce", "/daf-externalise/ecommerce"], [ui.industry, "/daf-externalise/industrie"], ["Deep-tech", "/daf-externalise/deep-tech"]].map(([label, sectorPath]) => <li key={sectorPath}><PublishedLocaleLink locale={locale} href={href(sectorPath)} className={link}>{label}</PublishedLocaleLink></li>)}</ul></nav>
     </Section>
 
@@ -220,7 +225,7 @@ export default function DafPillarPage({ cmsNavigation, teamMembers, locale = "fr
         dangerouslySetInnerHTML={{
           __html: safeJson(
             faqPageSchema(
-              t.faq.map((item) => ({ question: item.question, answer: stripInlineMarkdown(item.answer) })),
+              faq.map((item) => ({ question: item.question, answer: stripInlineMarkdown(item.answer) })),
             ),
           ),
         }}

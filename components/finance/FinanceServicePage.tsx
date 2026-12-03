@@ -1,3 +1,4 @@
+import { cfoHiringFaq } from '@/lib/content/cfo-hiring-faq';
 import { LOCALE_ALIGNMENT_DATE } from "@/lib/content/locale-publication";
 import PublishedLocaleLink from "@/components/PublishedLocaleLink";
 import PageLayout from "@/components/PageLayout";
@@ -56,6 +57,7 @@ export default function FinanceServicePage({ service: sourceService, locale = "f
   const service = Object.values(services).find(item => item.path === sourceService.path) ?? sourceService;
   const href = (path: string) => parityHref(path, locale);
   const path = href(service.path);
+  const faq = [...service.faq, ...(service.path === "/fractional-cfo-startups" ? cfoHiringFaq(locale).map(({ question, answer }): [string, string] => [question, answer]) : [])];
   const originalProof = service.case ? getDocumentedCase(service.case) : undefined;
   const translatedProof = locale === "fr" ? undefined : getReviewedCases(locale).find(item => item.slug === service.case);
   const proof = originalProof && { ...originalProof, detail: translatedProof?.solution, ...(translatedProof ? { proof: translatedProof.proof, summary: translatedProof.challenge } : {}) };
@@ -67,7 +69,7 @@ export default function FinanceServicePage({ service: sourceService, locale = "f
     "@graph": [
       editorialWebPageSchema({ path, name: service.headline, description: service.description, locale, author, dateModified: modified, mainEntityId: `https://www.iteradvisors.com${path}#service` }),
       { "@type": "Service", "@id": `https://www.iteradvisors.com${path}#service`, name: service.headline, description: service.intro, url: `https://www.iteradvisors.com${path}`, provider: { "@id": "https://www.iteradvisors.com/#organization" }, ...(service.areaServed ? { areaServed: { "@type": "Place", name: service.areaServed } } : {}) },
-      { "@type": "FAQPage", mainEntity: service.faq.map(([question, answer]) => ({ "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer } })) },
+      { "@type": "FAQPage", mainEntity: faq.map(([question, answer]) => ({ "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer } })) },
     ],
   };
   const controlTest = locale === "fr" && service.path === "/services/controle-de-gestion-externalise";
@@ -131,7 +133,7 @@ export default function FinanceServicePage({ service: sourceService, locale = "f
       </ServiceSection>
       <ServiceSection id="faq" title={`${{ fr: "Questions fréquentes", en: "Frequently asked questions", es: "Preguntas frecuentes" }[locale]}${colon(locale)}${service.label}`}>
         <Aliases service={service} section="faq" />
-        <ServiceFaq items={service.faq.map(([question, answer]) => ({ question, answer }))} />
+        <ServiceFaq items={faq.map(([question, answer]) => ({ question, answer }))} />
       </ServiceSection>
       <ServiceSection id="aller-plus-loin" title={ui.resources}>
         <ul className="space-y-4">{service.resources.map(([title, resourcePath]) => <li key={resourcePath}><PublishedLocaleLink locale={locale} href={href(resourcePath)} className={link}>{title}</PublishedLocaleLink></li>)}</ul>

@@ -1,0 +1,194 @@
+{
+  "fr": {
+    "title": "Iter Advisors : alternatives et organisation financière",
+    "description": "Comparez DAF externalisé, transition, recrutement et expert-comptable : périmètre, disponibilité et coût. Quand choisir Iter ou une autre organisation.",
+    "intro": "Partez des travaux à réaliser et des décisions à préparer. Un DAF externalisé, un DAF de transition et un expert-comptable ne répondent pas au même besoin. Plusieurs formats peuvent être complémentaires.",
+    "tableTitle": "DAF externalisé vs DAF intérimaire vs expert-comptable",
+    "headers": [
+      "Critère",
+      "DAF externalisé récurrent",
+      "DAF de transition / intérimaire",
+      "Expert-comptable"
+    ],
+    "rows": [
+      [
+        "Bon moment",
+        "Besoin récurrent de pilotage sans poste à temps plein",
+        "Remplacement, crise ou transformation temporaire",
+        "Production, contrôle et obligations comptables"
+      ],
+      [
+        "Périmètre",
+        "Trésorerie, budget, reporting, préparation des financements",
+        "Prise de relais opérationnelle et transmission",
+        "Travaux définis dans la lettre de mission"
+      ],
+      [
+        "Disponibilité",
+        "Cadence et livrables convenus",
+        "Présence renforcée selon le besoin",
+        "Échéances et interlocuteurs convenus"
+      ],
+      [
+        "Durée",
+        "Durée et préavis contractuels",
+        "Mandat temporaire et sortie préparée",
+        "Lettre de mission et renouvellement"
+      ],
+      [
+        "Coût",
+        "{offer}, fourchette indicative Iter",
+        "Devis spécifique ; distinct du forfait récurrent",
+        "Devis selon volumes, obligations et travaux"
+      ]
+    ],
+    "costTitle": "Comment comparer le coût à périmètre égal ?",
+    "cost": "Additionnez honoraires ou coût employeur, outils, reprise des données, options et travail conservé en interne. Demandez les mêmes livrables et explicitez la disponibilité. Les honoraires Iter ne constituent ni un baromètre salarial ni une estimation des frais d’un cabinet comptable.",
+    "fitTitle": "Quand Iter Advisors est-il adapté ?",
+    "fit": "Iter accompagne les PME, startups et scale-ups qui doivent organiser la trésorerie, les prévisions, le reporting ou la préparation financière d’une opération. Les équipes sont à Paris, Barcelone et Toulouse, avec des missions en France et en Espagne. Le périmètre et les interlocuteurs sont définis dans la proposition.",
+    "avoidTitle": "Quand privilégier une autre organisation ?",
+    "avoid": "Pour de la tenue et des déclarations seules, commencez par un professionnel comptable compétent. Pour une présence quotidienne durable, étudiez un recrutement. Pour remplacer un dirigeant financier sur une période intense, examinez une mission de transition. Un contrôleur de gestion peut convenir si le besoin principal porte sur les analyses et budgets, avec une direction financière déjà en place.",
+    "choiceTitle": "Quelles alternatives à Pennylane pour votre comptabilité ?",
+    "choice": "Le choix du logiciel reste distinct du choix du responsable comptable. Comparez Pennylane, une édition Sage identifiée et Cegid Loop sur les droits de votre équipe et du cabinet, la reprise des données, la clôture et les exports. Power BI est un complément de reporting, pas un remplacement de la production comptable.",
+    "links": [
+      "Tarifs et périmètre DAF",
+      "DAF externalisé ou intérimaire : détail",
+      "DAF ou expert-comptable : complémentarité",
+      "Comparer les organisations comptables",
+      "Pennylane : fonctionnalités et alternatives",
+      "Sage : vérifier l’édition",
+      "Cegid Loop : critères de choix"
+    ],
+    "category": "Comparaisons",
+    "read": "Ressources",
+    "blog": "Blog"
+  },
+  "en": {
+    "title": "Iter Advisors alternatives: choosing a finance setup",
+    "description": "Compare fractional CFO, interim support, in-house hiring and accounting: scope, availability and cost. When Iter fits and when another setup makes sense.",
+    "intro": "Start with the work to deliver and decisions to prepare. A recurring fractional CFO, an interim CFO and an external accountant solve different problems. Companies may need more than one of these roles.",
+    "tableTitle": "Fractional CFO vs interim CFO vs accountant",
+    "headers": [
+      "Criterion",
+      "Recurring fractional CFO",
+      "Interim CFO",
+      "External accountant"
+    ],
+    "rows": [
+      [
+        "When it fits",
+        "Recurring leadership without a full-time position",
+        "Temporary replacement, crisis or transformation",
+        "Accounting production, controls and obligations"
+      ],
+      [
+        "Scope",
+        "Cash, budgets, reporting and financing preparation",
+        "Operational handover and subsequent transition",
+        "Work defined in the engagement letter"
+      ],
+      [
+        "Availability",
+        "Agreed cadence and deliverables",
+        "Intensive presence according to need",
+        "Agreed deadlines and contacts"
+      ],
+      [
+        "Duration",
+        "Contractual term and notice",
+        "Temporary mandate with a planned exit",
+        "Engagement letter and renewal"
+      ],
+      [
+        "Cost",
+        "{offer}, Iter’s indicative range",
+        "Separate quote; outside the recurring package",
+        "Quote based on volume, obligations and scope"
+      ]
+    ],
+    "costTitle": "How do you compare costs on the same scope?",
+    "cost": "Include fees or employer cost, software, data takeover, options and retained internal work. Request the same deliverables and state the availability needed. Iter’s fees are neither a salary benchmark nor an estimate of an accounting firm’s fees.",
+    "fitTitle": "When is Iter Advisors a fit?",
+    "fit": "Iter supports SMEs, startups and scale-ups with cash management, forecasting, reporting and financial preparation for transactions. Teams are in Paris, Barcelona and Toulouse, serving France and Spain. The proposal defines scope and contacts.",
+    "avoidTitle": "When should you choose a different setup?",
+    "avoid": "For bookkeeping and filings alone, start with a qualified accounting provider. For permanent daily leadership, consider an in-house hire. For intensive temporary replacement, consider an interim mandate. A controller can fit a budgeting and analysis need when finance leadership is already in place.",
+    "choiceTitle": "What are the alternatives to Pennylane for accounting?",
+    "choice": "Software selection is separate from accounting ownership. Compare Pennylane, an identified Sage edition and Cegid Loop on company and accountant permissions, migration, close and exports. Power BI complements reporting; it does not replace accounting production.",
+    "links": [
+      "CFO pricing and scope",
+      "Fractional vs interim CFO in detail",
+      "CFO and accountant: complementary roles",
+      "Compare accounting delivery models",
+      "Pennylane: features and alternatives",
+      "Sage: verify the edition",
+      "Cegid Loop: selection criteria"
+    ],
+    "category": "Comparisons",
+    "read": "Resources",
+    "blog": "Blog"
+  },
+  "es": {
+    "title": "Alternativas a Iter Advisors: organizar las finanzas",
+    "description": "Compare CFO externo, transición, contratación y asesoría contable: alcance, disponibilidad y coste. Cuándo elegir Iter u otra organización financiera.",
+    "intro": "Parta de los trabajos y decisiones que necesita preparar. Un CFO externo recurrente, un CFO interino y una asesoría contable responden a necesidades distintas. Varios formatos pueden complementarse.",
+    "tableTitle": "CFO externo vs CFO interino vs asesoría contable",
+    "headers": [
+      "Criterio",
+      "CFO externo recurrente",
+      "CFO interino / de transición",
+      "Asesoría contable"
+    ],
+    "rows": [
+      [
+        "Cuándo encaja",
+        "Dirección recurrente sin un puesto a jornada completa",
+        "Sustitución, crisis o transformación temporal",
+        "Producción, controles y obligaciones contables"
+      ],
+      [
+        "Alcance",
+        "Tesorería, presupuestos, reporting y financiación",
+        "Relevo operativo y traspaso posterior",
+        "Trabajos definidos en el contrato"
+      ],
+      [
+        "Disponibilidad",
+        "Ritmo y entregables acordados",
+        "Presencia reforzada según la necesidad",
+        "Plazos e interlocutores acordados"
+      ],
+      [
+        "Duración",
+        "Duración y preaviso contractuales",
+        "Mandato temporal y salida preparada",
+        "Contrato y renovación"
+      ],
+      [
+        "Coste",
+        "{offer}, horquilla orientativa de Iter",
+        "Presupuesto específico, fuera del plan recurrente",
+        "Presupuesto según volumen, obligaciones y alcance"
+      ]
+    ],
+    "costTitle": "¿Cómo comparar costes con el mismo alcance?",
+    "cost": "Incluya honorarios o coste empresarial de la contratación, software, migración, opciones y trabajo interno conservado. Solicite los mismos entregables y detalle disponibilidad. Los honorarios de Iter no son una referencia salarial ni una estimación del precio de una asesoría.",
+    "fitTitle": "¿Cuándo encaja Iter Advisors?",
+    "fit": "Iter acompaña a pymes, startups y scale-ups en tesorería, previsiones, reporting y preparación financiera de operaciones. Los equipos están en Barcelona, París y Toulouse, con misiones en España y Francia. La propuesta define alcance e interlocutores.",
+    "avoidTitle": "¿Cuándo elegir otra organización?",
+    "avoid": "Para registro contable y declaraciones, empiece por un profesional contable competente. Para presencia diaria permanente, valore contratar internamente. Para una sustitución temporal intensa, examine una misión de transición. Un controller puede encajar para presupuestos y análisis cuando ya existe dirección financiera.",
+    "choiceTitle": "¿Qué alternativas a Pennylane existen para la contabilidad?",
+    "choice": "Elegir software no determina quién asume la contabilidad. Compare Pennylane, una edición concreta de Sage y Cegid Loop en permisos, migración, cierre y exportaciones. Power BI complementa el reporting; no sustituye la producción contable.",
+    "links": [
+      "Precios y alcance del CFO",
+      "CFO externo o interino: detalle",
+      "CFO y asesoría: funciones complementarias",
+      "Comparar modelos contables",
+      "Pennylane: funciones y alternativas",
+      "Sage: comprobar la edición",
+      "Cegid Loop: criterios de elección"
+    ],
+    "category": "Comparativas",
+    "read": "Recursos",
+    "blog": "Blog"
+  }
+}

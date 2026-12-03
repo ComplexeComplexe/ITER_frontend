@@ -1,3 +1,5 @@
+import { PENNYLANE_ALTERNATIVE_PATHS, pennylaneAlternativeContent } from './pennylane-alternatives';
+import { CFO_ALTERNATIVE_PATHS, cfoAlternativeContent, CFO_ALTERNATIVES_DATE } from './cfo-alternatives';
 import { REMUNERATION_GUIDE, REMUNERATION_SLUGS } from "./director-remuneration-guide";
 import { getFinanceStackSummary } from "./finance-stack";
 import { CFO_EXTERNE_GUIDE } from "./cfo-externe-guide";
@@ -2439,6 +2441,27 @@ export const blogPosts: Record<Locale, Record<string, BlogPostData>> = {
     },
   },
 };
+
+for (const locale of ['fr', 'en', 'es'] as const) {
+  const page = cfoAlternativeContent(locale);
+  const base = CFO_ALTERNATIVE_PATHS[locale].replace(/\/[^/]+$/, '');
+  blogPosts[locale][CFO_ALTERNATIVE_PATHS[locale].split('/').pop()!] = {
+    meta: { title: page.title, description: page.description }, h1: page.title, content: [],
+    publishedDate: CFO_ALTERNATIVES_DATE, updatedDate: CFO_ALTERNATIVES_DATE,
+    author: 'Sébastien Doat', category: page.category, readingMinutes: 4,
+    breadcrumbs: { resourcesLabel: page.read, resourcesHref: base.replace(/\/blog$/, ''), blogLabel: page.blog, blogHref: base },
+  };
+}
+
+for (const locale of ['fr', 'en', 'es'] as const) {
+  const page = pennylaneAlternativeContent(locale);
+  const base = PENNYLANE_ALTERNATIVE_PATHS[locale].replace(/\/[^/]+$/, '');
+  blogPosts[locale][PENNYLANE_ALTERNATIVE_PATHS[locale].split('/').pop()!] = {
+    meta: { title: page.title, description: page.description }, h1: page.title, content: [],
+    publishedDate: '2026-12-03', updatedDate: '2026-12-03', author: 'Sébastien Doat', category: page.category, readingMinutes: 4,
+    breadcrumbs: { resourcesLabel: page.read, resourcesHref: base.replace(/\/blog$/, ''), blogLabel: page.blog, blogHref: base },
+  };
+}
 
 export function getBlogPost(locale: Locale, slug: string): BlogPostData | undefined {
   return blogPosts[locale]?.[slug];

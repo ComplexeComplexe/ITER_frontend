@@ -1,3 +1,5 @@
+import ToolFeatureEvidence from '@/components/Outils/ToolFeatureEvidence';
+import SeoDecisionAnswers from '@/components/SeoDecisionAnswers';
 import { InvoiceResourceCard } from '@/components/pages/ElectronicInvoicingPage';
 import { cloneElement, isValidElement, type ReactElement, type ReactNode } from 'react';
 import { notFound } from 'next/navigation';
@@ -69,6 +71,8 @@ async function localizedTree(node: ReactNode, locale: TargetLocale): Promise<Rea
   const props = Object.fromEntries(Object.entries(original).filter(([key]) => key !== 'children').map(([key, value]) => [key, data(value, locale, key)]));
   const children = await localizedTree(original.children as ReactNode, locale);
   const type = element.type as unknown as { $$typeof?: symbol; $$id?: string };
+  if (element.type === ToolFeatureEvidence) return <ToolFeatureEvidence slug={original.slug as string} locale={locale} />;
+  if (element.type === SeoDecisionAnswers) return <SeoDecisionAnswers topic={original.topic as Parameters<typeof SeoDecisionAnswers>[0]['topic']} locale={locale} />;
   if (element.type === Footer) return <Footer locale={locale} />;
   if (element.type === InvoiceResourceCard) return <InvoiceResourceCard locale={locale} />;
   if (element.type === PageLayout) return <PageLayout locale={locale}>{children}</PageLayout>;
