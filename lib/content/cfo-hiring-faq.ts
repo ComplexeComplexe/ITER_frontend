@@ -13,7 +13,7 @@ export function cfoHiringFaq(locale: Locale): { question: string; answer: string
     ],
     es: [
       { question: '¿Cómo contratar un CFO externo para una pyme o startup?', answer: `Defina decisiones, entregables y disponibilidad necesarios. El presupuesto precisa alcance, interlocutores y responsabilidades. Los planes recurrentes de Iter se sitúan en ${price}. La producción contable y las declaraciones no quedan incluidas automáticamente.` },
-      { question: '¿Trabajan con empresas de Madrid y del resto de España?', answer: 'Tenemos equipos en Barcelona, París y Toulouse. No tenemos oficina en Madrid. El acompañamiento a empresas de otras ciudades se organiza a distancia, con las reuniones y desplazamientos acordados en la propuesta.' },
+      { question: '¿Trabajan con empresas de Madrid y del resto de España?', answer: 'Tenemos equipos en Barcelona, París y Toulouse. No tenemos oficina en Madrid. El asesoramiento a empresas de otras ciudades se organiza a distancia, con las reuniones y desplazamientos acordados en la propuesta.' },
     ],
   }[locale];
 }

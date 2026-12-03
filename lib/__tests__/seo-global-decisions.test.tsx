@@ -1,3 +1,5 @@
+import blocks from '../content/seo-decision-answers.json';
+import { parityHref } from '../locale-route-map';
 import { describe, expect, it } from 'vitest';
 import { renderToStaticMarkup } from 'react-dom/server';
 import config from '../../next.config';
@@ -23,6 +25,13 @@ describe('global SEO decisions preserve canonical ownership and factual feature 
     for (const [source, destination] of [['/tarifs-daf-externalise', '/daf-externalise/tarifs'], ['/es/precios-cfo-externo', '/es/externalizacion-daf/precios'], ['/es/cfo-externo-barcelona', '/es/cfo-externalizado-barcelona']]) {
       expect(redirects.find(rule => rule.source === source)).toMatchObject({ destination, statusCode: 301 });
       expect(redirects.find(rule => rule.source === destination)).toBeUndefined();
+    }
+  });
+  it('links each direct answer to a published canonical page in the matching language', () => {
+    const urls = new Set(sitemap().map(row => row.url));
+    const sections = blocks as Record<string, Partial<Record<'fr' | 'en' | 'es', { links?: { href: string }[] }[]>>>;
+    for (const locales of Object.values(sections)) for (const locale of ['fr', 'en', 'es'] as const) for (const section of locales[locale] ?? []) for (const link of section.links ?? []) {
+      if (link.href.startsWith('/')) expect(urls.has('https://www.iteradvisors.com' + parityHref(link.href, locale)), `${locale}: ${link.href}`).toBe(true);
     }
   });
   it('only declares explicitly confirmed capabilities and renders their plan limitations in every language', () => {

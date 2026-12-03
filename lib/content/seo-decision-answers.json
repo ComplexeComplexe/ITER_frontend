@@ -189,7 +189,7 @@
         "id": "fractional-budget",
         "title": "¿Cuánto cuesta un CFO a tiempo parcial?",
         "paragraphs": [
-          "{offer} es la horquilla orientativa de Iter para acompañamiento recurrente. Alcance, experiencia y complejidad determinan el presupuesto. Las misiones de transición o puntuales se presupuestan por separado."
+          "{offer} es la horquilla orientativa de Iter para asesoramiento recurrente. Alcance, experiencia y complejidad determinan el presupuesto. Las encargos de transición o puntuales se presupuestan por separado."
         ],
         "links": [
           {
@@ -234,8 +234,8 @@
         "id": "calcul-ebitda",
         "title": "How do you calculate EBITDA?",
         "paragraphs": [
-          "EBITDA stands for Earnings Before Interest, Taxes, Depreciation and Amortization. It is not net profit or available cash. Define the accounting starting point and disclose adjustments before comparing companies.",
-          "Fictional example: revenue of EUR 500,000 minus operating expenses excluding depreciation and amortization of EUR 420,000 gives EBITDA of EUR 80,000, a 16% EBITDA margin. These figures do not describe an Iter client."
+          "EBITDA stands for Earnings Before Interest, Taxes, Depreciation and Amortisation. It is not net profit or available cash. Define the accounting starting point and disclose adjustments before comparing companies.",
+          "Fictional example: revenue of EUR 500,000 minus operating expenses excluding depreciation and amortisation of EUR 420,000 gives EBITDA of EUR 80,000, a 16% EBITDA margin. These figures do not describe an Iter client."
         ],
         "headers": [
           "Calculation",
@@ -244,7 +244,7 @@
         "rows": [
           [
             "EBITDA",
-            "Operating profit + depreciation and amortization included in operating profit"
+            "Operating profit + depreciation and amortisation included in operating profit"
           ],
           [
             "EBITDA margin",
@@ -443,7 +443,7 @@
         ],
         "links": [
           {
-            "href": "/ressources/blog/cash-burn-runway-levee-fonds",
+            "href": "/ressources/blog/cash-burn-calculer-runway-anticiper-levee",
             "label": "Cash burn and runway: method and limits"
           }
         ]
@@ -479,7 +479,7 @@
         ],
         "links": [
           {
-            "href": "/ressources/blog/cash-burn-runway-levee-fonds",
+            "href": "/ressources/blog/cash-burn-calculer-runway-anticiper-levee",
             "label": "Cash burn et runway : méthode et limites"
           }
         ]
@@ -515,7 +515,7 @@
         ],
         "links": [
           {
-            "href": "/ressources/blog/cash-burn-runway-levee-fonds",
+            "href": "/ressources/blog/cash-burn-calculer-runway-anticiper-levee",
             "label": "Cash burn y runway: método y límites"
           }
         ]
