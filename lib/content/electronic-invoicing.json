@@ -724,6 +724,42 @@
           "links": []
         },
         {
+          "id": "comparatif-plateformes",
+          "title": "Comparatif nommé : Pennylane, Sage et Cegid",
+          "paragraphs": [
+            "Ces trois opérateurs figurent dans la liste DGFiP des plateformes ayant satisfait aux tests d’interopérabilité, consultée le 3 décembre 2026. Vérifiez le statut actuel de l’opérateur et le produit souscrit avant de signer : une marque ne garantit pas que toute son offre couvre le même périmètre."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Opérateur",
+              "Point de départ de la comparaison",
+              "Contrôle à demander"
+            ],
+            "rows": [
+              [
+                "Pennylane",
+                "Facturation et parcours avec le cabinet comptable",
+                "Droits entreprise/cabinet, reprise et flux de bout en bout"
+              ],
+              [
+                "Sage",
+                "Édition Sage et connecteur réellement utilisés",
+                "Produit, version, licence PA et ERP connecté"
+              ],
+              [
+                "Cegid",
+                "Solution Cegid et interface de votre cabinet",
+                "Produit exact, accès, circulation des statuts et exports"
+              ]
+            ]
+          },
+          "sources": [
+            "approved"
+          ],
+          "links": []
+        },
+        {
           "id": "pennylane",
           "title": "Quand choisir Pennylane pour la facturation électronique ?",
           "paragraphs": [
@@ -1967,6 +2003,42 @@
           "links": []
         },
         {
+          "id": "comparatif-plateformes",
+          "title": "Named comparison: Pennylane, Sage and Cegid",
+          "paragraphs": [
+            "These three operators appear on the DGFiP list of platforms that passed interoperability tests, checked on 3 December 2026. Verify the operator’s current status and the subscribed product before signing: a brand does not guarantee identical scope across all its products."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Operator",
+              "Comparison starting point",
+              "Check to request"
+            ],
+            "rows": [
+              [
+                "Pennylane",
+                "Invoicing and the accountant workflow",
+                "Company/accountant permissions, migration and end-to-end flows"
+              ],
+              [
+                "Sage",
+                "The actual Sage edition and connector",
+                "Product, version, PA licence and connected ERP"
+              ],
+              [
+                "Cegid",
+                "The Cegid solution and accountant interface",
+                "Exact product, permissions, status exchange and exports"
+              ]
+            ]
+          },
+          "sources": [
+            "approved"
+          ],
+          "links": []
+        },
+        {
           "id": "pennylane",
           "title": "When should you choose Pennylane for electronic invoicing?",
           "paragraphs": [
@@ -3207,6 +3279,42 @@
             ]
           },
           "sources": [],
+          "links": []
+        },
+        {
+          "id": "comparatif-plateformes",
+          "title": "Comparativa: Pennylane, Sage y Cegid",
+          "paragraphs": [
+            "Estos tres operadores figuran en la lista DGFiP de plataformas que superaron las pruebas de interoperabilidad, consultada el 3 de diciembre de 2026. Verifique estado actual y producto contratado antes de firmar: una marca no garantiza el mismo alcance en todos sus productos."
+          ],
+          "bullets": [],
+          "table": {
+            "headers": [
+              "Operador",
+              "Punto de partida",
+              "Control a solicitar"
+            ],
+            "rows": [
+              [
+                "Pennylane",
+                "Facturación y circuito con la asesoría",
+                "Permisos empresa/asesoría, migración y circuito completo"
+              ],
+              [
+                "Sage",
+                "Edición Sage y conector utilizados",
+                "Producto, versión, licencia PA y ERP conectado"
+              ],
+              [
+                "Cegid",
+                "Solución Cegid e interfaz de su asesoría",
+                "Producto exacto, accesos, intercambio de estados y exportaciones"
+              ]
+            ]
+          },
+          "sources": [
+            "approved"
+          ],
           "links": []
         },
         {

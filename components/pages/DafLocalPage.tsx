@@ -1,3 +1,4 @@
+import { cfoHiringFaq } from '@/lib/content/cfo-hiring-faq';
 import { COMPANY } from "@/lib/company-facts";
 import { reviewsForLocale } from "@/lib/content/review-translations";
 import Link from "@/components/PublishedLocaleLink";
@@ -31,6 +32,7 @@ export default function DafLocalPage({
   cmsNavigation?: CmsNavItem[];
 }) {
   const t = getDafLocalContent(city, locale);
+  const faq = [...t.faq, ...(city === "barcelone" ? cfoHiringFaq(locale) : [])];
   const contactPath = getContactPath(locale);
   const canonicalUrl = `https://www.iteradvisors.com${getLocalizedPath(`/daf-externalise-${city}`, locale)}`;
 
@@ -53,7 +55,7 @@ export default function DafLocalPage({
   } : null;
 
   /* JSON-LD schemas */
-  const faqSchema = faqPageSchema(t.faq);
+  const faqSchema = faqPageSchema(faq);
 
   const localBusinessSchema = {
     "@context": "https://schema.org",
@@ -200,7 +202,7 @@ export default function DafLocalPage({
             {locale === "fr" ? "Questions fréquentes" : locale === "en" ? "Frequently asked questions" : "Preguntas frecuentes"}
           </h2>
           <div className="space-y-4">
-            {t.faq.map(item => (
+            {faq.map(item => (
               <details key={item.question} className="site-card group border border-border rounded-xl p-5">
                 <summary className="cursor-pointer text-lg font-semibold">{item.question}</summary>
                 <p className="pt-4 text-muted-foreground leading-relaxed">{item.answer}</p>

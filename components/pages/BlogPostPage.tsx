@@ -1,3 +1,4 @@
+import SeoDecisionAnswers from '@/components/SeoDecisionAnswers';
 import HRExpert from "@/components/HRExpert";
 import FinanceExpert from "@/components/FinanceExpert";
 import { Locale } from "@/lib/i18n";
@@ -205,6 +206,8 @@ export default function BlogPostPage({
         readingTime={readMinutes || undefined} dateModified={modified} articleUrl={articleUrl}
         image={illustration?.src} imageAlt={illustration?.alt} />
       <ArticleBodyLayout locale={locale} headings={tocHeadings}>
+        {slug === "externalisation-comptable" && <SeoDecisionAnswers topic="accounting" locale={locale} />}
+        {slug === "flux-de-tresorerie" && <SeoDecisionAnswers topic="cash" locale={locale} />}
               {blocks && blocks.length > 0 ? (
                 <StrapiBlocks
                   blocks={blocks}

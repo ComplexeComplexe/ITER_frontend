@@ -1,0 +1,155 @@
+{
+  "fr": {
+    "title": "Alternatives à Pennylane : quel outil choisir ?",
+    "description": "Sage, Cegid Loop, Qonto ou Power BI : distinguez un remplacement de Pennylane d’un complément. Comparez comptabilité, reporting, droits et migration.",
+    "intro": "Cherchez-vous à changer la production comptable, le compte professionnel ou le reporting ? Ces besoins ne conduisent pas aux mêmes alternatives. Comparez le produit et le périmètre exacts, puis testez un mois représentatif avant de migrer.",
+    "category": "Comparaisons",
+    "read": "Ressources",
+    "blog": "Blog",
+    "tableTitle": "Sage, Cegid Loop, Qonto et Power BI : alternatives ou compléments ?",
+    "heads": [
+      "Solution",
+      "Remplacer Pennylane ?",
+      "Décision à vérifier"
+    ],
+    "rows": [
+      [
+        "Sage",
+        "Selon le produit et les modules",
+        "Identifier l’édition, les fonctions comptables et le déploiement avec le cabinet"
+      ],
+      [
+        "Cegid Loop",
+        "Selon l’organisation de production",
+        "Valider le rôle du cabinet, les accès entreprise et la reprise"
+      ],
+      [
+        "Qonto",
+        "Complément sur le compte pro et les paiements",
+        "Séparer services de compte, précomptabilité et responsabilité de production"
+      ],
+      [
+        "Power BI",
+        "Complément sur le reporting",
+        "Définir sources, modèle de données, actualisation et licences"
+      ]
+    ],
+    "keepTitle": "Quand conserver Pennylane et compléter le reporting ?",
+    "keep": "Si la comptabilité et les échanges avec le cabinet fonctionnent, un manque de tableaux de bord ne justifie pas automatiquement une migration. Définissez d’abord les indicateurs, les données nécessaires et la fréquence de mise à jour. Un reporting Excel, Sheets ou BI peut répondre à ce besoin tout en conservant la production comptable.",
+    "practice": "Notre fiche Pennylane présente le retour de Florent Greth sur les reportings construits dans Excel ou Sheets. Iter est partenaire Pennylane ; cette relation est signalée dans la fiche. Cette comparaison documentaire ne constitue pas un test client de toutes les solutions citées.",
+    "migrationTitle": "Quels contrôles avant de changer de logiciel comptable ?",
+    "checks": [
+      "Identifier qui produit et valide les comptes, avec les accès de chacun.",
+      "Comparer les mêmes entités, banques, devises et volumes.",
+      "Tester reprise des soldes, pièces jointes, analytique et exports.",
+      "Faire valider une clôture représentative et la récupération des données de sortie.",
+      "Chiffrer abonnement, paramétrage, formation, interfaces et travail interne."
+    ],
+    "verdictTitle": "Comment choisir sans classement universel ?",
+    "verdict": "Examinez Sage ou Cegid Loop pour réorganiser la production comptable ; examinez Qonto pour le compte et les paiements ; examinez un reporting dédié si le manque porte sur l’analyse. Le choix dépend du contrat, de l’équipe et du produit réellement souscrit.",
+    "review": "Lire notre avis Pennylane et le périmètre du partenariat",
+    "sources": "Documentation des éditeurs"
+  },
+  "en": {
+    "title": "Pennylane alternatives: which tool fits your needs?",
+    "description": "Sage, Cegid Loop, Qonto or Power BI: distinguish a Pennylane replacement from a complementary tool. Compare accounting, reporting, permissions and migration.",
+    "intro": "Are you changing accounting production, your business account or reporting? These needs lead to different alternatives. Compare the exact product and scope, then test a representative month before migrating.",
+    "category": "Comparisons",
+    "read": "Resources",
+    "blog": "Blog",
+    "tableTitle": "Sage, Cegid Loop, Qonto and Power BI: replacements or complements?",
+    "heads": [
+      "Solution",
+      "Replace Pennylane?",
+      "Decision to verify"
+    ],
+    "rows": [
+      [
+        "Sage",
+        "Depends on product and modules",
+        "Identify the edition, accounting functions and rollout with the accountant"
+      ],
+      [
+        "Cegid Loop",
+        "Depends on the accounting setup",
+        "Validate accountant ownership, company permissions and migration"
+      ],
+      [
+        "Qonto",
+        "Complement for business accounts and payments",
+        "Separate account services, pre-accounting and production responsibility"
+      ],
+      [
+        "Power BI",
+        "Complement for reporting",
+        "Define sources, data model, refresh and licences"
+      ]
+    ],
+    "keepTitle": "When should you keep Pennylane and add reporting?",
+    "keep": "If accounting and collaboration with your accountant work, missing dashboards do not automatically justify migration. First define indicators, required data and refresh frequency. Excel, Sheets or BI reporting may address the need while retaining accounting production.",
+    "practice": "Our Pennylane review includes Florent Greth’s experience of reports built in Excel or Sheets. Iter is a Pennylane partner; the review discloses this relationship. This documentary comparison is not a client test of every solution listed.",
+    "migrationTitle": "What should you check before changing accounting software?",
+    "checks": [
+      "Identify who produces and approves accounts, including permissions.",
+      "Compare the same entities, banks, currencies and volumes.",
+      "Test balances, attachments, analytical dimensions and exports.",
+      "Validate a representative close and data recovery when leaving.",
+      "Price subscription, configuration, training, interfaces and internal work."
+    ],
+    "verdictTitle": "How do you choose without a universal ranking?",
+    "verdict": "Consider Sage or Cegid Loop to reorganise accounting production; consider Qonto for accounts and payments; consider dedicated reporting if analysis is the missing piece. The right fit depends on the contract, team and actual product subscribed to.",
+    "review": "Read our Pennylane review and partnership disclosure",
+    "sources": "Vendor documentation"
+  },
+  "es": {
+    "title": "Alternativas a Pennylane: ¿qué herramienta elegir?",
+    "description": "Sage, Cegid Loop, Qonto o Power BI: distinga una alternativa a Pennylane de un complemento. Compare contabilidad, reporting, permisos y migración.",
+    "intro": "¿Quiere cambiar la producción contable, la cuenta profesional o el reporting? Son necesidades distintas. Compare producto y alcance concretos, y pruebe un mes representativo antes de migrar.",
+    "category": "Comparativas",
+    "read": "Recursos",
+    "blog": "Blog",
+    "tableTitle": "Sage, Cegid Loop, Qonto y Power BI: ¿alternativas o complementos?",
+    "heads": [
+      "Solución",
+      "¿Sustituye a Pennylane?",
+      "Decisión a comprobar"
+    ],
+    "rows": [
+      [
+        "Sage",
+        "Según producto y módulos",
+        "Identificar edición, funciones contables e implantación con la asesoría"
+      ],
+      [
+        "Cegid Loop",
+        "Según la organización contable",
+        "Validar responsabilidad de la asesoría, accesos y migración"
+      ],
+      [
+        "Qonto",
+        "Complemento para cuenta y pagos",
+        "Separar cuenta, precontabilidad y responsabilidad de producción"
+      ],
+      [
+        "Power BI",
+        "Complemento para reporting",
+        "Definir fuentes, modelo de datos, actualización y licencias"
+      ]
+    ],
+    "keepTitle": "¿Cuándo mantener Pennylane y añadir reporting?",
+    "keep": "Si contabilidad y colaboración con la asesoría funcionan, la falta de cuadros de mando no justifica automáticamente migrar. Defina indicadores, datos y frecuencia de actualización. Excel, Sheets o BI pueden cubrir esa necesidad manteniendo la producción contable.",
+    "practice": "Nuestra ficha Pennylane recoge la experiencia de Florent Greth con informes construidos en Excel o Sheets. Iter es partner de Pennylane; la ficha explica esa relación. Esta comparación documental no es una prueba con clientes de todas las soluciones citadas.",
+    "migrationTitle": "¿Qué comprobar antes de cambiar de software contable?",
+    "checks": [
+      "Identificar quién produce y valida las cuentas, incluidos los permisos.",
+      "Comparar las mismas entidades, bancos, divisas y volúmenes.",
+      "Probar saldos, documentos, dimensiones analíticas y exportaciones.",
+      "Validar un cierre representativo y la recuperación de datos al salir.",
+      "Presupuestar suscripción, configuración, formación, interfaces y trabajo interno."
+    ],
+    "verdictTitle": "¿Cómo elegir sin un ranking universal?",
+    "verdict": "Examine Sage o Cegid Loop para reorganizar la producción contable; Qonto para cuenta y pagos; reporting específico si falta análisis. La elección depende del contrato, equipo y producto contratado. Verifique la disponibilidad en su país: las referencias contables francesas no implican cobertura fiscal española.",
+    "review": "Leer nuestra opinión sobre Pennylane y la relación de partnership",
+    "sources": "Documentación de los proveedores"
+  }
+}

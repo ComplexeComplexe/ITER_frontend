@@ -1,3 +1,5 @@
+import { PENNYLANE_ALTERNATIVE_PATHS } from './content/pennylane-alternatives';
+import { CFO_ALTERNATIVE_PATHS } from './content/cfo-alternatives';
 import { finalPublicPath } from "./url-migration";
 import type { Locale } from "./i18n";
 import paths from "./content/editorial-locales/paths.json";
@@ -755,7 +757,7 @@ const LEGACY_LOCALE_ROUTES: Record<string, Record<Locale, string>> = {
   }
 };
 
-export const LOCALE_ROUTES: Record<string, Record<Locale, string>> = { ...LEGACY_LOCALE_ROUTES, ...Object.fromEntries(Object.values(invoiceRoutes).map(routes => [routes.fr, routes])), ...paths };
+export const LOCALE_ROUTES: Record<string, Record<Locale, string>> = { ...LEGACY_LOCALE_ROUTES, [PENNYLANE_ALTERNATIVE_PATHS.fr]: PENNYLANE_ALTERNATIVE_PATHS, [CFO_ALTERNATIVE_PATHS.fr]: CFO_ALTERNATIVE_PATHS, ...Object.fromEntries(Object.values(invoiceRoutes).map(routes => [routes.fr, routes])), ...paths };
 
 export function publishedPaths(path: string): Record<Locale, string> | undefined {
   const original = finalPublicPath(path).replace(/[?#].*$/, '').replace(/\/$/, '') || '/';

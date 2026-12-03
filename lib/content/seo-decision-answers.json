@@ -1,0 +1,626 @@
+{
+  "cfo": {
+    "en": [
+      {
+        "id": "cfo-meaning",
+        "title": "What does CFO stand for in business?",
+        "paragraphs": [
+          "CFO stands for Chief Financial Officer: the executive responsible for financial leadership. The role connects cash, forecasts, accounting information and financing decisions with the company’s strategy. Its exact scope depends on the organisation."
+        ]
+      },
+      {
+        "id": "cfo-reporting-lines",
+        "title": "Who reports to the CFO?",
+        "paragraphs": [
+          "Depending on the company, the controller, FP&A team, treasury and accounting leaders may report to the CFO. Payroll, procurement and legal can sit elsewhere. The reporting line should follow the actual organisation, rather than a universal job chart."
+        ],
+        "rows": [
+          [
+            "Accounting and control",
+            "Close, reliable accounts and internal controls"
+          ],
+          [
+            "FP&A",
+            "Budgets, forecasts and variance analysis"
+          ],
+          [
+            "Treasury",
+            "Cash, debt and banking relationships"
+          ]
+        ],
+        "headers": [
+          "Possible reporting function",
+          "Typical responsibility"
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "id": "cfo-meaning",
+        "title": "Que signifie CFO dans une entreprise ?",
+        "paragraphs": [
+          "CFO signifie Chief Financial Officer, ou directeur financier. Il relie la trésorerie, les prévisions, les données comptables et les décisions de financement à la stratégie de l’entreprise. Son périmètre exact dépend de l’organisation."
+        ]
+      },
+      {
+        "id": "cfo-reporting-lines",
+        "title": "Qui est rattaché au CFO ?",
+        "paragraphs": [
+          "Selon l’organisation, les responsables comptables, du contrôle de gestion, du FP&A et de la trésorerie peuvent être rattachés au CFO. La paie, les achats et le juridique peuvent dépendre d’autres directions. La ligne hiérarchique doit être définie sur l’organisation réelle."
+        ],
+        "headers": [
+          "Fonction possible",
+          "Responsabilité habituelle"
+        ],
+        "rows": [
+          [
+            "Comptabilité et contrôle",
+            "Clôture, comptes fiables et contrôles internes"
+          ],
+          [
+            "FP&A",
+            "Budgets, prévisions et analyse des écarts"
+          ],
+          [
+            "Trésorerie",
+            "Liquidités, dette et relations bancaires"
+          ]
+        ]
+      }
+    ],
+    "es": [
+      {
+        "id": "cfo-meaning",
+        "title": "¿Qué significa CFO en una empresa?",
+        "paragraphs": [
+          "CFO significa Chief Financial Officer, o director financiero. Conecta tesorería, previsiones, información contable y decisiones de financiación con la estrategia de la empresa. Su alcance exacto depende de la organización."
+        ]
+      },
+      {
+        "id": "cfo-reporting-lines",
+        "title": "¿Quién depende del CFO?",
+        "paragraphs": [
+          "Según la organización, pueden depender del CFO los responsables de contabilidad, control de gestión, FP&A y tesorería. Nóminas, compras y legal pueden pertenecer a otras áreas. La dependencia jerárquica debe reflejar la organización real."
+        ],
+        "headers": [
+          "Posible función",
+          "Responsabilidad habitual"
+        ],
+        "rows": [
+          [
+            "Contabilidad y control",
+            "Cierre, cuentas fiables y controles internos"
+          ],
+          [
+            "FP&A",
+            "Presupuestos, previsiones y análisis de desviaciones"
+          ],
+          [
+            "Tesorería",
+            "Efectivo, deuda y relaciones bancarias"
+          ]
+        ]
+      }
+    ]
+  },
+  "fractional": {
+    "en": [
+      {
+        "id": "fractional-work",
+        "title": "What does a fractional CFO do?",
+        "paragraphs": [
+          "A fractional CFO provides part-time financial leadership: cash forecasts, budgets, management reporting and financing preparation. Agree on deliverables, decision meetings and responsibilities. The role complements bookkeeping and does not automatically include statutory accounting or tax filings."
+        ]
+      },
+      {
+        "id": "fractional-hire",
+        "title": "When should you hire a fractional CFO?",
+        "paragraphs": [
+          "Consider one when cash decisions, investor reporting or a financing project require recurring senior attention, but a full-time position is not justified. Start with the missing deliverables and the availability needed, rather than a fixed revenue or headcount threshold."
+        ]
+      },
+      {
+        "id": "fractional-budget",
+        "title": "How much does a fractional CFO cost?",
+        "paragraphs": [
+          "{offer} is Iter Advisors’ indicative range for recurring CFO support. Scope, seniority and complexity determine the quote. Interim and one-off assignments are quoted separately."
+        ],
+        "links": [
+          {
+            "href": "/daf-externalise/tarifs",
+            "label": "See packages, scope and budget examples"
+          },
+          {
+            "href": "/ressources/blog/cout-daf-externalise-tarifs-prix-2026",
+            "label": "How to compare CFO quotes"
+          }
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "id": "fractional-work",
+        "title": "Que fait un CFO à temps partagé ?",
+        "paragraphs": [
+          "Un CFO à temps partagé prépare les prévisions de trésorerie, budgets, reportings et financements. Définissez les livrables, les revues de décision et les responsabilités. Son intervention complète la comptabilité ; elle n’inclut pas automatiquement la production comptable et les déclarations."
+        ]
+      },
+      {
+        "id": "fractional-hire",
+        "title": "Quand faire appel à un CFO à temps partagé ?",
+        "paragraphs": [
+          "Lorsque les décisions de trésorerie, le reporting investisseurs ou un financement demandent une attention senior récurrente sans justifier un poste à temps plein. Partez des livrables manquants et de la disponibilité nécessaire, sans seuil universel de revenus ou d’effectif."
+        ]
+      },
+      {
+        "id": "fractional-budget",
+        "title": "Combien coûte un CFO à temps partagé ?",
+        "paragraphs": [
+          "{offer} est la fourchette indicative Iter pour un accompagnement récurrent. Le périmètre, la séniorité et la complexité déterminent le devis. Les missions de transition ou ponctuelles sont chiffrées séparément."
+        ],
+        "links": [
+          {
+            "href": "/daf-externalise/tarifs",
+            "label": "Voir les formules, le périmètre et les exemples de budget"
+          },
+          {
+            "href": "/ressources/blog/cout-daf-externalise-tarifs-prix-2026",
+            "label": "Comparer les devis DAF"
+          }
+        ]
+      }
+    ],
+    "es": [
+      {
+        "id": "fractional-work",
+        "title": "¿Qué hace un CFO a tiempo parcial?",
+        "paragraphs": [
+          "Un CFO a tiempo parcial prepara previsiones de tesorería, presupuestos, reporting y financiación. Acuerde entregables, reuniones de decisión y responsabilidades. Su intervención complementa la contabilidad; no incluye automáticamente la producción contable ni las declaraciones."
+        ]
+      },
+      {
+        "id": "fractional-hire",
+        "title": "¿Cuándo contratar un CFO a tiempo parcial?",
+        "paragraphs": [
+          "Cuando las decisiones de tesorería, el reporting a inversores o una financiación requieren atención senior recurrente sin justificar una contratación a jornada completa. Parta de los entregables y de la disponibilidad necesaria, sin umbrales universales de ingresos o plantilla."
+        ]
+      },
+      {
+        "id": "fractional-budget",
+        "title": "¿Cuánto cuesta un CFO a tiempo parcial?",
+        "paragraphs": [
+          "{offer} es la horquilla orientativa de Iter para asesoramiento recurrente. Alcance, experiencia y complejidad determinan el presupuesto. Las encargos de transición o puntuales se presupuestan por separado."
+        ],
+        "links": [
+          {
+            "href": "/daf-externalise/tarifs",
+            "label": "Ver planes, alcance y ejemplos de presupuesto"
+          },
+          {
+            "href": "/ressources/blog/cout-daf-externalise-tarifs-prix-2026",
+            "label": "Comparar presupuestos de CFO"
+          }
+        ]
+      }
+    ]
+  },
+  "ebitda": {
+    "fr": [
+      {
+        "id": "calcul-ebitda",
+        "title": "Comment calculer l’EBITDA ?",
+        "paragraphs": [
+          "EBITDA signifie Earnings Before Interest, Taxes, Depreciation and Amortization : résultat avant intérêts, impôts sur les bénéfices et dotations aux amortissements et dépréciations. Ce n’est ni le résultat net ni la trésorerie disponible.",
+          "Exemple fictif : chiffre d’affaires de 500 000 €, charges d’exploitation hors amortissements de 420 000 €, EBITDA de 80 000 €, soit une marge de 16 %. Le périmètre et les retraitements doivent être documentés. Ces chiffres ne décrivent pas un client Iter."
+        ],
+        "headers": [
+          "Calcul",
+          "Formule"
+        ],
+        "rows": [
+          [
+            "EBITDA",
+            "Résultat opérationnel + amortissements et dépréciations inclus dans ce résultat"
+          ],
+          [
+            "Marge d’EBITDA",
+            "EBITDA ÷ chiffre d’affaires × 100"
+          ]
+        ]
+      }
+    ],
+    "en": [
+      {
+        "id": "calcul-ebitda",
+        "title": "How do you calculate EBITDA?",
+        "paragraphs": [
+          "EBITDA stands for Earnings Before Interest, Taxes, Depreciation and Amortisation. It is not net profit or available cash. Define the accounting starting point and disclose adjustments before comparing companies.",
+          "Fictional example: revenue of EUR 500,000 minus operating expenses excluding depreciation and amortisation of EUR 420,000 gives EBITDA of EUR 80,000, a 16% EBITDA margin. These figures do not describe an Iter client."
+        ],
+        "headers": [
+          "Calculation",
+          "Formula"
+        ],
+        "rows": [
+          [
+            "EBITDA",
+            "Operating profit + depreciation and amortisation included in operating profit"
+          ],
+          [
+            "EBITDA margin",
+            "EBITDA ÷ revenue × 100"
+          ]
+        ]
+      }
+    ],
+    "es": [
+      {
+        "id": "calcul-ebitda",
+        "title": "¿Cómo se calcula el EBITDA?",
+        "paragraphs": [
+          "EBITDA significa Earnings Before Interest, Taxes, Depreciation and Amortization: resultado antes de intereses, impuestos sobre beneficios, depreciaciones y amortizaciones. No equivale al beneficio neto ni al efectivo disponible. Documente los ajustes antes de comparar empresas.",
+          "Ejemplo ficticio: ingresos de 500.000 € menos gastos operativos sin depreciaciones ni amortizaciones de 420.000 € dan un EBITDA de 80.000 €, con un margen del 16 %. No son datos de un cliente de Iter."
+        ],
+        "headers": [
+          "Cálculo",
+          "Fórmula"
+        ],
+        "rows": [
+          [
+            "EBITDA",
+            "Resultado operativo + depreciaciones y amortizaciones incluidas en ese resultado"
+          ],
+          [
+            "Margen EBITDA",
+            "EBITDA ÷ ingresos × 100"
+          ]
+        ]
+      }
+    ]
+  },
+  "accounting": {
+    "fr": [
+      {
+        "id": "prix-comptabilite",
+        "title": "Combien coûte une comptabilité externalisée ?",
+        "paragraphs": [
+          "Il n’existe pas de tarif unique applicable à votre entreprise. Comparez des devis couvrant les mêmes entités, volumes et obligations. Les honoraires de production comptable se distinguent du forfait de direction financière Iter : {offer}."
+        ],
+        "headers": [
+          "Poste à chiffrer",
+          "Unité et périmètre à demander"
+        ],
+        "rows": [
+          [
+            "Démarrage",
+            "Reprise des données, paramétrage, contrôles initiaux"
+          ],
+          [
+            "Récurrence",
+            "Collecte, tenue, révision et déclarations prévues au contrat"
+          ],
+          [
+            "Clôture et options",
+            "Bilan, paie, travaux exceptionnels et logiciels"
+          ],
+          [
+            "Coût complet",
+            "Démarrage + 12 mensualités + options + travail interne conservé"
+          ]
+        ],
+        "links": [
+          {
+            "href": "/daf-externalise/tarifs",
+            "label": "Distinguer ce budget des tarifs DAF"
+          }
+        ]
+      },
+      {
+        "id": "pourquoi-externaliser",
+        "title": "Pourquoi externaliser la comptabilité de son entreprise ?",
+        "paragraphs": [
+          "Pour confier des travaux définis à un professionnel, assurer la continuité et organiser les contrôles. Précisez qui collecte les pièces, produit les comptes et valide les déclarations. Aucun gain de temps ni économie n’est automatique."
+        ]
+      }
+    ],
+    "en": [
+      {
+        "id": "prix-comptabilite",
+        "title": "How much does outsourced accounting cost?",
+        "paragraphs": [
+          "There is no single accounting fee that applies to every company. Compare quotes for the same entities, volumes and obligations. Accounting production fees are separate from Iter’s recurring finance leadership packages: {offer}."
+        ],
+        "headers": [
+          "Cost item",
+          "Scope and billing unit to request"
+        ],
+        "rows": [
+          [
+            "Setup",
+            "Data takeover, configuration and initial checks"
+          ],
+          [
+            "Recurring work",
+            "Collection, bookkeeping, review and agreed filings"
+          ],
+          [
+            "Year-end and options",
+            "Annual accounts, payroll, exceptional work and software"
+          ],
+          [
+            "Total cost",
+            "Setup + 12 monthly fees + options + retained internal work"
+          ]
+        ],
+        "links": [
+          {
+            "href": "/daf-externalise/tarifs",
+            "label": "Distinguish accounting fees from CFO pricing"
+          }
+        ]
+      },
+      {
+        "id": "pourquoi-externaliser",
+        "title": "Why outsource your company’s accounting?",
+        "paragraphs": [
+          "To assign defined work to a professional, organise controls and provide continuity. Specify who collects documents, produces accounts and approves filings. Time savings and lower costs are not automatic."
+        ]
+      }
+    ],
+    "es": [
+      {
+        "id": "prix-comptabilite",
+        "title": "¿Cuánto cuesta externalizar la contabilidad?",
+        "paragraphs": [
+          "No existe una tarifa contable única para todas las empresas. Compare presupuestos con las mismas entidades, volúmenes y obligaciones. Los honorarios de producción contable se distinguen de los planes recurrentes de dirección financiera de Iter: {offer}."
+        ],
+        "headers": [
+          "Partida",
+          "Alcance y unidad de facturación a solicitar"
+        ],
+        "rows": [
+          [
+            "Inicio",
+            "Migración de datos, configuración y controles iniciales"
+          ],
+          [
+            "Trabajo recurrente",
+            "Recogida, registro, revisión y declaraciones acordadas"
+          ],
+          [
+            "Cierre y opciones",
+            "Cuentas anuales, nóminas, trabajos extraordinarios y software"
+          ],
+          [
+            "Coste completo",
+            "Inicio + 12 cuotas + opciones + trabajo interno conservado"
+          ]
+        ],
+        "links": [
+          {
+            "href": "/daf-externalise/tarifs",
+            "label": "Diferenciar honorarios contables y precios del CFO"
+          }
+        ]
+      },
+      {
+        "id": "pourquoi-externaliser",
+        "title": "¿Por qué externalizar la contabilidad de su empresa?",
+        "paragraphs": [
+          "Para asignar trabajos definidos a un profesional, organizar controles y asegurar continuidad. Determine quién recoge documentos, produce las cuentas y valida las declaraciones. El ahorro de tiempo o dinero no es automático."
+        ]
+      }
+    ]
+  },
+  "cash": {
+    "en": [
+      {
+        "id": "cash-flow-calculation",
+        "title": "How do you calculate cash flow?",
+        "paragraphs": [
+          "Net cash flow for a period = cash received minus cash paid. Closing cash = opening cash + net cash flow. A cash-flow statement groups movements into operating, investing and financing activities. Profit and EBITDA are not cash flow.",
+          "Fictional example: opening cash of EUR 40,000 + receipts of EUR 30,000 − payments of EUR 35,000 = closing cash of EUR 35,000. Net cash flow is −EUR 5,000. These figures do not describe an Iter client."
+        ]
+      },
+      {
+        "id": "cash-flow-forecast-calculation",
+        "title": "How do you calculate a cash-flow forecast?",
+        "paragraphs": [
+          "For each future week, start with the previous closing cash, add expected receipts and subtract expected payments. Schedule amounts by payment date, including payroll, tax, loan repayments and investments. Compare forecasts with actuals and update the remaining weeks."
+        ],
+        "links": [
+          {
+            "href": "/services/previsionnel-tresorerie",
+            "label": "Prepare a rolling cash forecast"
+          }
+        ]
+      },
+      {
+        "id": "cash-burn-calculation",
+        "title": "How do you calculate cash burn?",
+        "paragraphs": [
+          "Net monthly cash burn is cash paid minus cash received when the result is positive. Define whether financing and exceptional movements are excluded. Using the fictional month above, net burn is EUR 5,000; EUR 35,000 of cash would cover seven unchanged months. That constant-burn assumption is not a forecast."
+        ],
+        "links": [
+          {
+            "href": "/ressources/blog/cash-burn-calculer-runway-anticiper-levee",
+            "label": "Cash burn and runway: method and limits"
+          }
+        ]
+      }
+    ],
+    "fr": [
+      {
+        "id": "cash-flow-calculation",
+        "title": "Comment calculer le flux de trésorerie ?",
+        "paragraphs": [
+          "Flux net de la période = encaissements − décaissements. Trésorerie de clôture = trésorerie d’ouverture + flux net. Le tableau des flux distingue exploitation, investissement et financement. Résultat comptable et EBITDA ne sont pas des flux de trésorerie.",
+          "Exemple fictif : 40 000 € à l’ouverture + 30 000 € encaissés − 35 000 € décaissés = 35 000 € à la clôture. Le flux net est de −5 000 €. Ces chiffres ne décrivent pas un client Iter."
+        ]
+      },
+      {
+        "id": "cash-flow-forecast-calculation",
+        "title": "Comment calculer un prévisionnel de trésorerie ?",
+        "paragraphs": [
+          "Pour chaque semaine, partez du solde précédent, ajoutez les encaissements attendus et soustrayez les décaissements. Positionnez salaires, impôts, remboursements et investissements aux dates de paiement. Rapprochez le prévisionnel du réalisé et actualisez les semaines restantes."
+        ],
+        "links": [
+          {
+            "href": "/services/previsionnel-tresorerie",
+            "label": "Préparer un prévisionnel glissant"
+          }
+        ]
+      },
+      {
+        "id": "cash-burn-calculation",
+        "title": "Comment calculer le cash burn ?",
+        "paragraphs": [
+          "Le burn net mensuel correspond aux décaissements moins les encaissements lorsque le résultat est positif. Précisez le traitement des financements et des opérations exceptionnelles. Dans l’exemple fictif, le burn atteint 5 000 € : 35 000 € couvriraient sept mois identiques. Cette hypothèse constante n’est pas une prévision."
+        ],
+        "links": [
+          {
+            "href": "/ressources/blog/cash-burn-calculer-runway-anticiper-levee",
+            "label": "Cash burn et runway : méthode et limites"
+          }
+        ]
+      }
+    ],
+    "es": [
+      {
+        "id": "cash-flow-calculation",
+        "title": "¿Cómo se calcula el flujo de caja?",
+        "paragraphs": [
+          "Flujo neto del período = cobros − pagos. Caja final = caja inicial + flujo neto. El estado de flujos distingue explotación, inversión y financiación. Beneficio contable y EBITDA no equivalen a flujo de caja.",
+          "Ejemplo ficticio: 40.000 € iniciales + 30.000 € cobrados − 35.000 € pagados = 35.000 € finales. El flujo neto es −5.000 €. No son cifras de un cliente de Iter."
+        ]
+      },
+      {
+        "id": "cash-flow-forecast-calculation",
+        "title": "¿Cómo se calcula una previsión de tesorería?",
+        "paragraphs": [
+          "En cada semana, parta del saldo anterior, añada cobros esperados y reste pagos. Sitúe nóminas, impuestos, amortización de deuda e inversiones en sus fechas de pago. Compare previsiones y datos reales y actualice las semanas restantes."
+        ],
+        "links": [
+          {
+            "href": "/services/previsionnel-tresorerie",
+            "label": "Preparar una previsión de tesorería"
+          }
+        ]
+      },
+      {
+        "id": "cash-burn-calculation",
+        "title": "¿Cómo se calcula el cash burn?",
+        "paragraphs": [
+          "El burn neto mensual es pagos menos cobros cuando el resultado es positivo. Defina el tratamiento de financiación y movimientos extraordinarios. En el ejemplo ficticio, el burn es 5.000 €: 35.000 € cubrirían siete meses idénticos. Esa hipótesis constante no es una previsión."
+        ],
+        "links": [
+          {
+            "href": "/ressources/blog/cash-burn-calculer-runway-anticiper-levee",
+            "label": "Cash burn y runway: método y límites"
+          }
+        ]
+      }
+    ]
+  },
+  "tax": {
+    "fr": [
+      {
+        "id": "residence-reponse-0",
+        "title": "Comment devenir résident fiscal en Espagne ?",
+        "paragraphs": [
+          "La résidence fiscale dépend notamment de la présence pendant plus de 183 jours ou du centre des activités ou intérêts économiques. Le foyer familial crée une présomption réfutable. En cas de double résidence, appliquez la convention franco-espagnole."
+        ]
+      },
+      {
+        "id": "residence-reponse-1",
+        "title": "Quelles sont les taxes en Espagne ?",
+        "paragraphs": [
+          "La réponse dépend du revenu, du patrimoine, des opérations et de la région. Pour un résident relevant du régime ordinaire, l’IRPF concerne notamment les revenus personnels. La TVA, les impôts immobiliers ou patrimoniaux répondent à d’autres règles."
+        ]
+      },
+      {
+        "id": "residence-reponse-2",
+        "title": "Un bail en Espagne fixe-t-il la résidence fiscale et un délai d’information du fisc français ?",
+        "paragraphs": [
+          "Non. Un bail ne suffit pas à fixer la résidence fiscale. Il n’existe pas de délai universel publié pour informer le fisc français d’une location. Les obligations déclaratives s’apprécient selon votre situation, indépendamment de la date d’un échange d’informations."
+        ],
+        "links": [
+          {
+            "href": "https://sede.agenciatributaria.gob.es/Sede/no-residentes/residencia-personas-fisicas-juridicas/persona-fisica-residente-espana.html",
+            "label": "Critères de résidence fiscale : Agencia Tributaria"
+          },
+          {
+            "href": "https://www.impots.gouv.fr/international-particulier",
+            "label": "Obligations internationales : impots.gouv.fr"
+          }
+        ]
+      }
+    ],
+    "en": [
+      {
+        "id": "residence-reponse-0",
+        "title": "How do you become tax resident in Spain?",
+        "paragraphs": [
+          "Tax residence depends notably on spending more than 183 days in Spain or locating the main base of economic activities or interests there. Family residence creates a rebuttable presumption. The France–Spain tax treaty resolves dual-residence cases."
+        ]
+      },
+      {
+        "id": "residence-reponse-1",
+        "title": "What taxes apply in Spain?",
+        "paragraphs": [
+          "This depends on income, assets, transactions and region. Under the ordinary resident regime, IRPF concerns personal income. VAT, property taxes and wealth taxes follow separate rules; moving to Spain does not establish one universal tax rate."
+        ]
+      },
+      {
+        "id": "residence-reponse-2",
+        "title": "Does renting a home in Spain determine tax residence or a French notification deadline?",
+        "paragraphs": [
+          "No. A lease alone does not determine tax residence. There is no universal published deadline for French authorities to learn about a Spanish lease. Filing obligations depend on your circumstances, regardless of when information is exchanged."
+        ],
+        "links": [
+          {
+            "href": "https://sede.agenciatributaria.gob.es/Sede/no-residentes/residencia-personas-fisicas-juridicas/persona-fisica-residente-espana.html",
+            "label": "Tax-residence criteria: Agencia Tributaria"
+          },
+          {
+            "href": "https://www.impots.gouv.fr/international-particulier",
+            "label": "International tax obligations: French tax authority"
+          }
+        ]
+      }
+    ],
+    "es": [
+      {
+        "id": "residence-reponse-0",
+        "title": "¿Cómo se adquiere la residencia fiscal en España?",
+        "paragraphs": [
+          "Depende, entre otros criterios, de permanecer más de 183 días o situar aquí el núcleo de actividades o intereses económicos. La residencia familiar genera una presunción rebatible. El convenio entre Francia y España resuelve los casos de doble residencia."
+        ]
+      },
+      {
+        "id": "residence-reponse-1",
+        "title": "¿Qué impuestos se pagan en España?",
+        "paragraphs": [
+          "Depende de rentas, patrimonio, operaciones y comunidad autónoma. En el régimen ordinario de residentes, el IRPF grava las rentas personales. IVA e impuestos inmobiliarios o patrimoniales siguen reglas específicas; no existe un tipo único por trasladarse a España."
+        ]
+      },
+      {
+        "id": "residence-reponse-2",
+        "title": "¿Un alquiler en España determina la residencia fiscal o un plazo de información a Francia?",
+        "paragraphs": [
+          "No. Un contrato de alquiler no determina por sí solo la residencia fiscal. No existe un plazo universal publicado para que Francia conozca ese alquiler. Las obligaciones declarativas dependen de su situación, al margen del intercambio de información."
+        ],
+        "links": [
+          {
+            "href": "https://sede.agenciatributaria.gob.es/Sede/no-residentes/residencia-personas-fisicas-juridicas/persona-fisica-residente-espana.html",
+            "label": "Criterios de residencia: Agencia Tributaria"
+          },
+          {
+            "href": "https://www.impots.gouv.fr/international-particulier",
+            "label": "Obligaciones internacionales: administración francesa"
+          }
+        ]
+      }
+    ]
+  }
+}

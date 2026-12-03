@@ -1,3 +1,4 @@
+import SeoDecisionAnswers from '@/components/SeoDecisionAnswers';
 import { Metadata } from "next";
 import Link from "next/link";
 import { buildMetadata } from "@/lib/metadata";
@@ -17,7 +18,7 @@ import type { TocHeading } from "@/components/blog/ArticleTOC";
 const PATH = "/ressources/fiscalite/residence-fiscale-france-espagne";
 const PUBLISHED_DATE = "2026-05-31";
 // Date réelle de la dernière révision de fond, jamais celle du build.
-const MODIFIED_DATE = "2026-09-01";
+const MODIFIED_DATE = "2026-12-03";
 
 export const metadata: Metadata = buildMetadata({
   locale: "fr",
@@ -42,7 +43,7 @@ const FAQ = [
   {
     question: "Quels sont les 3 critères de résidence fiscale en Espagne ?",
     answer:
-      "L'administration fiscale espagnole (Hacienda) applique trois critères stricts : (1) la règle des 183 jours de présence physique sur l'année civile, (2) le centre des intérêts économiques (lieu où s'exerce l'activité principale ou se situe la majorité du patrimoine), (3) le centre des intérêts vitaux, c'est-à-dire la résidence habituelle du conjoint non séparé légalement et/ou des enfants mineurs à charge. Il suffit de remplir un seul de ces critères pour être considéré comme résident fiscal en Espagne.",
+      "La résidence fiscale espagnole dépend notamment d’une présence supérieure à 183 jours dans l’année civile ou du centre des activités ou intérêts économiques. La résidence habituelle du conjoint non séparé légalement et des enfants mineurs à charge crée une présomption réfutable. Une double résidence doit être départagée par la convention fiscale.",
   },
   {
     question: "Comment fonctionne la règle des 183 jours en Espagne ?",
@@ -52,7 +53,7 @@ const FAQ = [
   {
     question: "Qu'est-ce que le centre des intérêts économiques en fiscalité espagnole ?",
     answer:
-      "Même si vous passez moins de 183 jours en Espagne, vous y serez résident fiscal si le centre principal ou la base de vos activités économiques s'y trouve. Concrètement : si la majorité de vos revenus proviennent d'une activité exercée en Espagne, ou si la majorité de votre patrimoine y est située.",
+      "Le centre principal ou la base des activités ou intérêts économiques peut déterminer une résidence fiscale espagnole même sans dépasser 183 jours. Il faut apprécier la situation concrète ; le texte ne se résume pas à un seuil universel de revenus ou de patrimoine. En cas de double résidence, consultez la convention.",
   },
   {
     question: "Le foyer familial peut-il déterminer la résidence fiscale espagnole ?",
@@ -146,6 +147,7 @@ export default function Page() {
       ]}
       referencesKey="residence-fiscale-france-espagne"
     >
+      <SeoDecisionAnswers topic="tax" locale="fr" />
       <h2 id="critere-1-183-jours">Critère 1 : la règle des 183 jours (permanence physique)</h2>
       <p>
         Si vous séjournez plus de <strong>183 jours</strong> (consécutifs ou non) sur le territoire

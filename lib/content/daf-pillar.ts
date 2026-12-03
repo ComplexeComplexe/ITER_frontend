@@ -4,9 +4,9 @@ import { CLIENTS_ACCOMPAGNES, DELAIS, ENGAGEMENT, FORMULES } from "@/lib/content
 
 export const DAF_PILLAR_PATH = "/daf-externalise";
 export const DAF_PILLAR_PUBLISHED = "2026-05-17";
-export const DAF_PILLAR_MODIFIED = "2026-11-28";
-export const DAF_PILLAR_MODIFIED_LABEL = "28 novembre 2026";
-export const DAF_PILLAR_TRANSLATIONS_MODIFIED = "2026-11-09";
+export const DAF_PILLAR_MODIFIED = "2026-12-03";
+export const DAF_PILLAR_MODIFIED_LABEL = "3 décembre 2026";
+export const DAF_PILLAR_TRANSLATIONS_MODIFIED = "2026-12-03";
 const fmt = (n: number) => n.toLocaleString("fr-FR").replace(/ | /g, " ");
 const budget = `${fmt(FORMULES[0].prixMin)} à ${fmt(FORMULES[FORMULES.length - 1].prixMax)} € HT`;
 
