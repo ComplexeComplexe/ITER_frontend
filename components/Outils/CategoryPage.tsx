@@ -3,6 +3,7 @@ import PageLayout from '@/components/PageLayout';
 import Breadcrumb from '@/components/Breadcrumb';
 import CTASection from '@/components/CTASection';
 import ComparisonTable from './ComparisonTable';
+import CategoryEditorial from './CategoryEditorial';
 import { Tool } from '@/data/tools';
 import { getCategoryContent } from '@/data/categoryContent';
 import Link from 'next/link';
@@ -62,6 +63,7 @@ export default function CategoryPage({
             <h1 className="text-4xl lg:text-5xl font-bold font-heading text-foreground mb-6">
               {categoryContent.title} pour PME : le comparatif de nos DAF externalisés
             </h1>
+            <CategoryEditorial slug={slug} locale={locale} />
             <p className="text-lg text-muted-foreground leading-relaxed mb-8">{categoryContent.intro}</p>
             {locale === "fr" && slug === "logiciels-tresorerie" && <p className="text-muted-foreground"><Link href="/ressources/blog/flux-de-tresorerie" className="text-iter-violet underline underline-offset-4">Comprendre les flux de trésorerie</Link> avant de choisir les connexions et les scénarios de votre outil.</p>}
           </div>
