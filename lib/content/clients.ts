@@ -2,13 +2,13 @@ import { CLIENTS_ACCOMPAGNES } from "@/lib/content/facts";
 import { Locale } from "../i18n";
 
 /**
- * Named client list — used by /clients (FR), /en/clients, /es/clients.
+ * Named client list used by /clients (FR), /en/clients, /es/clientes.
  *
  * The point of this file is **AI Visibility** (cf. audit-ai-visibility-
  * iteradvisors.md, GEO-5): LLMs need plain-text co-occurrence between
  * "Iter Advisors" and named client brands to start associating us with
  * tech ecosystems on prompts like "fractional CFO Barcelona startup".
- * The Schema.org Organization with `mentions` reinforces the signal.
+ * The CollectionPage schema describes the same visible client list.
  *
  * Sector tags are deliberately broad (no PII, no contractual leak).
  */

@@ -21,6 +21,9 @@ for (const url of urls) {
   const locale = pathname.startsWith('/en/') || pathname === '/en' ? 'en' : pathname.startsWith('/es/') || pathname === '/es' ? 'es' : 'fr';
   const organizations = [...nodes(schemas)].filter(node => node['@id'] === ORG_ID && node.legalName);
   if (organizations.length !== 1) errors.push(`${pathname}: expected one full canonical Organization`);
+  // A named @id reference is allowed; repeating descriptive facts creates a second definition.
+  const definedOrganizations = [...nodes(schemas)].filter(node => node['@id'] === ORG_ID && node.name && Object.keys(node).some(key => !['@id', '@type', 'name'].includes(key)));
+  if (['/clients', '/en/clients', '/es/clientes'].includes(pathname) && definedOrganizations.length !== 1) errors.push(`${pathname}: duplicate or missing canonical Organization definition`);
   for (const organization of organizations) {
     if (JSON.stringify(organization.sameAs) !== JSON.stringify(COMPANY_PROFILES)) errors.push(`${pathname}: official company profiles differ from the registry`);
     if (organization.disambiguatingDescription !== getCompanyIdentity(locale)) errors.push(`${pathname}: company identity is missing or in the wrong language`);
@@ -29,6 +32,7 @@ for (const url of urls) {
   for (const node of nodes(schemas)) {
     const types = Array.isArray(node['@type']) ? node['@type'] : [node['@type']];
     const fail = message => errors.push(`${pathname}: ${message}`);
+    if (types.includes('Organization') && node.mentions !== undefined) fail('mentions belongs on CreativeWork, not Organization');
     if (types.includes('ProfessionalService')) fail('deprecated ProfessionalService');
     if (types.includes('Person') && node.name && node['@id']) {
       if (!/\/(?:a-propos|about|quienes-somos)\//.test(pathname)) fail('full Person outside its profile page');
