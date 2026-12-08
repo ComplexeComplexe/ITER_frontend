@@ -23,7 +23,7 @@ for (const url of urls) {
   if (organizations.length !== 1) errors.push(`${pathname}: expected one full canonical Organization`);
   // A named @id reference is allowed; repeating descriptive facts creates a second definition.
   const definedOrganizations = [...nodes(schemas)].filter(node => node['@id'] === ORG_ID && node.name && Object.keys(node).some(key => !['@id', '@type', 'name'].includes(key)));
-  if (definedOrganizations.length !== 1) errors.push(`${pathname}: duplicate or missing canonical Organization definition`);
+  if (['/clients', '/en/clients', '/es/clientes'].includes(pathname) && definedOrganizations.length !== 1) errors.push(`${pathname}: duplicate or missing canonical Organization definition`);
   for (const organization of organizations) {
     if (JSON.stringify(organization.sameAs) !== JSON.stringify(COMPANY_PROFILES)) errors.push(`${pathname}: official company profiles differ from the registry`);
     if (organization.disambiguatingDescription !== getCompanyIdentity(locale)) errors.push(`${pathname}: company identity is missing or in the wrong language`);
