@@ -19,6 +19,8 @@ export interface BlogCover {
 }
 
 export const BLOG_COVERS: Record<string, BlogCover> = {
+  'marque-actif-immateriel-pme': { cover: '/images/blog/illustrations/checklist-due-diligence-levee-de-fonds.webp', alt: 'Préparer un dossier de financement et documenter les actifs de la PME.' },
+  'budgeter-redevance-marque-tresorerie': { cover: REMUNERATION_IMAGE, alt: 'Budget du dirigeant, dépenses de la société et réserve de trésorerie.' },
   [REMUNERATION_SLUGS.fr]: { cover: REMUNERATION_IMAGE, alt: REMUNERATION_ALTS.fr },
   [REMUNERATION_SLUGS.en]: { cover: REMUNERATION_IMAGE, alt: REMUNERATION_ALTS.en },
   [REMUNERATION_SLUGS.es]: { cover: REMUNERATION_IMAGE, alt: REMUNERATION_ALTS.es },

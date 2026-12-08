@@ -1,6 +1,7 @@
 import { PENNYLANE_ALTERNATIVE_PATHS, pennylaneAlternativeContent } from './pennylane-alternatives';
 import { CFO_ALTERNATIVE_PATHS, cfoAlternativeContent, CFO_ALTERNATIVES_DATE } from './cfo-alternatives';
 import { REMUNERATION_GUIDE, REMUNERATION_SLUGS } from "./director-remuneration-guide";
+import remupArticles from './remup-articles.json';
 import { getFinanceStackSummary } from "./finance-stack";
 import { CFO_EXTERNE_GUIDE } from "./cfo-externe-guide";
 import { FINANCE_STACK_GUIDE, FINANCE_STACK_GUIDE_HTML } from "./finance-stack-guide";
@@ -42,6 +43,7 @@ export interface BlogPostData {
 
 export const blogPosts: Record<Locale, Record<string, BlogPostData>> = {
   fr: {
+    ...remupArticles,
     [REMUNERATION_SLUGS.fr]: REMUNERATION_GUIDE.fr,
     "essentiels-outils-tech-finance": {
       meta: { title: FINANCE_STACK_GUIDE.title, description: FINANCE_STACK_GUIDE.description },
