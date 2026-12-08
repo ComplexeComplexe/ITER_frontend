@@ -1,6 +1,7 @@
 import { PENNYLANE_ALTERNATIVE_PATHS, pennylaneAlternativeContent } from './pennylane-alternatives';
 import { CFO_ALTERNATIVE_PATHS, cfoAlternativeContent, CFO_ALTERNATIVES_DATE } from './cfo-alternatives';
 import { REMUNERATION_GUIDE, REMUNERATION_SLUGS } from "./director-remuneration-guide";
+import remupArticles from './remup-articles.json';
 import { getFinanceStackSummary } from "./finance-stack";
 import { CFO_EXTERNE_GUIDE } from "./cfo-externe-guide";
 import { FINANCE_STACK_GUIDE, FINANCE_STACK_GUIDE_HTML } from "./finance-stack-guide";
@@ -42,6 +43,7 @@ export interface BlogPostData {
 
 export const blogPosts: Record<Locale, Record<string, BlogPostData>> = {
   fr: {
+    ...remupArticles,
     [REMUNERATION_SLUGS.fr]: REMUNERATION_GUIDE.fr,
     "essentiels-outils-tech-finance": {
       meta: { title: FINANCE_STACK_GUIDE.title, description: FINANCE_STACK_GUIDE.description },
@@ -1558,7 +1560,7 @@ export const blogPosts: Record<Locale, Record<string, BlogPostData>> = {
     },
     "organiser-sa-direction-financiere": {
       meta: {
-        title: "Organizing your finance department | Iter Advisors",
+        title: "Organising your finance department | Iter Advisors",
         description: "How to structure and organize your finance department for optimal performance. Expert guide by Iter Advisors.",
       },
       breadcrumbs: {
@@ -1567,7 +1569,7 @@ export const blogPosts: Record<Locale, Record<string, BlogPostData>> = {
         blogLabel: "Blog",
         blogHref: "/en/resources/blog",
       },
-      h1: "Organizing your finance department",
+      h1: "Organising your finance department",
       content: [
         "A well-organized finance department is the backbone of any successful business. Whether you're a startup building your first finance team or a growing company looking to scale your financial operations, the right organizational structure is key to efficiency and growth.",
         "The first step is defining clear roles and responsibilities. In a small company, one person may wear many hats. As the business grows, specialization becomes important: accounting, treasury, controlling, FP&A (Financial Planning & Analysis), and strategic finance each require distinct skills.",
@@ -1918,7 +1920,7 @@ export const blogPosts: Record<Locale, Record<string, BlogPostData>> = {
         blogLabel: "Blog",
         blogHref: "/en/resources/blog",
       },
-      h1: "The modernization of the CFO role",
+      h1: "The modernisation of the CFO role",
       content: [
         "The role of the CFO (Chief Financial Officer) has evolved considerably over the past few years. Once confined to accounting oversight and reporting, today's finance director is a true strategic partner at the heart of company decisions.",
         "Digital transformation is the primary driver of this evolution. Automating repetitive tasks (data entry, bank reconciliation, reporting) frees up time for higher-value missions: strategic analysis, decision support, and risk management.",
@@ -2431,7 +2433,7 @@ export const blogPosts: Record<Locale, Record<string, BlogPostData>> = {
         blogLabel: "Blog",
         blogHref: "/es/recursos/blog",
       },
-      h1: "CFO externo: la dirección financiera que tu pyme puede pagar",
+      h1: "CFO externo: la dirección financiera que su pyme puede pagar",
       publishedDate: "2026-07-24",
       category: "CFO externo",
       htmlContent: undefined,

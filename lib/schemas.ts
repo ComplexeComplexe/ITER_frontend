@@ -223,7 +223,11 @@ export function articleSchema({
     url: url.startsWith("http") ? url : `${BASE}${url}`,
     ...(datePublished && { datePublished }),
     ...(dateModified && { dateModified }),
-    author: authorUrl ? { "@id": editorialPersonId(authorUrl) } : authorName === "Iter Advisors" ? { "@id": ORGANIZATION_ID } : { "@type": "Person", name: authorName },
+    author: authorUrl
+      ? new URL(authorUrl, BASE).origin === BASE
+        ? { "@id": editorialPersonId(authorUrl) }
+        : { "@type": "Person", name: authorName, url: absoluteSchemaUrl(authorUrl) }
+      : authorName === "Iter Advisors" ? { "@id": ORGANIZATION_ID } : { "@type": "Person", name: authorName },
     publisher: { "@id": ORGANIZATION_ID },
     ...(imageSrc && {
       image: {

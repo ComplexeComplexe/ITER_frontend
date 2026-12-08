@@ -18,6 +18,7 @@ const common = { publishedDate: '2026-10-21', updatedDate: '2026-10-21', author:
 export const REMUNERATION_GUIDE: Record<Locale, BlogPostData> = {
   fr: {
     ...common,
+    updatedDate: '2026-12-08',
     meta: {
       title: 'Rémunération du dirigeant et trésorerie | Iter Advisors',
       description: 'Construisez un budget de rémunération compatible avec la trésorerie de votre PME : coût complet, calendrier, scénarios et validations nécessaires.',
@@ -49,6 +50,7 @@ export const REMUNERATION_GUIDE: Record<Locale, BlogPostData> = {
 <p>La redevance de marque relève d’une autre logique : elle rémunère un droit d’exploitation. Elle suppose notamment d’examiner la propriété de la marque, sa valeur économique, son utilisation et les conditions du contrat. Elle ne doit pas être traitée comme une simple ligne de rémunération interchangeable avec un salaire.</p>
 <p>Le <a href="https://remup.fr/blog/redevance-de-marque-2026/">guide de RemUp sur la redevance de marque</a> présente l’approche de ce spécialiste. Pour le DAF, l’étape suivante consiste à intégrer les hypothèses du projet dans les comptes prévisionnels et le calendrier des paiements. La qualification et les conséquences juridiques, fiscales et sociales restent à valider avec les conseils compétents.</p>
 <p>Une économie d’impôt estimée ne suffit pas à démontrer qu’un dispositif convient à l’entreprise. Il faut aussi examiner les frais, les obligations et les sorties de trésorerie qu’il entraîne.</p>
+<p>Pour étudier ce flux en détail, notre contribution invitée explique <a href="/ressources/blog/budgeter-redevance-marque-tresorerie">comment budgéter une redevance de marque dans la trésorerie d’une PME</a>. Elle complète les points sur la <a href="/ressources/blog/marque-actif-immateriel-pme">valorisation et la propriété de la marque</a>, avant toute décision contractuelle.</p>
 <h2 id="previsionnel">Comment intégrer la rémunération au prévisionnel de trésorerie ?</h2>
 <p>Le budget annuel montre le coût global. Le prévisionnel de trésorerie révèle les moments où l’entreprise devra effectivement mobiliser l’argent.</p>
 <p>Les versements au dirigeant doivent y apparaître aux côtés des salaires, fournisseurs, impôts, remboursements d’emprunts et investissements. Les encaissements clients doivent être positionnés à leur date probable de règlement.</p>
