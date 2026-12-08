@@ -550,7 +550,7 @@
             "label": "Critères de résidence fiscale : Agencia Tributaria"
           },
           {
-            "href": "https://www.impots.gouv.fr/international-particulier",
+            "href": "https://www.impots.gouv.fr/particulier/je-pars-letranger-ou-jarrive-en-france",
             "label": "Obligations internationales : impots.gouv.fr"
           }
         ]
@@ -583,7 +583,7 @@
             "label": "Tax-residence criteria: Agencia Tributaria"
           },
           {
-            "href": "https://www.impots.gouv.fr/international-particulier",
+            "href": "https://www.impots.gouv.fr/particulier/je-pars-letranger-ou-jarrive-en-france",
             "label": "International tax obligations: French tax authority"
           }
         ]
@@ -616,7 +616,7 @@
             "label": "Criterios de residencia: Agencia Tributaria"
           },
           {
-            "href": "https://www.impots.gouv.fr/international-particulier",
+            "href": "https://www.impots.gouv.fr/particulier/je-pars-letranger-ou-jarrive-en-france",
             "label": "Obligaciones internacionales: administración francesa"
           }
         ]
