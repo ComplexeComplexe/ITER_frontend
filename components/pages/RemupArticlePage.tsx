@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import articles from '@/lib/content/remup-articles.json';
 import { BLOG_ILLUSTRATIONS } from '@/lib/blog-illustrations';
 import { estimateReadMinutes } from '@/lib/blog-read-time';
-import { extractToc } from '@/lib/blog-toc';
+import { extractToc, injectHeadingIds } from '@/lib/blog-toc';
 import { transformArticleHtml } from '@/lib/blog-html-transform';
 import BlogPostPageRefonte from './BlogPostPageRefonte';
 
@@ -24,13 +24,14 @@ export function remupMetadata(slug: RemupSlug): Metadata {
 
 export default function RemupArticlePage({ slug }: { slug: RemupSlug }) {
   const post = articles[slug];
-  const html = transformArticleHtml(post.htmlContent);
+  const content = injectHeadingIds(post.htmlContent);
+  const html = transformArticleHtml(content);
   return <BlogPostPageRefonte
     locale="fr" slug={slug} breadcrumbs={post.breadcrumbs} category={post.category}
     title={post.h1} dek={post.meta.description}
     author={{ name: 'Eliott Godet', url: 'https://remup.fr/equipe/eliott-godet/', jobTitle: 'Cofondateur de RemUp · contribution invitée' }}
     readingTime={estimateReadMinutes(post.htmlContent)} datePublished={post.publishedDate} dateModified={post.updatedDate}
-    toc={extractToc(post.htmlContent)} metaDescription={post.meta.description}
+    toc={extractToc(content)} metaDescription={post.meta.description}
     faqItems={html.faqs.map(item => ({ question: item.question, answer: item.answer }))}
     relatedArticles={Object.entries(articles).filter(([key]) => key !== slug).map(([key, article]) => ({ url: `/ressources/blog/${key}`, title: article.h1, category: article.category }))}
   ><div dangerouslySetInnerHTML={{ __html: html.html }} /></BlogPostPageRefonte>;
