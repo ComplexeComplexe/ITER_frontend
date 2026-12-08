@@ -1920,7 +1920,7 @@ export const blogPosts: Record<Locale, Record<string, BlogPostData>> = {
         blogLabel: "Blog",
         blogHref: "/en/resources/blog",
       },
-      h1: "The modernization of the CFO role",
+      h1: "The modernisation of the CFO role",
       content: [
         "The role of the CFO (Chief Financial Officer) has evolved considerably over the past few years. Once confined to accounting oversight and reporting, today's finance director is a true strategic partner at the heart of company decisions.",
         "Digital transformation is the primary driver of this evolution. Automating repetitive tasks (data entry, bank reconciliation, reporting) frees up time for higher-value missions: strategic analysis, decision support, and risk management.",
