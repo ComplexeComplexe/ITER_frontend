@@ -19,6 +19,8 @@ import type { RelatedArticleCard } from "@/lib/related-articles";
 interface BlogRelatedArticlesProps {
   locale: Locale;
   items: RelatedArticleCard[];
+  currentSlug?: string;
+  category?: string;
 }
 
 const STRINGS: Record<

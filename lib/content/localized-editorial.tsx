@@ -1,5 +1,7 @@
 import ToolFeatureEvidence from '@/components/Outils/ToolFeatureEvidence';
 import CategoryEditorial from '@/components/Outils/CategoryEditorial';
+import BlogRelatedArticles from '@/components/blog/BlogRelatedArticles';
+import { getRelatedArticles } from '@/lib/related-articles';
 import SeoDecisionAnswers from '@/components/SeoDecisionAnswers';
 import { InvoiceResourceCard } from '@/components/pages/ElectronicInvoicingPage';
 import { cloneElement, isValidElement, type ReactElement, type ReactNode } from 'react';
@@ -74,6 +76,8 @@ async function localizedTree(node: ReactNode, locale: TargetLocale): Promise<Rea
   const type = element.type as unknown as { $$typeof?: symbol; $$id?: string };
   if (element.type === ToolFeatureEvidence) return <ToolFeatureEvidence slug={original.slug as string} locale={locale} />;
   if (element.type === CategoryEditorial) return <CategoryEditorial slug={original.slug as string} locale={locale} />;
+  // Select genuinely published target-language articles before rendering their cards.
+  if (element.type === BlogRelatedArticles) return <BlogRelatedArticles locale={locale} items={getRelatedArticles(locale, original.currentSlug as string ?? '', original.category as string | undefined, 3)} />;
   if (element.type === SeoDecisionAnswers) return <SeoDecisionAnswers topic={original.topic as Parameters<typeof SeoDecisionAnswers>[0]['topic']} locale={locale} />;
   if (element.type === Footer) return <Footer locale={locale} />;
   if (element.type === InvoiceResourceCard) return <InvoiceResourceCard locale={locale} />;

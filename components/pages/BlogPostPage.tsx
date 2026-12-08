@@ -238,7 +238,7 @@ export default function BlogPostPage({
 
       {locale !== "fr" && <CTASection locale={locale} />}
 
-      <BlogRelatedArticles locale={locale} items={relatedItems} />
+      <BlogRelatedArticles locale={locale} items={relatedItems} currentSlug={slug} category={category} />
     </PageLayout>
   );
 }
