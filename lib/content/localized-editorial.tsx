@@ -77,7 +77,10 @@ async function localizedTree(node: ReactNode, locale: TargetLocale): Promise<Rea
   if (element.type === ToolFeatureEvidence) return <ToolFeatureEvidence slug={original.slug as string} locale={locale} />;
   if (element.type === CategoryEditorial) return <CategoryEditorial slug={original.slug as string} locale={locale} />;
   // Select genuinely published target-language articles before rendering their cards.
-  if (element.type === BlogRelatedArticles) return <BlogRelatedArticles locale={locale} items={getRelatedArticles(locale, original.currentSlug as string ?? '', original.category as string | undefined, 3)} />;
+  if (element.type === BlogRelatedArticles) {
+    const currentSlug = original.currentSlug ? parityHref(`/ressources/blog/${original.currentSlug}`, locale).split('/').pop() ?? '' : '';
+    return <BlogRelatedArticles locale={locale} items={getRelatedArticles(locale, currentSlug, props.category as string | undefined, 3)} />;
+  }
   if (element.type === SeoDecisionAnswers) return <SeoDecisionAnswers topic={original.topic as Parameters<typeof SeoDecisionAnswers>[0]['topic']} locale={locale} />;
   if (element.type === Footer) return <Footer locale={locale} />;
   if (element.type === InvoiceResourceCard) return <InvoiceResourceCard locale={locale} />;
