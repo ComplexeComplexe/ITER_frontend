@@ -12,6 +12,9 @@ import {
 import PageLayout from "@/components/PageLayout";
 import Breadcrumb from "@/components/Breadcrumb";
 import { ArrowRight } from "lucide-react";
+import { parityHref } from "@/lib/locale-route-map";
+import { jsonLdString } from "@/lib/schemas";
+import { absoluteSchemaUrl, ORGANIZATION_ID, WEBSITE_ID, schemaLanguage } from "@/lib/schemas/identity";
 
 /**
  * Public clients page (GEO-5).
@@ -23,8 +26,8 @@ import { ArrowRight } from "lucide-react";
  * used by The Startup CFO (the competitor that currently dominates those
  * prompts because they list named portfolio companies on their site).
  *
- * The Schema.org Organization graph below emits an explicit `mentions`
- * array — same intent for structured-data consumers.
+ * The CollectionPage describes the visible client list and references
+ * the cabinet's shared Organization identity.
  */
 export default function ClientsPage({
   locale,
@@ -56,14 +59,17 @@ export default function ClientsPage({
     "marketplace",
   ];
 
-  // Schema.org Organization with `mentions` — explicit signal to crawlers
-  // and AI training pipelines that we are connected with these brands.
+  const pageUrl = absoluteSchemaUrl(parityHref("/clients", locale));
+  // `mentions` belongs to the page, not to the cabinet's Organization.
   const schema = {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "@id": "https://www.iteradvisors.com/#organization",
-    name: "Iter Advisors",
-    url: "https://www.iteradvisors.com/",
+    "@type": "CollectionPage",
+    "@id": `${pageUrl}#webpage`,
+    name: t.h1,
+    url: pageUrl,
+    inLanguage: schemaLanguage(pageUrl),
+    isPartOf: { "@id": WEBSITE_ID },
+    publisher: { "@id": ORGANIZATION_ID },
     description: t.meta.description,
     mentions: clients.map((c) => ({
       "@type": "Organization",
@@ -76,7 +82,7 @@ export default function ClientsPage({
     <PageLayout locale={locale} cmsNavigation={cmsNavigation}>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+        dangerouslySetInnerHTML={{ __html: jsonLdString(schema) }}
       />
 
       {/* Hero */}
