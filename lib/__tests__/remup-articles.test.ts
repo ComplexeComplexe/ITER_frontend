@@ -7,6 +7,7 @@ import { REMUNERATION_GUIDE } from '@/lib/content/director-remuneration-guide';
 import { BLOG_ILLUSTRATIONS } from '@/lib/blog-illustrations';
 import { remupMetadata } from '@/components/pages/RemupArticlePage';
 import { blogHreflangDisabled } from '@/lib/blog-hreflang';
+import { articleSchema } from '@/lib/schemas';
 
 describe('RemUp guest contributions', () => {
   for (const slug of Object.keys(posts) as Array<keyof typeof posts>) {
@@ -32,5 +33,9 @@ describe('RemUp guest contributions', () => {
   it('links the existing remuneration guide to both contributions', () => {
     for (const slug of Object.keys(posts)) expect(REMUNERATION_GUIDE.fr.htmlContent).toContain(`/ressources/blog/${slug}`);
     expect(REMUNERATION_GUIDE.fr.updatedDate).toBe('2026-12-08');
+  });
+  it('describes the external guest author without inventing a profile identity on another site', () => {
+    const schema = articleSchema({ headline: 'Marque de PME', description: 'Contribution invitée', url: '/ressources/blog/marque-actif-immateriel-pme', authorName: 'Eliott Godet', authorUrl: 'https://remup.fr/equipe/eliott-godet/' });
+    expect(schema.author).toEqual({ '@type': 'Person', name: 'Eliott Godet', url: 'https://remup.fr/equipe/eliott-godet/' });
   });
 });
