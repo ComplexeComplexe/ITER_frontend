@@ -72,6 +72,7 @@ export default function FinanceServicePage({ service: sourceService, locale = "f
       { "@type": "FAQPage", mainEntity: faq.map(([question, answer]) => ({ "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer } })) },
     ],
   };
+  const linkToDafInDefinition = locale === "fr" && service.context === "organisation";
   const controlTest = locale === "fr" && service.path === "/services/controle-de-gestion-externalise";
   const copy = "text-base text-muted-foreground leading-relaxed";
   const link = "text-iter-violet underline underline-offset-4 font-medium";
@@ -86,7 +87,7 @@ export default function FinanceServicePage({ service: sourceService, locale = "f
         navigation={[{ id: "besoin", label: ui.need }, { id: "livrables", label: ui.outputs }, { id: "preuves", label: proof ? ui.caseNav : ui.teamNav }, { id: "deroulement", label: ui.method }, { id: "tarifs", label: ui.budget }, { id: "faq", label: ui.answers }]} />
       <ServiceSection id="besoin" title={service.headings?.need ?? ui.fitHeading}>
         <Aliases service={service} section="besoin" />
-        <p className={copy}>{service.definition}</p>
+        <p className={copy}>{service.definition}{linkToDafInDefinition && <> Pour arbitrer entre trésorerie, investissements et financement, découvrez notre accompagnement en <PublishedLocaleLink locale={locale} href="/daf-externalise" className={link}>direction financière externalisée</PublishedLocaleLink>.</>}</p>
         <ul className="space-y-3 list-disc pl-5 text-muted-foreground leading-relaxed">{service.signals.map(item => <li key={item}>{item}</li>)}</ul>
       </ServiceSection>
       {service.extraSections?.afterNeed?.map(section => <ExtraSection key={section.id} section={section} locale={locale} />)}
@@ -124,7 +125,7 @@ export default function FinanceServicePage({ service: sourceService, locale = "f
       <ServiceSection id="perimetre" title={service.scopeTitle}>
         <Aliases service={service} section="perimetre" />
         {service.scope.map(text => <p key={text} className={copy}>{text}</p>)}
-        <PublishedLocaleLink locale={locale} href={href("/daf-externalise")} className={link}>{service.context === "organisation" ? ui.overall : ui.position}</PublishedLocaleLink>
+        {!linkToDafInDefinition && <PublishedLocaleLink locale={locale} href={href("/daf-externalise")} className={link}>{service.context === "organisation" ? ui.overall : ui.position}</PublishedLocaleLink>}
       </ServiceSection>
       {service.extraSections?.beforeBudget?.map(section => <ExtraSection key={section.id} section={section} locale={locale} />)}
       <ServiceSection id="tarifs" title={service.budgetHeading ?? ui.quote}>
