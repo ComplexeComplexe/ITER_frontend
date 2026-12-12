@@ -694,7 +694,7 @@ export const FINANCE_SERVICES: Record<string, FinanceService> = {
       "Les validations et les relances reposent sur une seule personne.",
       "La croissance ou une nouvelle entité exige une organisation plus explicite."
     ],
-    "definition": "La gestion financière opérationnelle organise la circulation des données, les responsabilités et le calendrier de production des chiffres. Pour les factures, les paiements ou les rapprochements, la mission commence par identifier qui produit, qui contrôle et qui valide.",
+    "definition": "La gestion financière opérationnelle organise la circulation des données, les responsabilités et le calendrier de production des chiffres. Pour les factures, les paiements ou les rapprochements, la mission commence par identifier qui produit, qui contrôle et qui valide. Avant le démarrage, les travaux confiés à Iter et ceux conservés par votre équipe sont précisés au contrat.",
     "deliverables": [
       [
         "Répartition des rôles",
