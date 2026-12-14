@@ -67,7 +67,7 @@ export const PAGE_REVISIONS: Record<string, string> = {
   "/ressources/outils/spendesk": "2026-12-03",
   "/ressources/outils/upflow": "2026-12-03",
 
-  "/daf-externalise": "2026-12-03",
+  "/daf-externalise": "2026-12-14",
   "/en/fractional-cfo": "2026-12-03",
   "/es/externalizacion-daf": "2026-12-03",
   "/fractional-cfo-startups": "2026-12-03",

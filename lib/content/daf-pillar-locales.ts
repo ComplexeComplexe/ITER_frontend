@@ -13,7 +13,7 @@ export function getDafPillarContent(locale: Locale): DafPillarContent {
   const page = contractContent(resolveCompanyCopy(content[locale], locale), locale);
   return {
     ...page,
-    faq: [...page.faq, PILLAR_DECISIONS[locale].financeCoverage],
+    faq: locale === "fr" ? page.faq : [...page.faq, PILLAR_DECISIONS[locale].financeCoverage],
     hero: {
       ...page.hero,
       landmarks: locale === "fr" ? page.hero.landmarks : page.hero.landmarks.slice(0, 2),

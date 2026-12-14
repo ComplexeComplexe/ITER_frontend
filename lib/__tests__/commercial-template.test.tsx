@@ -59,6 +59,20 @@ describe("Unified commercial experience", () => {
       }
     }
   });
+  it("keeps French CFO case evidence separate from the illustrative reporting", () => {
+    const page = doc(<DafPillarPage locale="fr" />);
+    const hero = page.querySelector(".site-service-hero")!;
+    expect(hero.querySelectorAll(".site-actions a")).toHaveLength(1);
+    expect(hero.querySelector(".site-actions a")?.getAttribute("href")).toBe("/contact#daf");
+    const cases = [...page.querySelectorAll("#preuves article a")].map(a => a.getAttribute("href"));
+    expect(cases).toHaveLength(3);
+    for (const url of cases) expect(hero.querySelector(`a[href="${url}"]`)).not.toBeNull();
+    expect(page.querySelector("#preuves #exemples")).toBeNull();
+    expect(page.querySelector("#missions #exemples")?.textContent).toContain("Données fictives");
+    expect(page.querySelectorAll("#exemples figure")).toHaveLength(3);
+    expect(page.querySelectorAll("#exemples ol li")).toHaveLength(13);
+    expect(page.querySelectorAll("#formats a")).toHaveLength(5);
+  });
   it("keeps the six pillars' visible attribution, revision dates and FAQ aligned with JSON-LD", () => {
     for (const locale of ["fr", "en", "es"] as const) {
       for (const [element, author] of [

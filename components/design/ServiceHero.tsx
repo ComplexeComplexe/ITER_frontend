@@ -8,7 +8,7 @@ import { getSiteInterface } from "@/lib/content/site-interface";
 import { parityHref } from "@/lib/locale-route-map";
 
 /** Shared French commercial-page heading. Content and anchors remain page-specific. */
-export default function ServiceHero({ title, label, lead, intro, primary, secondary, summary, proof, navigation, family = "finance", locale = "fr", isRoot = false }: {
+export default function ServiceHero({ title, label, lead, intro, primary, secondary, summary, proof, navigation, family = "finance", locale = "fr", showTeamLink = true, isRoot = false }: {
   locale?: Locale;
   isRoot?: boolean;
   family?: "finance" | "rh";
@@ -20,6 +20,7 @@ export default function ServiceHero({ title, label, lead, intro, primary, second
   secondary?: { href: string; label: string };
   summary: ReadonlyArray<{ label: string; value: string }>;
   proof?: ReactNode;
+  showTeamLink?: boolean;
   navigation: ReadonlyArray<{ id: string; label: string }>;
 }) {
   const ui = getSiteInterface(locale);
@@ -42,7 +43,7 @@ export default function ServiceHero({ title, label, lead, intro, primary, second
           <aside className="site-brief" aria-label={ui.brief}>
             <p className="site-eyebrow">{ui.brief}</p>
             <dl>{summary.map(item => <div key={item.label}><dt>{item.label}</dt><dd>{item.value}</dd></div>)}</dl>
-            <Link href={parityHref("/a-propos#equipe", locale)} className="site-inline-link">{ui.team} <span aria-hidden="true" className="site-decorative-arrow">↗</span></Link>
+            {showTeamLink && <Link href={parityHref("/a-propos#equipe", locale)} className="site-inline-link">{ui.team} <span aria-hidden="true" className="site-decorative-arrow">↗</span></Link>}
           </aside>
         </div>
       </div>

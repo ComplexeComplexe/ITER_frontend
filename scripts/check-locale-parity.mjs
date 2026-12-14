@@ -5,11 +5,15 @@ const registry = JSON.parse(fs.readFileSync('lib/content/editorial-locales/regis
 const invoiceRoutes = JSON.parse(fs.readFileSync('lib/content/electronic-invoicing-routes.json', 'utf8'));
 for (const paths of Object.values(invoiceRoutes)) registry[paths.fr] = { paths, noindex: false };
 const origin = 'https://www.iteradvisors.com';
-// The reviewed DAF copy is a French-only editorial pilot. Keep its section
-// order and FAQ structure aligned without requiring the removed duplicate
-// deliverables table to be republished in French. All other routes retain
-// the complete h2/h3/table/details/form comparison.
-const sectionLevelParity = new Set(['/daf-externalise']);
+// The French pilot has its own reviewed order and FAQ. Audit both layouts explicitly.
+function checkDafPillar(item, locale, path) {
+  const sections = locale === 'fr'
+    ? ['definition', 'besoin', 'preuves', 'missions', 'formats', 'expert-comptable', 'tarifs', 'methode', 'pourquoi-iter', 'faq', 'contact']
+    : ['besoin', 'missions', 'expert-comptable', 'preuves', 'methode', 'tarifs', 'pourquoi-iter', 'faq', 'contact'];
+  const expected = [...Array(sections.length - 1).fill('h2'), ...Array(locale === 'fr' ? 6 : 12).fill('details'), 'h2'];
+  const actual = item.signature.filter(tag => tag !== 'h3' && tag !== 'table');
+  if (item.sections.join() !== sections.join() || actual.join() !== expected.join()) errors.push(`Unexpected CFO pillar layout: ${path}`);
+}
 const errors = [];
 const attr = (tag, key) => tag.match(new RegExp(`\\b${key}=["']([^"']*)["']`, 'i'))?.[1];
 const normalise = text => decodeHTML(text).replace(/\s+/g, ' ').trim();
@@ -40,6 +44,7 @@ let checked = 0;
 for (const [source, page] of Object.entries(registry)) {
   const fr = inspect(page.paths.fr);
   if (!fr) continue;
+  if (source === '/daf-externalise') checkDafPillar(fr, 'fr', source);
   if (!page.noindex && Object.values(page.paths).some(path => !fr.alternates.some(url => url?.replace(/\/$/, '') === (origin + path).replace(/\/$/, '')))) errors.push(`Incomplete French alternates: ${source}`);
   for (const locale of ['en', 'es']) {
     const path = page.paths[locale]; const target = inspect(path);
@@ -50,12 +55,12 @@ for (const [source, page] of Object.entries(registry)) {
     if (!page.noindex && Object.values(page.paths).some(path => !target.alternates.some(url => url?.replace(/\/$/, '') === (origin + path).replace(/\/$/, '')))) errors.push(`Incomplete alternates: ${path}`);
     // A blog index lists only articles published in its language. Card titles
     // can differ in number; preserve the section, table, FAQ and form checks.
-    const structure = item => source === '/ressources/blog'
-      ? item.signature.filter(tag => tag !== 'h3')
-      : sectionLevelParity.has(source)
-        ? { sections: item.sections, signature: item.signature.filter(tag => tag !== 'h3' && tag !== 'table') }
-        : item.signature;
-    if (JSON.stringify(structure(target)) !== JSON.stringify(structure(fr))) errors.push(`Section mismatch: ${path}`);
+    if (source === '/daf-externalise') {
+      checkDafPillar(target, locale, path);
+    } else {
+      const structure = item => source === '/ressources/blog' ? item.signature.filter(tag => tag !== 'h3') : item.signature;
+      if (JSON.stringify(structure(target)) !== JSON.stringify(structure(fr))) errors.push(`Section mismatch: ${path}`);
+    }
     const french = new Set(fr.strings.filter(text => (text.split(' ').length >= 4 && /\b(le|les|du|des|une|votre|vous|vos|notre|nous|avec|dans|pour|est)\b/i.test(text)) || /^(Découvrir|En savoir plus|Voir les ressources|Trésorerie|Comptabilité|Recrutement|Prénom|Nom|Société|Clôture|Prévisionnel|Partner, CFO et expert Pennylane|· relu par)$/i.test(text)));
     for (const text of target.strings) if (french.has(text)) errors.push(`Untranslated content: ${path}: ${text.slice(0, 160)}`);
   }
