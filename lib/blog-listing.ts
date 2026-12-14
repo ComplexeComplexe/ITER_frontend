@@ -1,4 +1,6 @@
-import { resolveBlogArticleHref } from "./path-localization";
+import { blogHref, resolveBlogArticleHref } from "./path-localization";
+import registry from "./content/editorial-locales/registry.json";
+import { editorialText } from "./content/editorial-text";
 /**
  * Helper that assembles the blog listing from the static
  * `lib/content/blog-posts.ts` source (instead of Strapi). It returns
@@ -98,4 +100,77 @@ export function getStaticBlogListing(locale: Locale): StrapiBlogArticle[] {
   });
 
   return articles;
+}
+
+// Dedicated pages own their headings and dates outside blogPosts. Keep these
+// listing details separate from the slugs used by generateStaticParams.
+type CardDetails = Partial<Pick<StrapiBlogArticle, "title" | "publishedDate" | "category" | "readMinutes">>;
+const dedicatedCards: Record<string, CardDetails> = {
+  "ia-finance-automatisation-direction-financiere": {
+    publishedDate: "2026-07-25", category: "IA & Finance", readMinutes: 5,
+  },
+  "les-10-outils-pour-cfos-startup": {
+    title: "10 outils CFO en startup : préparer les premiers tests",
+    publishedDate: "2026-05-01", category: "Outils & stack", readMinutes: 5,
+  },
+  "organiser-sa-direction-financiere": {
+    title: "Direction financière : comment l'organiser selon votre taille et votre stade",
+    publishedDate: "2026-10-01", category: "Organisation", readMinutes: 5,
+  },
+  "regimes-fiscaux-france-vs-espagne": {
+    publishedDate: "2026-08-31", category: "Fiscalité internationale", readMinutes: 7,
+  },
+  "checklist-due-diligence-levee-de-fonds": {
+    title: "Checklist due diligence : préparation financière complète pour la levée de fonds",
+    publishedDate: "2026-05-01", readMinutes: 6,
+  },
+  "ia-et-automatisation-des-taches-repetitives": {
+    title: "Automatisation en finance : quelles tâches traiter en premier ?",
+    category: "IA & Finance", readMinutes: 5,
+  },
+  "daf-drh-externalises-synergie": { publishedDate: "2026-10-01", category: "Organisation", readMinutes: 4 },
+  "cout-daf-externalise-tarifs-prix-2026": { category: "DAF externalisé", readMinutes: 5 },
+  "la-modernisation-du-role-de-cfo": { category: "Métier finance" },
+  "flux-de-tresorerie": { publishedDate: "2026-09-30", readMinutes: 10 },
+  "levee-de-fonds-guide": { publishedDate: "2026-09-01", readMinutes: 11 },
+  "loi-beckham-economie-impot-simulation": { publishedDate: "2026-10-09", readMinutes: 5 },
+};
+
+/** Include translated editorial routes alongside native posts, once per public URL. */
+export function blogCatalogue(locale: Locale, articles: StrapiBlogArticle[]) {
+  const prefix = blogHref(locale) + "/";
+  const byUrl = new Map<string, StrapiBlogArticle>();
+  for (const article of articles) {
+    const href = resolveBlogArticleHref(locale, article.slug);
+    // The French listing also links to guides moved to the tax section.
+    if (href && (href.startsWith(prefix) || (locale === "fr" && href.startsWith("/ressources/fiscalite/")))) {
+      byUrl.set(href, article);
+    }
+  }
+
+  // Shared routes render the translated French source, even when an older
+  // native post resolves to the same URL (for example the CFO pricing guide).
+  const translate = (text: string) => locale === "fr" ? text : editorialText(text, locale);
+  for (const page of Object.values(registry)) {
+    const href = page.paths[locale];
+    if (!page.sharedEditorial || page.noindex || !href.startsWith(prefix)) continue;
+    const slug = page.paths.fr.split("/").pop()!;
+    const post = blogPosts.fr[slug];
+    const details = dedicatedCards[slug];
+    const title = translate(details?.title ?? post?.h1 ?? page.title);
+    byUrl.set(href, {
+      id: 0,
+      documentId: slug,
+      slug,
+      title,
+      content: [],
+      excerpt: translate(post?.meta.description ?? page.description),
+      featuredImage: buildMedia(slug, title),
+      publishedDate: details?.publishedDate ?? post?.publishedDate ?? "",
+      tableOfContents: false,
+      category: details?.category ?? post?.category ?? "",
+      readMinutes: details?.readMinutes ?? post?.readingMinutes ?? estimateReadMinutes(post?.htmlContent),
+    });
+  }
+  return [...byUrl.values()].sort((a, b) => b.publishedDate.localeCompare(a.publishedDate));
 }

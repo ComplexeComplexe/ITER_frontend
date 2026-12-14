@@ -107,6 +107,28 @@ for (const path of paths) {
     errors.push(`Tool missing from hub navigation: ${path}`);
   }
 }
+// A recommended link above the grid must not mask a missing article card.
+for (const blog of ['/ressources/blog', '/en/resources/blog', '/es/recursos/blog']) {
+  const html = pages.get(blog)?.html ?? '';
+  const catalogue = html.match(/<section\b[^>]*\bdata-blog-catalogue[^>]*>([\s\S]*?)<\/section>/i)?.[1];
+  if (!catalogue) {
+    errors.push(`Missing blog catalogue: ${blog}`);
+    continue;
+  }
+  const seen = new Set();
+  for (const [tag] of catalogue.matchAll(/<a\b[^>]*>/gi)) {
+    const href = attr(tag, 'href');
+    const taxGuide = blog === '/ressources/blog' && href?.startsWith('/ressources/fiscalite/');
+    if ((!href?.startsWith(blog + '/') && !taxGuide) || !paths.has(href)) {
+      errors.push(`Invalid blog card: ${blog} -> ${href}`);
+    }
+    if (seen.has(href)) errors.push(`Duplicate blog card: ${href}`);
+    seen.add(href);
+  }
+  for (const path of paths) {
+    if (path.startsWith(blog + '/') && !seen.has(path)) errors.push(`Missing blog card: ${path}`);
+  }
+}
 if (errors.length) {
   console.error(errors.join('\n'));
   process.exit(1);
