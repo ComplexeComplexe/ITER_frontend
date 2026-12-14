@@ -1,6 +1,8 @@
 import { editorialLinkLabel, localizeEditorialLink } from "@/lib/editorial-links";
 import { Locale } from "@/lib/i18n";
 import { resolveBlogArticleHref } from "@/lib/path-localization";
+import { blogCatalogue } from "@/lib/blog-listing";
+import { editorialText } from "@/lib/content/editorial-text";
 import PageLayout from "@/components/PageLayout";
 import Breadcrumb from "@/components/Breadcrumb";
 import CTASection from "@/components/CTASection";
@@ -68,7 +70,7 @@ const content: Record<
     featuredCta: "Lire l’article",
     mostReadLabel: "Guides à consulter",
     mostReadArticles: [
-      { title: "Combien coûte un DAF externalisé en 2026 ?", href: "/ressources/blog/cout-daf-externalise-tarifs-prix-2026", category: "DAF externalisé" },
+      { title: "Comment comparer des devis de DAF externalisé", href: "/ressources/blog/cout-daf-externalise-tarifs-prix-2026", category: "DAF externalisé" },
       { title: "DAF externalisé vs DAF salarié : analyse complète", href: "/ressources/blog/daf-externalise-vs-daf-salarie", category: "DAF externalisé" },
       { title: "Checklist due diligence : préparation financière pour la levée de fonds", href: "/ressources/blog/checklist-due-diligence-levee-de-fonds", category: "Levée de fonds" },
       { title: "Cash burn : calculer son runway et anticiper sa levée de fonds", href: "/ressources/blog/cash-burn-calculer-runway-anticiper-levee", category: "Levée de fonds" },
@@ -113,7 +115,7 @@ const content: Record<
     featuredCta: "Read the article",
     mostReadLabel: "Recommended guides",
     mostReadArticles: [
-      { title: "Fractional CFO cost in 2026: pricing, packages and ROI", href: "/en/resources/blog/fractional-cfo-cost-services-2026", category: "Fractional CFO" },
+      { title: "How to compare fractional CFO quotes", href: "/en/resources/blog/fractional-cfo-cost-services-2026", category: "Fractional CFO" },
       { title: "Fractional CFO vs full-time CFO: complete comparison", href: "/en/resources/blog/fractional-cfo-vs-in-house-cfo", category: "Fractional CFO" },
       { title: "Due diligence checklist: financial preparation for fundraising", href: "/ressources/blog/checklist-due-diligence-levee-de-fonds", category: "Fundraising" },
       { title: "Cash burn: calculate your runway and prepare your raise", href: "/ressources/blog/cash-burn-calculer-runway-anticiper-levee", category: "Fundraising" },
@@ -158,7 +160,7 @@ const content: Record<
     featuredCta: "Leer el artículo",
     mostReadLabel: "Guías recomendadas",
     mostReadArticles: [
-      { title: "¿Cuánto cuesta un DAF externalizado en 2026?", href: "/es/recursos/blog/cfo-externo-pymes-precio-2026", category: "DAF externalizado" },
+      { title: "Cómo comparar presupuestos de CFO externo", href: "/es/recursos/blog/cfo-externo-pymes-precio-2026", category: "CFO externo" },
       { title: "DAF externalizado vs DAF asalariado: análisis completo", href: "/es/recursos/blog/cfo-externo-vs-cfo-en-plantilla", category: "DAF externalizado" },
       { title: "Checklist due diligence: preparación financiera para la ronda de inversión", href: "/ressources/blog/checklist-due-diligence-levee-de-fonds", category: "Inversión" },
       { title: "Cash burn: calcular el runway y anticipar la ronda", href: "/ressources/blog/cash-burn-calculer-runway-anticiper-levee", category: "Inversión" },
@@ -226,6 +228,7 @@ function formatDate(iso: string | undefined, locale: Locale): string | null {
 }
 
 const CATEGORY_LABEL_FR: Record<string, string> = {
+  "Comparaison": "Comparaisons",
   "daf-externalise": "DAF externalisé",
   "DAF externalisé": "DAF externalisé",
   "levee-de-fonds": "Levée de fonds",
@@ -242,9 +245,12 @@ const CATEGORY_LABEL_FR: Record<string, string> = {
   "Fiscalité internationale": "Fiscalité",
 };
 
-function categoryLabel(raw: string | undefined): string | null {
+function categoryLabel(raw: string | undefined, locale: Locale): string | null {
   if (!raw) return null;
-  return CATEGORY_LABEL_FR[raw] ?? raw;
+  const label = CATEGORY_LABEL_FR[raw] ?? raw;
+  if (label === "Fiscalité Espagne" && locale === "en") return "Spanish taxation";
+  if (label === "Outils & stack" && locale === "es") return "Herramientas financieras";
+  return locale === "fr" ? label : editorialText(label, locale);
 }
 
 export default function BlogListingPage({
@@ -268,9 +274,7 @@ export default function BlogListingPage({
   // Strapi shape and we keep typing tight.
   // Un article sans URL propre dans cette locale ne peut pas être proposé :
   // sa carte renverrait vers une redirection, voire vers ce listing même.
-  const listable = (articles ?? []).filter(
-    (a) => resolveBlogArticleHref(locale, a.slug) !== null,
-  );
+  const listable = blogCatalogue(locale, articles ?? []);
 
   const fullCards =
     listable.length > 0
@@ -287,7 +291,7 @@ export default function BlogListingPage({
             href: resolveBlogArticleHref(locale, a.slug) as string,
             image: imageUrl || "/images/logos/iter-advisors-brand.png", // Ahrefs T-404 (2026-06-08): placeholder.webp missing → og-default
             alt,
-            category: categoryLabel(a.category),
+            category: categoryLabel(a.category, locale),
             date: formatDate(a.publishedDate, locale),
             readMinutes: a.readMinutes,
             ctaLabel: t.discoverByKind[kind] ?? t.discover,
@@ -358,7 +362,7 @@ export default function BlogListingPage({
         </div>
       </section>
 
-      <section className="bg-background pb-24 lg:pb-16">
+      <section data-blog-catalogue="" className="bg-background pb-24 lg:pb-16">
         <div className="container">
           {featured && (
             <BlogFeaturedCard
