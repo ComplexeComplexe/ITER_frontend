@@ -161,7 +161,7 @@ const content: Record<
     mostReadLabel: "Guías recomendadas",
     mostReadArticles: [
       { title: "Cómo comparar presupuestos de CFO externo", href: "/es/recursos/blog/cfo-externo-pymes-precio-2026", category: "CFO externo" },
-      { title: "DAF externalizado vs DAF asalariado: análisis completo", href: "/es/recursos/blog/cfo-externo-vs-cfo-en-plantilla", category: "DAF externalizado" },
+      { title: "CFO empleado o externalizado: ¿qué opción elegir?", href: "/es/recursos/blog/cfo-externo-vs-cfo-en-plantilla", category: "CFO externo" },
       { title: "Checklist due diligence: preparación financiera para la ronda de inversión", href: "/ressources/blog/checklist-due-diligence-levee-de-fonds", category: "Inversión" },
       { title: "Cash burn: calcular el runway y anticipar la ronda", href: "/ressources/blog/cash-burn-calculer-runway-anticiper-levee", category: "Inversión" },
       { title: "Regímenes fiscales: Francia vs España — Comparativa completa 2026", href: "/es/recursos/blog/regimes-fiscaux-france-vs-espagne", category: "Fiscalidad" },
@@ -243,6 +243,7 @@ const CATEGORY_LABEL_FR: Record<string, string> = {
   "rh-paie": "RH & Paie",
   Externalisation: "Externalisation",
   "Fiscalité internationale": "Fiscalité",
+  "fiscalite-internationale": "Fiscalité",
 };
 
 function categoryLabel(raw: string | undefined, locale: Locale): string | null {
