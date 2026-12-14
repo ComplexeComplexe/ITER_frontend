@@ -21,16 +21,19 @@ const blocks = (html: string) => [...html.matchAll(/data-block-key="([^"]+)"/g)]
 const base = "https://www.iteradvisors.com";
 
 describe("reviewed locale parity", () => {
-  it("renders the same nine pillar sections and one visible H1 in each language", () => {
-    const expected = ["besoin", "missions", "expert-comptable", "preuves", "methode", "tarifs", "pourquoi-iter", "faq", "contact"];
+  it("renders the approved pillar structure and one visible H1 in each language", () => {
+    const translated = ["besoin", "missions", "expert-comptable", "preuves", "methode", "tarifs", "pourquoi-iter", "faq", "contact"];
     for (const locale of locales) {
       const html = renderToStaticMarkup(<DafPillarPage locale={locale} />);
+      const expected = locale === "fr"
+        ? ["definition", "besoin", "preuves", "missions", "formats", "expert-comptable", "tarifs", "methode", "pourquoi-iter", "faq", "contact"]
+        : translated;
       expect(blocks(html)).toEqual(expected);
       expect(html.match(/<h1[ >]/g)).toHaveLength(1);
-      expect(html.match(/<h2[ >]/g)).toHaveLength(9);
+      expect(html.match(/<h2[ >]/g)).toHaveLength(expected.length);
       const scripts = [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)].map(match => JSON.parse(match[1]));
       const faq = scripts.find(item => item["@type"] === "FAQPage");
-      expect(faq.mainEntity).toHaveLength(12);
+      expect(faq.mainEntity).toHaveLength(locale === "fr" ? 6 : 12);
       for (const question of faq.mainEntity) expect(html).toContain(question.name.replace(/&/g, "&amp;"));
       const service = scripts.find(item => item["@type"] === "Service");
       expect(service.url).toBe(`${base}${alignedPaths("/daf-externalise")![locale]}`);

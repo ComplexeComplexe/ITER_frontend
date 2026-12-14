@@ -1,50 +1,71 @@
 import { getCompanyGeography } from "@/lib/company-facts";
 /** French transactional pillar. Commercial facts stay shared with the pricing page. */
-import { CLIENTS_ACCOMPAGNES, DELAIS, ENGAGEMENT, FORMULES } from "@/lib/content/facts";
+import { ANNEE_FONDATION, CLIENTS_ACCOMPAGNES, DELAIS, ENGAGEMENT, FORMULES, VOLUME_DAF_JOURS_MOIS } from "@/lib/content/facts";
 
 export const DAF_PILLAR_PATH = "/daf-externalise";
 export const DAF_PILLAR_PUBLISHED = "2026-05-17";
-export const DAF_PILLAR_MODIFIED = "2026-12-03";
-export const DAF_PILLAR_MODIFIED_LABEL = "3 décembre 2026";
+export const DAF_PILLAR_MODIFIED = "2026-12-14";
+export const DAF_PILLAR_MODIFIED_LABEL = "14 décembre 2026";
 export const DAF_PILLAR_TRANSLATIONS_MODIFIED = "2026-12-03";
 const fmt = (n: number) => n.toLocaleString("fr-FR").replace(/ | /g, " ");
 const budget = `${fmt(FORMULES[0].prixMin)} à ${fmt(FORMULES[FORMULES.length - 1].prixMax)} € HT`;
 
+export const dafDefinition = {
+  heading: "Qu’est-ce qu’un DAF externalisé ?",
+  text: "Un DAF externalisé est un directeur administratif et financier qui accompagne une entreprise sans en être salarié. Il intervient à temps partagé ou pour une mission temporaire. Avec le dirigeant, il construit le budget, suit la trésorerie et analyse la rentabilité pour décider quand investir, recruter ou chercher un financement.",
+  rows: [
+    ["Pour qui ?", "PME, startups et scale-ups qui ont besoin d’un directeur financier à temps partiel."],
+    ["Rythme indicatif", `${VOLUME_DAF_JOURS_MOIS.min} à ${VOLUME_DAF_JOURS_MOIS.max} jours par mois selon la mission. Le forfait couvre les travaux convenus.`],
+    ["Budget indicatif", `${budget} par mois pour une mission récurrente chez Iter Advisors.`],
+    ["Premiers livrables", "Prévisionnel de trésorerie à 13 semaines, tableau de bord mensuel et revue avec le dirigeant."],
+    ["Engagement", `Sans durée minimale, avec un préavis de ${ENGAGEMENT.preavisJours} jours.`],
+  ],
+} as const;
+
+export const dafFormats = [
+  ["Suivre chaque mois le budget, les marges et la trésorerie", "DAF à temps partagé", "/daf-externalise/temps-partage"],
+  ["Remplacer un DAF ou assurer une passation", "DAF de transition", "/daf-externalise/transition"],
+  ["Estimer l’autonomie de trésorerie et préparer une levée", "CFO externalisé pour startups", "/fractional-cfo-startups"],
+  ["Analyser les écarts de marge par produit ou par client", "Contrôle de gestion externalisé", "/services/controle-de-gestion-externalise"],
+  ["Anticiper les décaissements des prochaines semaines", "Prévisionnel de trésorerie", "/services/previsionnel-tresorerie"],
+] as const;
+
 export const dafPillar = {
   meta: {
-    title: "DAF externalisé pour PME : définition, missions, tarifs",
-    description: `Un DAF externalisé pilote la finance d’une PME sans en être salarié : trésorerie, marges, financements. Missions, méthode et budget : ${budget}/mois.`,
+    title: "DAF externalisé pour PME et startups | Iter Advisors",
+    description: `Confiez votre direction financière à un DAF senior. Trésorerie, reporting et financement dès ${fmt(FORMULES[0].prixMin)} € HT/mois. ${CLIENTS_ACCOMPAGNES} entreprises accompagnées par Iter Advisors.`,
   },
   breadcrumbLabel: "DAF externalisé",
   hero: {
-    h1: "DAF externalisé pour PME",
-    lead: "Anticipez votre trésorerie, comprenez vos marges et préparez vos financements avec un DAF senior, sans recruter à temps plein.",
-    intro: "Un DAF externalisé est un directeur administratif et financier qui pilote la finance d’une PME sans en être salarié, à temps partagé ou sur une mission de transition. Il complète l’expert-comptable : votre direction financière externalisée transforme les comptes en prévisionnel de trésorerie, en reporting mensuel et en décisions prises avec le dirigeant.",
+    h1: "DAF externalisé pour PME et startups",
+    lead: "Un directeur financier senior à vos côtés, sans recruter à temps plein.",
+    intro: "Chez Iter Advisors, nous vous aidons à piloter votre trésorerie, à améliorer vos marges et à préparer vos financements.",
     landmarks: [
       { label: "Budget mensuel indicatif", value: budget },
       { label: "Démarrage indicatif", value: DELAIS.missionDemarree },
       { label: "Engagement", value: `Sans durée minimale, préavis de ${ENGAGEMENT.preavisJours} jours` },
     ],
-    proofs: [`${CLIENTS_ACCOMPAGNES} entreprises accompagnées`, getCompanyGeography("fr").presence],
-    cta: "Échanger sur mon besoin",
+    proofs: [`${CLIENTS_ACCOMPAGNES} entreprises accompagnées depuis ${ANNEE_FONDATION}`, getCompanyGeography("fr").presence],
+    cta: "Échanger avec un DAF",
   },
   nav: [
-    { id: "missions", label: "Missions" },
-    { id: "expert-comptable", label: "Expert-comptable" },
+    { id: "definition", label: "Définition" },
     { id: "preuves", label: "Cas clients" },
-    { id: "methode", label: "Fonctionnement" },
+    { id: "missions", label: "Livrables" },
+    { id: "formats", label: "Choisir sa mission" },
     { id: "tarifs", label: "Tarifs" },
+    { id: "methode", label: "Premier mois" },
     { id: "faq", label: "Questions" },
   ],
   needs: {
-    heading: "À quel moment faire appel à un DAF externalisé ?",
-    intro: "Le besoin apparaît quand les décisions deviennent plus complexes que les informations disponibles. Vous pouvez être une PME rentable, une entreprise familiale ou une startup : consultez notre offre de [CFO externalisé pour startups](/fractional-cfo-startups) pour ses enjeux spécifiques. Une levée de fonds n’est pas un préalable. Trois situations permettent de reconnaître les priorités à traiter.",
+    heading: "Quand externaliser sa direction financière ?",
+    intro: "Trois situations reviennent quand un dirigeant envisage de faire appel à un DAF.",
     items: [
-      { title: "Retrouver de la visibilité", text: "Votre carnet de commandes est rempli, mais votre trésorerie varie sans explication claire. Vous connaissez le chiffre d’affaires, moins la marge par client ou activité. La priorité est de rapprocher les chiffres, d’anticiper les encaissements et de comprendre ce qui consomme du cash avant un recrutement ou un investissement." },
-      { title: "Structurer une entreprise qui grandit", text: "Après une levée ou une phase de croissance, l’équipe en place peut manquer de temps pour produire le reporting investisseurs et analyser les marges. Le DAF répartit les responsabilités avec elle, clarifie le calendrier de clôture et choisit les indicateurs à suivre." },
-      { title: "Préparer un financement ou une opération", text: "Vous devez présenter un projet à une banque, préparer une levée ou étudier une acquisition. Le travail consiste à rendre les hypothèses explicites, tester les scénarios et organiser les documents demandés. Ces projets font l’objet d’un périmètre précis, distinct du suivi mensuel lorsqu’ils le nécessitent." },
+      { title: "Les commandes augmentent et la trésorerie baisse", text: "Vous achetez vos stocks avant de livrer et vos clients paient à 60 jours. Le DAF chiffre le décalage et vérifie si vous pouvez financer la prochaine commande." },
+      { title: "Le chiffre d’affaires progresse plus vite que la marge", text: "Un nouveau distributeur propose de doubler ses volumes contre une remise. Le DAF calcule ce qu’il vous reste après remises, transport et retours avant de renégocier le contrat." },
+      { title: "Une banque vous demande un plan de financement", text: "Vous souhaitez ouvrir un deuxième site. Le DAF teste le montant à emprunter et votre capacité de remboursement si l’ouverture prend trois mois de retard." },
     ],
-    note: "Si vous cherchez uniquement une tenue comptable, ou une présence de direction à temps plein, le dispositif à temps partagé doit être comparé aux autres solutions avant de décider.",
+    note: "Si votre seul besoin est de tenir les comptes, commencez par votre expert-comptable. Si vous avez besoin d’un directeur financier sur place tous les jours dans la durée, envisagez un recrutement.",
   },
   missions: {
     overview: ["Pilotage : le DAF construit le budget, les prévisions et le plan de trésorerie avec le dirigeant.", "Contrôle de gestion : le DAF met en place les tableaux de bord et suit les marges.", "Trésorerie : le DAF suit le BFR et les encaissements, et prépare les échanges bancaires.", "Financement : le DAF prépare les données et les scénarios d’une levée, d’un dossier bancaire ou d’un recrutement.", "Décision : le DAF prépare les arbitrages ; les pouvoirs de signature et de paiement restent définis par les délégations convenues."],
@@ -65,13 +86,14 @@ export const dafPillar = {
       ],
     },
   },
-  accounting: {"heading": "DAF externalisé ou expert-comptable", "text": "L’expert-comptable produit les comptes et les déclarations selon sa lettre de mission. Le DAF externalisé utilise ces comptes pour prévoir, piloter et préparer les décisions du dirigeant ; il complète la mission du cabinet comptable."},
+  accounting: { heading: "DAF externalisé ou expert-comptable", text: "L’expert-comptable établit les comptes et les déclarations selon sa lettre de mission. À partir de ces comptes et des données commerciales, le DAF prépare les décisions à venir. Les deux conviennent avec vous du calendrier de clôture et des chiffres à partager." },
   cases: {
-    heading: "Exemples de missions de direction financière externalisée",
-    intro: "Deux missions, deux besoins : construire une fonction finance pour une PME et préparer les opérations d’une cleantech en croissance.",
+    heading: "Trois missions de DAF externalisé chez nos clients",
+    intro: "Les dirigeants d’Opti Digital, de Seasonly et de SolarMente nous ont confié des missions différentes.",
     items: [
-      { company: "Opti Digital", title: "Structurer la fonction finance dans la durée", text: "Cette PME adtech devait construire sa fonction finance, migrer son ERP et préparer un financement pour soutenir sa croissance sans ouvrir son capital.", takeaway: "L’accompagnement a associé le pilotage récurrent aux chantiers de structuration, avec les conseils externes pour les sujets fiscaux et juridiques.", href: "/ressources/cas-clients/opti-digital-structuration-financement", linkLabel: "Voir la mission Opti Digital" },
-      { company: "SolarMente", title: "Préparer une levée et une acquisition", text: "Sur la période 2022 à 2024, cette cleantech devait structurer sa fonction finance pour préparer une levée internationale et une opération de croissance externe.", takeaway: "Iter a accompagné la préparation financière de ces opérations et l’intégration de l’acquisition d’Eltex en 2024, aux côtés des dirigeants et de leurs conseils.", href: "/ressources/cas-clients/solarmente-serie-b-cleantech", linkLabel: "Voir la mission SolarMente" },
+      { company: "Opti Digital", title: "Financer la croissance sans ouvrir le capital", text: "Cette PME de l’adtech devait structurer sa direction financière et changer d’ERP.", takeaway: "Iter a accompagné la migration, organisé le reporting et préparé un financement non dilutif.", href: "/ressources/cas-clients/opti-digital-structuration-financement", linkLabel: "Voir la mission Opti Digital" },
+      { company: "Seasonly", title: "Comprendre la marge par canal", text: "Pour cette marque de cosmétiques, la rentabilité dépend du canal de vente et des stocks à financer.", takeaway: "Iter a rapproché le suivi des marges par canal, des stocks et du besoin en fonds de roulement (BFR) pour anticiper les besoins de trésorerie.", href: "/ressources/cas-clients/seasonly-marge-par-canal-bfr", linkLabel: "Voir la mission Seasonly" },
+      { company: "SolarMente", title: "Préparer une levée et une acquisition", text: "Cette cleantech préparait une levée de fonds internationale et une opération de croissance externe.", takeaway: "Iter a accompagné la préparation financière des deux opérations, puis l’intégration d’Eltex en 2024 avec les dirigeants et leurs conseils.", href: "/ressources/cas-clients/solarmente-serie-b-cleantech", linkLabel: "Voir la mission SolarMente" },
     ],
     quote: {
       text: "leur capacité à nous challenger et à nous éclairer dans nos prises de décisions stratégiques.",
@@ -94,12 +116,11 @@ export const dafPillar = {
   },
   pricing: {
     heading: "Quel est le tarif d’un DAF externalisé ?",
-    intro: `La fourchette indicative des missions récurrentes Iter va de ${budget} par mois. Le forfait porte sur un périmètre de travail et un niveau de séniorité définis au devis. Les volumes de jours présentés dans les formules sont indicatifs : ils ne constituent pas un crédit d’heures.`,
+    intro: `Chez Iter Advisors, une mission récurrente coûte généralement de ${budget} par mois. Le devis précise les livrables, la fréquence des échanges et le profil qui vous accompagne.`,
     paragraphs: [
-      "Le budget dépend des livrables, du nombre d’entités, de la qualité des données et de la complexité de votre organisation.",
-      "Le socle Essentiel comprend notamment un reporting mensuel, un prévisionnel de trésorerie et une revue finance. Les autres formules élargissent le périmètre selon les besoins. Les projets ponctuels et les missions de transition font l’objet d’un chiffrage distinct ; une levée de fonds ou une acquisition n’est pas incluse par défaut dans toute mission récurrente.",
-      `${ENGAGEMENT.formulation} Aucun dépassement n’est facturé sans avenant signé. Le devis précise les contributions attendues de votre équipe et les conditions de révision.`,
-      "Pour examiner le périmètre, la disponibilité et les frais, consultez notre [méthode pour comparer des devis de DAF externalisé](/ressources/blog/cout-daf-externalise-tarifs-prix-2026).",
+      "La formule Essentiel comprend un reporting mensuel, un prévisionnel de trésorerie et une revue financière. Le nombre d’entités, la qualité des données et la complexité des analyses font varier le budget.",
+      "Une mission de transition, une levée ou une acquisition font l’objet d’un chiffrage distinct. Aucun dépassement n’est facturé sans avenant signé.",
+      "Pour comparer deux offres à périmètre équivalent, consultez notre [guide pour comparer des devis de DAF externalisé](/ressources/blog/cout-daf-externalise-tarifs-prix-2026).",
     ],
     link: { href: "/daf-externalise/tarifs", label: "Consulter les formules et les tarifs détaillés" },
   },
@@ -113,21 +134,16 @@ export const dafPillar = {
     slugs: ["sebastien-doat", "florent-greth"],
   },
   faq: [
-    {"question": "Qu’est-ce qu’un DAF externalisé ?", "answer": "Un DAF externalisé est un directeur administratif et financier qui pilote la finance d’une PME sans en être salarié. Il peut intervenir à temps partagé ou sur une mission temporaire de transition. Son rôle complète les travaux de l’expert-comptable, selon les responsabilités convenues."},
-    {"question": "Quelle différence entre un DAF externalisé et un expert-comptable ?", "answer": "L’expert-comptable produit les comptes et les déclarations selon sa lettre de mission. Le DAF externalisé utilise ces comptes pour prévoir, piloter et préparer les décisions du dirigeant ; il complète la mission du cabinet comptable."},
-    { question: "Combien coûte un DAF externalisé ?", answer: `Chez Iter Advisors, l’accompagnement récurrent se situe dans une fourchette indicative de ${budget} par mois selon le périmètre et le profil ; consultez les [tarifs du DAF externalisé](/daf-externalise/tarifs).` },
-    {"question": "Quelle différence entre DAF externalisé, temps partagé et transition ?", "answer": "DAF externalisé décrit le recours à une direction financière extérieure à l’entreprise. Le temps partagé est un format récurrent, généralement quelques jours par mois. La transition est une mission temporaire de remplacement ou de transformation, dont la durée et la disponibilité sont convenues au cadrage."},
-
-    { question: "Dois-je changer d’expert-comptable ?", answer: "L’intervention du DAF n’implique pas, en elle-même, de changer de cabinet. L’expert-comptable produit et sécurise l’information comptable et fiscale selon sa lettre de mission ; le DAF organise son utilisation pour piloter. Les échanges et responsabilités sont définis ensemble. [Pour aller plus loin, comparez les rôles du DAF et de l’expert-comptable](/ressources/blog/daf-externalise-vs-expert-comptable)." },
-    { question: "Faut-il changer nos logiciels ?", answer: "Un changement ne doit pas être un préalable automatique. L’existant est examiné avant de proposer une évolution : données accessibles, fiabilité et temps de traitement. Une migration éventuelle doit avoir un objectif, un coût et un périmètre définis. [Notre approche de l’IA en finance détaille cette méthode](/ressources/ia-finance)." },
-    { question: "Qui garde la décision et les autorisations de paiement ?", answer: "Le dirigeant conserve les décisions et les autorisations de paiement. Les analyses du DAF servent à préparer les arbitrages. Les accès aux outils doivent correspondre aux tâches confiées ; toute délégation éventuelle nécessite un cadre explicite, distinct d’un simple accès aux informations financières." },
-    { question: "Comment préparer la fin d’une mission ?", answer: `Le préavis est de ${ENGAGEMENT.preavisJours} jours. Faites préciser au contrat les modalités de restitution des fichiers, la documentation et la passation à votre équipe ou au prochain intervenant. Ces points doivent être abordés dès le cadrage, avec les règles d’accès et de confidentialité applicables aux données.` },
-    { question: "Et si nous avons besoin d’un DAF à temps plein ?", answer: "Une présence quotidienne durable peut justifier un recrutement. Pour un remplacement ou une transformation temporaire, le [DAF de transition](/daf-externalise/transition) est une autre réponse. Le [temps partagé](/daf-externalise/temps-partage) convient à un besoin récurrent dont le volume reste partiel : ces dispositifs se choisissent selon la charge réelle." },
-    { question: "Accompagnez-vous aussi les startups ?", answer: "Oui. Les priorités peuvent inclure le suivi de trésorerie, le reporting investisseurs et la préparation d’un financement. Le niveau d’intervention dépend de l’organisation et des données disponibles, pas seulement du tour de financement. La page [CFO externalisé pour startups](/fractional-cfo-startups) détaille cet accompagnement." },
+    { question: "Comment choisir un cabinet de DAF externalisé ?", answer: "Demandez à rencontrer la personne qui suivra votre dossier. Présentez-lui une décision à prendre ce trimestre et demandez quel livrable elle utiliserait, avec quelles données et dans quel délai. Voici [les critères pour choisir un cabinet de DAF externalisé](/ressources/blog/choisir-cabinet-daf-externalise)." },
+    { question: "Dois-je changer d’expert-comptable ?", answer: "Non. Votre cabinet peut continuer à produire les comptes. Le DAF s’accorde avec lui sur les dates de transmission, le détail des écritures et les points à vérifier avant chaque revue. [Comparer les rôles du DAF et de l’expert-comptable](/ressources/blog/daf-externalise-vs-expert-comptable)." },
+    { question: "Qui sera mon interlocuteur au quotidien ?", answer: "Le cadrage précise qui prépare les chiffres, anime la revue et répond à vos questions entre deux réunions. Demandez aussi quel associé supervise la mission et qui pourra prendre le relais en cas d’absence." },
+    { question: "Mon DAF sera-t-il disponible en cas d’urgence ?", answer: "La disponibilité dépend du rythme convenu. Si une échéance bancaire ou une paie risque de poser problème, signalez-la dès le départ pour convenir d’un interlocuteur, du canal à utiliser et du délai de réponse attendu." },
+    { question: "Comment protéger mes données financières ?", answer: "Limitez les accès aux données nécessaires à la mission. Pour suivre les soldes, un accès bancaire en lecture seule suffit. Vous gardez la décision et les autorisations de paiement, sauf délégation explicite. Précisez au contrat les règles de confidentialité et de retrait des accès." },
+    { question: "Comment arrêter la mission ou recruter un DAF en interne ?", answer: `Le préavis est de ${ENGAGEMENT.preavisJours} jours. Prévoyez la restitution des fichiers, la documentation des modèles et une revue des échéances avec votre équipe ou votre futur DAF. Vérifiez ensuite que les accès ont été retirés.` },
   ],
   contact: {
     heading: "Échangeons sur votre situation",
-    text: "Décrivez votre priorité, votre organisation actuelle et votre échéance. Nous vous recontactons pour préciser le besoin et convenir d’un échange. Il servira à identifier un périmètre utile et les informations nécessaires à une proposition. Aucun rendez-vous n’est réservé automatiquement par le formulaire.",
+    text: "Quelle décision devez-vous prendre et à quelle échéance ? Indiquez-nous votre priorité et l’organisation actuelle de votre équipe. Nous vous recontactons pour convenir d’un échange.",
     href: "/contact#daf",
   },
 } as const;
