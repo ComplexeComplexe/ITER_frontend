@@ -720,6 +720,7 @@ export const glossaryEntries: Record<Locale, Partial<Record<GlossaryEntrySlug, G
         {
           content: [
             "**Un DRH externalisé** est un directeur des ressources humaines qui accompagne une entreprise sans en être salarié à temps plein. Il organise les priorités RH avec le dirigeant et les managers. La mission peut être récurrente à temps partagé ou ponctuelle, selon le besoin.",
+            "Pour voir comment se déroule une intervention, consultez les [missions de DRH externalisé chez Iter Advisors](/drh-externalise), avec des exemples de travaux menés par Borith Biv.",
           ],
         },
         {
@@ -735,7 +736,7 @@ export const glossaryEntries: Record<Locale, Partial<Record<GlossaryEntrySlug, G
           heading: "DRH externalisé vs DRH à temps partagé",
           content: [
             "L’externalisation décrit le recours à une direction RH extérieure. Le **temps partagé** est une modalité récurrente : la présence, les livrables et les moyens de contact sont convenus pour travailler dans la durée. Une mission ponctuelle répond à un besoin délimité.",
-            "La page **[DRH à temps partagé](/drh-externalise/temps-partage)** détaille la cadence, les relais internes et la passation. L’offre **[DRH externalisé](/drh-externalise)** présente le périmètre, les missions et le budget.",
+            "La page **[DRH à temps partagé](/drh-externalise/temps-partage)** détaille la cadence, les relais internes et la passation.",
           ],
         },
         {

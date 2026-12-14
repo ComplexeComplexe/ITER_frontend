@@ -56,7 +56,7 @@ interface CommercialCopy {
 }
 export const HR_COMMERCIAL_COPY = {
   fr: {
-    intro: 'Un DRH externalisé prend en charge la direction RH de votre entreprise sans être salarié à temps plein. Chez Iter Advisors, Borith Biv accompagne le dirigeant et les managers sur l’organisation, le recrutement et le suivi des priorités RH. Le périmètre précise les livrables et les responsabilités des prestataires de paie et des conseils juridiques.',
+    intro: 'Vos recrutements s’accélèrent ou vos managers vous sollicitent sur chaque décision RH ? Borith Biv convient avec vous des sujets à prendre en charge. Selon vos priorités, il prépare le plan de recrutement, les fiches de poste ou le calendrier des obligations RH. Vous gardez les décisions d’employeur.',
     budget: hrRegularBudget('fr'),
     updated: 'Mis à jour le',
     contactTitle: 'Quelles priorités RH souhaitez-vous traiter ?',

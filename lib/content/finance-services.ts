@@ -333,7 +333,7 @@ export const FINANCE_SERVICES: Record<string, FinanceService> = {
     "path": "/services/controle-de-gestion-externalise",
     "label": "Contrôle de gestion externalisé",
     "title": "Contrôle de gestion externalisé pour PME : budget et marges",
-    "description": "Budget, marges et reporting : un contrôle de gestion externalisé pour comprendre vos résultats. Livrables, revue mensuelle et articulation avec vos équipes.",
+    "description": "Suivez la marge par activité et comparez vos résultats au budget avec un contrôleur de gestion externalisé. Découvrez un exemple de tableau de bord mensuel.",
     "headline": "Contrôle de gestion externalisé",
     "promise": "Comprendre vos marges. Donner une suite à vos chiffres.",
     "intro": "Vos comptes disent ce qui s’est passé. Le contrôle de gestion rapproche ces résultats de vos objectifs et de l’activité réelle, pour identifier les écarts et préparer les décisions avec les responsables.",
@@ -363,7 +363,7 @@ export const FINANCE_SERVICES: Record<string, FinanceService> = {
       "Les reportings demandent beaucoup de manipulations et arrivent après les décisions.",
       "Les écarts au budget sont constatés sans explication ni responsable identifié."
     ],
-    "definition": "Externaliser le contrôle de gestion consiste à confier tout ou partie du budget, du reporting et de l’analyse de performance à un intervenant dédié. Le travail part des données comptables et opérationnelles, puis les relie aux décisions de votre entreprise.",
+    "definition": "En contrôle de gestion externalisé, votre contrôleur rapproche les ventes et les coûts pour calculer la marge par activité. En revue mensuelle, vous examinez les écarts au budget et décidez quelles dépenses ou prévisions ajuster.",
     "deliverables": [
       [
         "Tableau de bord",
@@ -694,7 +694,7 @@ export const FINANCE_SERVICES: Record<string, FinanceService> = {
       "Les validations et les relances reposent sur une seule personne.",
       "La croissance ou une nouvelle entité exige une organisation plus explicite."
     ],
-    "definition": "La gestion financière opérationnelle organise la circulation des données, les responsabilités et le calendrier de production des chiffres. Pour les factures, les paiements ou les rapprochements, la mission commence par identifier qui produit, qui contrôle et qui valide. Le DAF externalisé traite le pilotage et les arbitrages de direction ; les travaux confiés à Iter et ceux conservés par votre équipe sont précisés au contrat.",
+    "definition": "La gestion financière opérationnelle organise la circulation des données, les responsabilités et le calendrier de production des chiffres. Pour les factures, les paiements ou les rapprochements, la mission commence par identifier qui produit, qui contrôle et qui valide. Avant le démarrage, les travaux confiés à Iter et ceux conservés par votre équipe sont précisés au contrat.",
     "deliverables": [
       [
         "Répartition des rôles",
