@@ -16,7 +16,7 @@ export function invoiceApprovalMetadata(locale: Locale) {
 
 const copy = {
   fr: {
-    dek: 'Oui, si votre entreprise a déjà donné son accord pour ce type de facture. Sur la facture, l’IA lit « 100 chaises ». Qui vérifie combien sont descendues du camion ?',
+    dek: 'Oui, si vous avez autorisé la validation automatique. Mais approuver une facture et déclencher le virement sont deux décisions distinctes. L’IA lit « 100 chaises ». Qui vérifie combien sont descendues du camion ?',
     titles: ['Qui donne le bon à payer ?', 'Les 20 chaises qui manquent', 'Quand faut-il suspendre la validation ?', 'Le test à faire avant d’activer l’automatisation'],
     news: 'En décembre 2026, Payhawk a annoncé le déploiement progressif d’un agent capable d’approuver certaines dépenses conformes aux règles de l’entreprise. Son',
     release: 'annonce Winter ’26',
@@ -32,7 +32,8 @@ const copy = {
     amounts: [['Commande et facture', '100 × 48 € HT = 4 800 € HT'], ['Réception signée', '80 × 48 € HT = 3 840 € HT'], ['Écart à justifier', '20 × 48 € HT = 960 € HT']],
     match: 'Le rapprochement à trois voies',
     explanation: 'ajoute à la commande et à la facture la quantité effectivement réceptionnée. Ici, le montant passe sous le seuil et le prix unitaire est exact. Seul le bon de réception permet de repérer les 20 chaises manquantes.',
-    decision: 'À la place du responsable des paiements, nous mettrions les 4 800 € en attente. Il suffit parfois d’un appel à la personne qui a réceptionné la livraison pour comprendre l’écart. Les 3 840 € représentent ce qui a été reçu. Ils ne constituent pas une consigne de virement partiel.',
+    hold: 'Nous suspendrions la validation de la facture entière.',
+    decision: 'L’écart de 960 € HT suffit à bloquer les 4 800 € HT. Appelez la personne qui a signé le bon de réception. Les 3 840 € HT correspondent aux chaises reçues. Un paiement partiel demanderait un accord distinct.',
     exceptions: [
       ['Les 20 chaises sont restées chez le fournisseur.', 'L’acheteur demande une facture rectifiée ou convient d’une seconde livraison et documente la suite.'],
       ['Elles sont dans un autre bureau.', 'La personne qui les a reçues joint le second bon. La comptabilité relance alors le contrôle.'],
@@ -40,11 +41,11 @@ const copy = {
     ],
     test: 'Dans un environnement sans connexion bancaire active, faites passer trois variantes de la même commande. Utilisez une copie vierge pour chaque essai.',
     trials: ['100 chaises reçues. La facture suit le circuit prévu pour une livraison conforme.', '80 chaises reçues. La facture reste en attente chez un responsable identifié.', '100 chaises reçues, puis la même facture envoyée une deuxième fois. Le doublon est signalé avant tout second paiement.'],
-    end: 'Demandez ensuite à un collègue qui n’a pas assisté au test de retrouver la pièce, la règle appliquée et la décision dans le journal. S’il ne peut pas expliquer pourquoi les 960 € ont été bloqués ou libérés, gardez la validation manuelle sur ce cas.',
+    end: 'Demandez à un collègue de retrouver dans le journal le bon de réception et la règle qui a bloqué la facture de 4 800 €. S’il ne peut pas identifier qui a le droit de la débloquer, gardez la validation manuelle.',
     more: 'Pour aller plus loin', agents: 'Les tâches à confier aux agents IA en finance', tool: 'Notre analyse de Payhawk',
   },
   en: {
-    dek: 'Yes, if your business has already authorised that type of invoice. AI can read “100 chairs” perfectly. Who checks how many actually came off the lorry?',
+    dek: 'Yes, if you have enabled automatic approval. Approving an invoice and releasing a payment are separate decisions. AI reads “100 chairs”. Who checks how many came off the lorry?',
     titles: ['Who signs off on the invoice?', 'The case of the 20 missing chairs', 'When should you put an invoice on hold?', 'Three tests to run before going live'],
     news: 'In December 2026, Payhawk announced a phased rollout of an agent that can approve certain expenses within company policy. Its',
     release: 'Winter ’26 release notes',
@@ -60,7 +61,8 @@ const copy = {
     amounts: [['Order and invoice', '100 × €48 = €4,800 excl. VAT'], ['Signed goods receipt', '80 × €48 = €3,840 excl. VAT'], ['Unexplained difference', '20 × €48 = €960 excl. VAT']],
     match: 'A three-way match',
     explanation: 'checks the quantity received alongside the purchase order and invoice. The price per chair is right and the total falls within the limit. Only the goods receipt reveals that 20 chairs are missing.',
-    decision: 'We would keep the full €4,800 out of the payment run. A quick call to the person who signed for the delivery may explain the gap. The €3,840 is the value of the goods received. A partial payment would need its own approval.',
+    hold: 'We would put the entire invoice on hold.',
+    decision: 'The €960 discrepancy stops the full €4,800 from going through. Call whoever signed the delivery note. The €3,840 covers the chairs received. A partial payment would need separate approval.',
     exceptions: [
       ['The supplier still has the chairs.', 'The buyer requests a corrected invoice or agrees a second delivery and records the arrangement.'],
       ['They went to another office.', 'The colleague who took delivery attaches the second goods receipt. Accounts payable can now rerun the match.'],
@@ -68,11 +70,11 @@ const copy = {
     ],
     test: 'In a test environment disconnected from the bank, try three versions of the same order. Start with a clean copy each time.',
     trials: ['All 100 chairs arrive. The invoice follows the agreed approval route for a complete delivery.', 'Only 80 arrive. The invoice goes on hold and is assigned to a named reviewer.', 'All 100 arrive and the supplier sends the invoice twice. The system flags the duplicate before a second payment can go through.'],
-    end: 'Ask a colleague who missed the test to find the supporting document, the rule and the decision in the audit trail. If they cannot explain why the €960 was held or released, keep manual approval for that scenario.',
+    end: 'Ask a colleague to find the delivery note and the rule that stopped the €4,800 invoice in the audit trail. If they cannot tell who can release it, keep manual approval in place.',
     more: 'Further reading', agents: 'Which finance tasks can you delegate to AI agents?', tool: 'Our review of Payhawk',
   },
   es: {
-    dek: 'Sí, si su empresa ya ha autorizado ese tipo de factura. La IA puede leer perfectamente que se facturan 100 sillas. ¿Quién comprueba cuántas se descargaron del camión?',
+    dek: 'Sí, si ha activado la aprobación automática. Aprobar la factura y ordenar la transferencia son decisiones distintas. La IA lee «100 sillas». ¿Quién comprueba cuántas se descargaron del camión?',
     titles: ['¿Quién da el visto bueno a la factura?', 'Las 20 sillas que faltan', '¿Cuándo conviene detener el pago?', 'Tres pruebas antes de activar la automatización'],
     news: 'En diciembre de 2026, Payhawk anunció el despliegue gradual de un agente capaz de aprobar ciertos gastos que cumplen la política de la empresa. En las',
     release: 'novedades de su edición de invierno',
@@ -88,7 +90,8 @@ const copy = {
     amounts: [['Pedido y factura', '100 × 48 € = 4.800 € sin IVA'], ['Albarán firmado', '80 × 48 € = 3.840 € sin IVA'], ['Diferencia por aclarar', '20 × 48 € = 960 € sin IVA']],
     match: 'El cotejo a tres bandas',
     explanation: 'compara el pedido y la factura con la cantidad recibida. Aquí el precio unitario es correcto y el importe queda por debajo del límite. Solo el albarán permite detectar que faltan 20 sillas.',
-    decision: 'Dejaríamos los 4.800 € fuera de la remesa de pagos. Una llamada a quien firmó el albarán puede bastar para aclarar la diferencia. Los 3.840 € reflejan el valor de lo recibido. Para realizar un pago parcial haría falta una autorización específica.',
+    hold: 'Dejaríamos en suspenso la aprobación de toda la factura.',
+    decision: 'La diferencia de 960 € basta para bloquear los 4.800 €. Llame a quien firmó el albarán. Los 3.840 € corresponden a las sillas recibidas. Un pago parcial requeriría una autorización aparte.',
     exceptions: [
       ['Las sillas siguen en el almacén del proveedor.', 'Compras solicita una factura rectificativa o acuerda una segunda entrega y deja constancia del acuerdo.'],
       ['Llegaron a otra oficina.', 'Quien recibió las sillas adjunta el segundo albarán. Contabilidad vuelve a cotejar los documentos.'],
@@ -96,7 +99,7 @@ const copy = {
     ],
     test: 'En un entorno de pruebas sin conexión bancaria activa, ensaye tres variantes del mismo pedido. Utilice una copia limpia en cada prueba.',
     trials: ['Llegan las 100 sillas. La factura sigue el circuito previsto para una entrega completa.', 'Llegan 80. La factura queda pendiente de revisión y se asigna a una persona concreta.', 'Llegan las 100 y el proveedor envía dos veces la misma factura. El sistema detecta el duplicado antes de que se pague por segunda vez.'],
-    end: 'Pida a un compañero que no haya participado en la prueba que localice el justificante, la regla aplicada y la decisión en el historial. Si no puede explicar por qué se retuvieron o liberaron los 960 €, mantenga la aprobación manual en ese supuesto.',
+    end: 'Pida a un compañero que busque en el historial el albarán y la regla que bloqueó la factura de 4.800 €. Si no puede identificar quién está autorizado a desbloquearla, mantenga la aprobación manual.',
     more: 'Lecturas relacionadas', agents: 'Qué tareas financieras delegar en agentes de IA', tool: 'Nuestro análisis de Payhawk',
   },
 };
@@ -133,8 +136,8 @@ export default function InvoiceApprovalPage({ locale }: { locale: Locale }) {
     </dl>
     <p><a href={matching}>{t.match}</a> {t.explanation}</p>
     <h2 id={toc[2].id}>{toc[2].label}</h2>
-    <p>{t.decision}</p>
-    <ul>{t.exceptions.map(([label, detail]) => <li key={label}><strong>{label}</strong> {detail}</li>)}</ul>
+    <p><strong>{t.hold}</strong> {t.decision}</p>
+    <ul>{t.exceptions.map(([label, detail]) => <li key={label}>{label} {detail}</li>)}</ul>
     <h2 id={toc[3].id}>{toc[3].label}</h2>
     <p>{t.test}</p>
     <ol>{t.trials.map(trial => <li key={trial}>{trial}</li>)}</ol>
