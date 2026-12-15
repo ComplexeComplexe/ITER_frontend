@@ -1,3 +1,4 @@
+import { INVOICE_DATE, INVOICE_INSIGHT } from './invoice-approval';
 import type { Metadata } from 'next';
 import type { Locale } from '@/lib/i18n';
 
@@ -7,44 +8,44 @@ export const INSIGHT_PATHS: Record<Locale, string> = {
   en: '/en/resources/insights',
   es: '/es/recursos/analisis',
 };
-export const INSIGHTS_MODIFIED = '2026-12-02';
+export const INSIGHTS_MODIFIED = INVOICE_DATE;
 
 export const INSIGHT_COPY = {
   fr: {
     label: 'Décryptages', resources: 'Ressources', resourcesPath: '/ressources',
     title: 'Décryptages finance et vie d’entreprise | Iter Advisors',
-    description: 'Trésorerie, rémunération et décisions de dirigeant : des décryptages concrets pour comprendre les chiffres et préparer la suite.',
+    description: 'IA et factures, cash burn, BFR et rémunération. Les décryptages d’Iter Advisors pour décider à partir de vos chiffres.',
     h1: 'Les chiffres derrière vos décisions.',
-    intro: 'Trésorerie, rémunération, croissance : nos décryptages pour comprendre ce qui se joue dans la vie d’une entreprise.',
+    intro: 'Avant de payer une facture, de lever des fonds ou de vous verser un salaire, quel chiffre faut-il vérifier ?',
     selection: 'À lire', read: 'Lire le décryptage', published: 'Publié le', updated: 'Mis à jour le',
-    method: 'Du contexte, des exemples et leurs limites.',
-    methodText: 'Des contenus de l’équipe Iter, avec des exemples pédagogiques identifiés et un périmètre explicite. Les questions fiscales et sociales dépendent du pays et de votre situation.',
+    method: 'Comment lire les exemples',
+    methodText: 'Les exemples fictifs servent à refaire les calculs avec vos propres chiffres. Quand nous citons une mission, nous renvoyons à son étude de cas.',
     all: 'Tous les articles', blog: '/ressources/blog',
-    teaser: 'Comprendre les décisions qui engagent votre entreprise : trésorerie, rémunération et croissance.',
+    teaser: 'Facture à payer, client en retard, salaire à revoir. Les calculs qui changent la décision.',
   },
   en: {
     label: 'Insights', resources: 'Resources', resourcesPath: '/en/resources',
     title: 'Finance and business insights | Iter Advisors',
-    description: 'Cash flow, director remuneration and business decisions: practical insights to understand the numbers and plan your next steps.',
+    description: 'AI and invoice approval, cash burn, working capital and director pay. Iter Advisors explains how to work through the numbers.',
     h1: 'The numbers behind your decisions.',
-    intro: 'Cash flow, remuneration and growth: insights into the decisions that shape a business.',
+    intro: 'Before you pay an invoice, raise funds or set your own pay, which figure should you check?',
     selection: 'Selected reads', read: 'Read the insight', published: 'Published', updated: 'Updated',
-    method: 'Context, examples and their limits.',
-    methodText: 'Content from the Iter team, with clearly identified educational examples and an explicit scope. Tax and employment matters depend on the country and your circumstances.',
+    method: 'How to read the examples',
+    methodText: 'Use the fictional examples to run the calculations with your own figures. Where we discuss client work, we link to the case study.',
     all: 'All articles', blog: '/en/resources/blog',
-    teaser: 'Understand the decisions that shape your business: cash flow, remuneration and growth.',
+    teaser: 'An invoice to approve, a late payment, a pay rise. See how the numbers change the decision.',
   },
   es: {
     label: 'Análisis', resources: 'Recursos', resourcesPath: '/es/recursos',
     title: 'Análisis de finanzas y empresa | Iter Advisors',
-    description: 'Tesorería, remuneración y decisiones empresariales: análisis prácticos para entender las cifras y preparar los próximos pasos.',
+    description: 'IA y facturas, consumo de caja, circulante y remuneración. Análisis de Iter Advisors con ejemplos para hacer sus propios cálculos.',
     h1: 'Las cifras detrás de sus decisiones.',
-    intro: 'Tesorería, remuneración y crecimiento: análisis para entender las decisiones que marcan la vida de una empresa.',
+    intro: 'Antes de pagar una factura, buscar financiación o fijar su sueldo, ¿qué cifra conviene comprobar?',
     selection: 'Lecturas seleccionadas', read: 'Leer el análisis', published: 'Publicado el', updated: 'Actualizado el',
-    method: 'Contexto, ejemplos y sus límites.',
-    methodText: 'Contenidos del equipo Iter, con ejemplos educativos identificados y un alcance explícito. Las cuestiones fiscales y laborales dependen del país y de su situación.',
+    method: 'Cómo interpretar los ejemplos',
+    methodText: 'Sustituya los importes de los ejemplos ficticios por sus propias cifras. Cuando hablamos de un proyecto real, enlazamos al caso correspondiente.',
     all: 'Todos los artículos', blog: '/es/recursos/blog',
-    teaser: 'Entienda las decisiones que afectan a su empresa: tesorería, remuneración y crecimiento.',
+    teaser: 'Una factura pendiente, un retraso en el cobro o una subida de sueldo. Qué cambia al hacer las cuentas.',
   },
 } satisfies Record<Locale, Record<string, string>>;
 
@@ -59,6 +60,7 @@ interface Insight {
 
 /** Only published, translated articles. Dates and authors remain owned by the articles. */
 export const INSIGHTS: Insight[] = [
+  INVOICE_INSIGHT,
   {
     source: '/ressources/blog/cash-burn-calculer-runway-anticiper-levee',
     paths: {
@@ -76,14 +78,14 @@ export const INSIGHTS: Insight[] = [
     },
     category: { fr: 'Trésorerie', en: 'Cash flow', es: 'Tesorería' },
     title: {
-      fr: 'Cash burn et runway : ce que le ratio dit, et ce qu’il ne dit pas',
-      en: 'Cash burn and runway: what the ratio can and cannot tell you',
-      es: 'Cash burn y runway: qué indica el ratio y cuáles son sus límites',
+      fr: 'Cash burn et runway : combien de mois vous reste-t-il ?',
+      en: 'How long will your cash last?',
+      es: '¿Para cuántos meses tiene caja?',
     },
     excerpt: {
-      fr: 'Un solde bancaire et un burn mensuel ne suffisent pas à prévoir la suite. Comment calculer ce repère et tester ses hypothèses.',
-      en: 'A bank balance and monthly burn are not enough to predict what comes next. How to calculate the ratio and test its assumptions.',
-      es: 'El saldo bancario y el consumo mensual no bastan para prever el futuro. Cómo calcular el ratio y contrastar sus hipótesis.',
+      fr: 'Vous payez les salaires vendredi et le client règle lundi. Pourquoi huit mois de trésorerie sur le papier ne suffisent pas à écarter un découvert.',
+      en: 'Payroll is due on Friday and the customer pays on Monday. Even with eight months of runway, you could go overdrawn.',
+      es: 'Las nóminas se pagan el viernes y el cliente paga el lunes. Incluso con ocho meses de caja, la cuenta puede quedar en descubierto.',
     },
   },
   {
@@ -103,14 +105,14 @@ export const INSIGHTS: Insight[] = [
     },
     category: { fr: 'Financement du quotidien', en: 'Working capital', es: 'Capital circulante' },
     title: {
-      fr: 'Factures, stocks, paiements : où votre BFR mobilise du cash',
-      en: 'Invoices, inventory, payments: where working capital ties up cash',
-      es: 'Facturas, existencias y pagos: dónde se inmoviliza su tesorería',
+      fr: 'Sept pistes pour réduire votre BFR',
+      en: 'Seven ways to reduce working capital needs',
+      es: 'Siete formas de reducir las necesidades de circulante',
     },
     excerpt: {
-      fr: 'Sept leviers à examiner pour comprendre le décalage entre les ventes, les dépenses et les encaissements.',
-      en: 'Seven levers to examine the gap between sales, spending and cash collection.',
-      es: 'Siete palancas para analizar el desfase entre las ventas, los gastos y los cobros.',
+      fr: 'Les marchandises sont parties il y a quinze jours. La facture, elle, est toujours chez vous. Où chercher les autres décalages ?',
+      en: 'The goods left your warehouse two weeks ago. The invoice is still on your desk. Where else is cash getting tied up?',
+      es: 'La mercancía salió hace quince días. La factura sigue en su mesa. ¿Dónde más se está quedando el dinero?',
     },
   },
   {
@@ -130,14 +132,14 @@ export const INSIGHTS: Insight[] = [
     },
     category: { fr: 'Vie du dirigeant', en: 'Director decisions', es: 'Decisiones del directivo' },
     title: {
-      fr: 'Combien vous verser sans fragiliser votre entreprise ?',
-      en: 'How much can you pay yourself without weakening your business?',
-      es: '¿Cuánto puede pagarse sin debilitar su empresa?',
+      fr: 'Combien pouvez-vous vous verser ce mois-ci ?',
+      en: 'How much can you pay yourself this month?',
+      es: '¿Cuánto puede pagarse este mes?',
     },
     excerpt: {
-      fr: 'Partir du revenu personnel souhaité, puis vérifier le coût complet et le calendrier des sorties de trésorerie. Cadre juridique français.',
-      en: 'Start with the personal income you need, then check total business cost and payment dates. French legal framework.',
-      es: 'Partir de la renta personal deseada y comprobar el coste total y el calendario de pagos. Marco jurídico francés.',
+      fr: 'Dans cette PME française fictive, un retard client fait passer le solde de 12 000 € à −3 000 €. La hausse de salaire peut-elle attendre ?',
+      en: 'One late payment takes a fictional French company from €12,000 in the bank to €3,000 overdrawn. Can the pay rise wait?',
+      es: 'En esta pyme francesa ficticia, un retraso en el cobro reduce el saldo de 12.000 € a −3.000 €. ¿Puede esperar la subida?',
     },
   },
 ];

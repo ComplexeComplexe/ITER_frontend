@@ -31,8 +31,11 @@ describe('RemUp guest contributions', () => {
     });
   }
   it('links the existing remuneration guide to both contributions', () => {
-    for (const slug of Object.keys(posts)) expect(REMUNERATION_GUIDE.fr.htmlContent).toContain(`/ressources/blog/${slug}`);
-    expect(REMUNERATION_GUIDE.fr.updatedDate).toBe('2026-12-08');
+    for (const guide of Object.values(REMUNERATION_GUIDE)) {
+      for (const slug of Object.keys(posts)) expect(guide.htmlContent).toContain(`/ressources/blog/${slug}`);
+      expect(guide.publishedDate).toBe('2026-10-21');
+      expect(guide.updatedDate).toBe('2026-12-15');
+    }
   });
   it('describes the external guest author without inventing a profile identity on another site', () => {
     const schema = articleSchema({ headline: 'Marque de PME', description: 'Contribution invitée', url: '/ressources/blog/marque-actif-immateriel-pme', authorName: 'Eliott Godet', authorUrl: 'https://remup.fr/equipe/eliott-godet/' });

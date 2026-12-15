@@ -618,7 +618,7 @@
       "es": "/es/recursos/blog/cash-burn-runway-financiacion"
     },
     "title": "Cash burn et runway : calcul et limites | Iter Advisors",
-    "description": "Cash burn et runway : définir les flux, vérifier le calcul et tester les hypothèses. Exemple fictif et limites du ratio pour préparer vos décisions.",
+    "description": "Avec 650 000 € en banque, pouvez-vous attendre huit mois avant de lever des fonds ? Calculez votre cash burn et testez un retard de paiement.",
     "noindex": false,
     "source": "/ressources/blog/[slug]",
     "sharedEditorial": true
@@ -905,8 +905,8 @@
       "en": "/en/resources/blog/reduce-working-capital-requirements",
       "es": "/es/recursos/blog/reducir-necesidades-capital-circulante"
     },
-    "title": "Réduire le BFR : 7 leviers actionnables | Iter Advisors",
-    "description": "Facturation, stocks et paiements : 7 leviers pour examiner votre BFR, comparer les coûts et suivre leur effet dans un prévisionnel de trésorerie.",
+    "title": "Réduire le BFR en 7 étapes | Iter Advisors",
+    "description": "Votre client attend la facture et votre fournisseur a déjà été payé. Par où commencer pour réduire le BFR ? Sept pistes et un calcul sur les stocks.",
     "noindex": false,
     "source": "/ressources/blog/[slug]",
     "sharedEditorial": true
@@ -1806,7 +1806,7 @@
       "es": "/es/recursos/blog/remuneracion-directivo-tesoreria-pyme"
     },
     "title": "Rémunération du dirigeant et trésorerie | Iter Advisors",
-    "description": "Construisez un budget de rémunération compatible avec la trésorerie de votre PME : coût complet, calendrier, scénarios et validations nécessaires.",
+    "description": "Votre PME peut-elle financer une hausse de rémunération si un client paie en retard ? Exemple chiffré et points à vérifier pour une société française.",
     "noindex": false,
     "source": "/ressources/blog/remuneration-dirigeant-tresorerie-pme",
     "sharedEditorial": false
@@ -1818,6 +1818,17 @@
       "fr": "/ressources/blog/iter-advisors-alternatives",
       "en": "/en/resources/blog/iter-advisors-alternatives",
       "es": "/es/recursos/blog/iter-advisors-alternativas"
+    },
+    "noindex": false,
+    "sharedEditorial": false
+  },
+  "/ressources/blog/ia-validation-facture": {
+    "title": "Votre IA peut-elle valider une facture sans votre accord ?",
+    "description": "100 chaises facturées, 80 livrées. Comment éviter de payer 960 € de trop quand l’IA valide une facture conforme au bon de commande ?",
+    "paths": {
+      "fr": "/ressources/blog/ia-validation-facture",
+      "en": "/en/resources/blog/ai-invoice-approval",
+      "es": "/es/recursos/blog/ia-aprobacion-facturas"
     },
     "noindex": false,
     "sharedEditorial": false

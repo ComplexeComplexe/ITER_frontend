@@ -1,3 +1,4 @@
+import { INVOICE_DATE, INVOICE_INSIGHT } from './invoice-approval';
 import { PENNYLANE_ALTERNATIVE_PATHS, pennylaneAlternativeContent } from './pennylane-alternatives';
 import { CFO_ALTERNATIVE_PATHS, cfoAlternativeContent, CFO_ALTERNATIVES_DATE } from './cfo-alternatives';
 import { REMUNERATION_GUIDE, REMUNERATION_SLUGS } from "./director-remuneration-guide";
@@ -642,38 +643,39 @@ export const blogPosts: Record<Locale, Record<string, BlogPostData>> = {
     // Pilier 4 — Gestion Financière (3 articles)
     "reduire-bfr-7-leviers-actionnables": {
       meta: {
-        title: "Réduire le BFR : 7 leviers actionnables | Iter Advisors",
-        description: "Facturation, stocks et paiements : 7 leviers pour examiner votre BFR, comparer les coûts et suivre leur effet dans un prévisionnel de trésorerie.",
+        title: "Réduire le BFR en 7 étapes | Iter Advisors",
+        description: "Votre client attend la facture et votre fournisseur a déjà été payé. Par où commencer pour réduire le BFR ? Sept pistes et un calcul sur les stocks.",
       },
       breadcrumbs: { resourcesLabel: "Ressources", resourcesHref: "/ressources", blogLabel: "Blog", blogHref: "/ressources/blog" },
-      h1: "Comment réduire votre BFR : 7 leviers actionnables",
+      h1: "Comment réduire votre BFR ? Sept points à vérifier",
       publishedDate: "2026-05-11",
-      updatedDate: "2026-11-09",
+      updatedDate: "2026-12-15",
       author: "Sébastien Doat",
       category: "gestion-financiere",
-      htmlContent: `<p>Réduire le <a href="/ressources/glossaire/besoin-fonds-roulement-bfr">BFR</a> consiste à examiner l’argent mobilisé dans les stocks et les créances clients, diminué des dettes fournisseurs. Le potentiel dépend du modèle économique, des contrats et des pratiques de paiement. Commencez par rapprocher les données comptables et les échéances réelles avant de fixer un objectif.</p>
-<h2 id="dso">Levier 1 : fiabiliser la facturation et les encaissements</h2>
-<p>Vérifiez les factures non émises, les litiges et les créances échues. Attribuez les relances à un responsable et confirmez les dates attendues avec les clients. Un échéancier documenté est plus utile qu’un objectif uniforme de réduction du délai client.</p>
-<h2 id="stocks">Levier 2 : examiner les stocks par référence</h2>
-<p>Identifiez les références dormantes, la saisonnalité et les délais de réapprovisionnement. Réduire un stock peut mobiliser moins de cash, mais aussi créer une rupture ou une remise commerciale. Comparez ces coûts avant d’ajuster les commandes.</p>
-<h2 id="fournisseurs">Levier 3 : revoir les échéances fournisseurs</h2>
-<p>Comparez les dates négociées aux dates effectivement payées. Discutez les changements avec les fournisseurs dans le respect des contrats et des règles applicables. Un délai plus long peut modifier le prix, la qualité de service ou la relation commerciale.</p>
-<h2 id="anticipe">Levier 4 : étudier les acomptes clients</h2>
-<p>Un acompte ou un paiement par étape peut rapprocher l’encaissement du travail engagé. Sa pertinence dépend de l’activité et de l’accord du client. Si une remise est envisagée, comparez son coût au besoin de financement couvert.</p>
-<h2 id="acomptes">Levier 5 : coordonner les acomptes fournisseurs</h2>
-<p>Placez les acomptes fournisseurs dans le même calendrier que les recettes attendues. Étudiez un échelonnement lié aux étapes du projet, sans supposer que le fournisseur acceptera une baisse des acomptes.</p>
-<h2 id="production">Levier 6 : suivre les travaux en cours</h2>
-<p>En production ou en prestation, repérez les étapes qui immobilisent des ressources avant la facturation. Une équipe de <a href="/daf-externalise">direction financière externalisée</a> peut coordonner les opérations et la finance pour réduire les retards. Le gain se mesure sur les flux observés et les coûts de mise en œuvre.</p>
-<h2 id="factoring">Levier 7 : comparer les solutions de financement</h2>
-<p>L’affacturage peut financer certaines créances selon leur éligibilité. Examinez le montant réellement disponible, les frais, les garanties, les recours et la gestion de la relation client. Comparez les propositions sur un périmètre identique avec vos partenaires financiers.</p>
-<h2 id="experience">Mesurer l’effet avant de généraliser</h2>
-<p>Une marque de beauté fictive réalise 5,4 M€ de chiffre d’affaires annuel. Son BFR d’exploitation simplifié atteint 466 600 €, soit environ 32 jours de chiffre d’affaires sur une base de 365 jours. Le calcul additionne 561 000 € de stocks et 351 000 € de créances clients, puis retranche 445 400 € de dettes fournisseurs.</p>
-<p>Passer de 110 à 90 jours de stock libère 102 000 € dans cet exemple, à coût des ventes et autres postes inchangés. Le BFR descend alors à 364 600 €. Avant de réduire les commandes, vérifiez les délais de réapprovisionnement et le risque de rupture par référence.</p>
-<h2 id="bfr-negatif">Quand un BFR négatif masque une tension de trésorerie</h2>
-<p>Avant de conclure qu’un BFR négatif libère durablement du cash, examinez quatre points. Un ralentissement peut réduire les nouveaux encaissements. Les avances des clients correspondent à des prestations encore à fournir. Les dettes fournisseurs échues peuvent donner une image trop favorable. Enfin, comparez plusieurs mois si la clôture tombe à un point bas saisonnier.</p>
-<p>Utilisez un <a href="/services/previsionnel-tresorerie">prévisionnel de trésorerie à 13 semaines</a> pour comparer le scénario de départ, les actions retenues et le réalisé. Le <a href="/services/controle-de-gestion-externalise">contrôle de gestion externalisé</a> permet de suivre séparément les effets de volume, de saisonnalité et de prix.</p>
-<p>Le <a href="/ressources/cas-clients/seasonly-marge-par-canal-bfr">cas Seasonly</a> décrit la mise en place du suivi des marges, des stocks et de la trésorerie dans une entreprise réelle.</p>
-<p><a href="/contact#tresorerie">Décrire mon besoin de trésorerie</a></p>`,
+      htmlContent: `<p>La commande est livrée depuis quinze jours. Votre client a trente jours pour payer à compter de la facture. Or la facture attend toujours le visa du chef de projet. Avant de renégocier les délais, commencez par ces quinze jours perdus chez vous.</p>
+<p>Pour estimer votre <a href="/ressources/glossaire/besoin-fonds-roulement-bfr">besoin en fonds de roulement (BFR)</a>, additionnez les stocks et les créances clients, puis déduisez les dettes fournisseurs. Ce calcul simplifié indique combien d’argent finance le cycle d’exploitation.</p>
+<h2 id="dso">1. Quelles livraisons attendent leur facture ?</h2>
+<p>Rapprochez les bons de livraison des factures émises. Pour chaque écart, notez qui doit agir et à quelle date. Une pièce manquante chez vous et un litige chez le client n’appellent pas la même relance.</p>
+<h2 id="stocks">2. Quels articles restent en rayon ?</h2>
+<p>Regardez les ventes et les délais de réapprovisionnement par référence. Réduire toutes les commandes du même pourcentage risque de vous priver de votre meilleure vente tout en laissant les invendus en rayon.</p>
+<h2 id="fournisseurs">3. Payez-vous avant la date convenue ?</h2>
+<p>Comparez les dates prévues au contrat avec les débits bancaires. Si vous payez plus tôt en échange d’une remise, chiffrez ce qu’elle vous rapporte. Négociez tout changement de délai avec le fournisseur dans le respect des règles applicables.</p>
+<h2 id="anticipe">4. Le client peut-il verser un acompte ?</h2>
+<p>Sur une commande sur mesure, listez les achats à engager dès la signature. Vous avez alors une base pour discuter du montant de l’acompte et du solde à la livraison.</p>
+<h2 id="acomptes">5. Quand devez-vous avancer les fonds ?</h2>
+<p>Placez les deux acomptes sur un calendrier. Si vous versez le vôtre le 5 et que le client paie le 25, vous financez vingt jours. Demandez si le fournisseur accepte un règlement par étapes.</p>
+<h2 id="production">6. Qui confirme la fin des travaux ?</h2>
+<p>Sur un projet long, convenez des livrables qui déclenchent la facturation. Une <a href="/daf-externalise">équipe de direction financière externalisée</a> peut rapprocher les jalons validés par les équipes des factures réellement parties.</p>
+<h2 id="factoring">7. Combien coûte l’argent avancé par un factor ?</h2>
+<p>Faites chiffrer deux offres sur les mêmes factures. Comparez le montant versé dès le départ, les frais et les garanties. Demandez qui supporte la perte si le client ne paie jamais.</p>
+<h2 id="experience">Que représentent vingt jours de stock en euros ?</h2>
+<p>Exemple fictif. Une marque de cosmétiques réalise 5,4 M€ de ventes annuelles. Ses stocks valent 561 000 €. Les clients lui doivent 351 000 € et elle doit 445 400 € à ses fournisseurs. Son BFR atteint 466 600 €, soit environ 32 jours de ventes sur une année de 365 jours.</p>
+<p>Les 561 000 € couvrent 110 jours de stock au coût des ventes, soit 5 100 € par jour. Passer à 90 jours libérerait 102 000 € et ramènerait le BFR à 364 600 €, toutes choses égales par ailleurs. Reste à vérifier que votre fournisseur peut réapprovisionner à temps.</p>
+<h2 id="bfr-negatif">Un BFR négatif peut-il cacher un manque de trésorerie ?</h2>
+<p>Oui. Si les clients paient d’avance, un ralentissement des ventes réduit les nouvelles entrées alors que vous devez toujours livrer les commandes précédentes. Vérifiez aussi les factures fournisseurs en retard et comparez plusieurs mois pour neutraliser la saisonnalité.</p>
+<p>Reportez les dates dans votre <a href="/services/previsionnel-tresorerie">prévisionnel de trésorerie à 13 semaines</a>. Un suivi en <a href="/services/controle-de-gestion-externalise">contrôle de gestion à temps partagé</a> aide à distinguer un changement de volume d’une variation de prix.</p>
+<p><a href="/ressources/cas-clients/seasonly-marge-par-canal-bfr">L’étude de cas sur Seasonly</a> montre comment suivre les marges, les stocks et la trésorerie. Les chiffres de l’exemple ci-dessus sont fictifs.</p>
+<p><a href="/contact#tresorerie">Revoir mes délais de paiement</a></p>`,
       content: [],
     },
     "cash-burn-calculer-runway-anticiper-levee": {
@@ -681,11 +683,11 @@ export const blogPosts: Record<Locale, Record<string, BlogPostData>> = {
         // CONTENUS-T8 (2026-08-31) — la requête est « cash burn » (480/mois,
         // P31), une demande de définition : le title n'offrait que le calcul.
         title: "Cash burn et runway : calcul et limites | Iter Advisors",
-        description: "Cash burn et runway : définir les flux, vérifier le calcul et tester les hypothèses. Exemple fictif et limites du ratio pour préparer vos décisions.",
+        description: "Avec 650 000 € en banque, pouvez-vous attendre huit mois avant de lever des fonds ? Calculez votre cash burn et testez un retard de paiement.",
       },
       breadcrumbs: { resourcesLabel: "Ressources", resourcesHref: "/ressources", blogLabel: "Blog", blogHref: "/ressources/blog" },
-      h1: "Cash burn et runway : calculer la consommation de trésorerie",
-      updatedDate: "2026-10-02",
+      h1: "Cash burn et runway : combien de mois vous reste-t-il ?",
+      updatedDate: "2026-12-15",
       publishedDate: "2026-05-11",
       author: "Benjamin Ziza",
       category: "gestion-financiere",
@@ -2462,6 +2464,16 @@ for (const locale of ['fr', 'en', 'es'] as const) {
     meta: { title: page.title, description: page.description }, h1: page.title, content: [],
     publishedDate: '2026-12-03', updatedDate: '2026-12-03', author: 'Sébastien Doat', category: page.category, readingMinutes: 4,
     breadcrumbs: { resourcesLabel: page.read, resourcesHref: base.replace(/\/blog$/, ''), blogLabel: page.blog, blogHref: base },
+  };
+}
+
+for (const locale of ['fr', 'en', 'es'] as const) {
+  const page = INVOICE_INSIGHT;
+  const base = page.paths[locale].slice(0, page.paths[locale].lastIndexOf('/'));
+  blogPosts[locale][page.paths[locale].split('/').pop()!] = {
+    meta: { title: page.title[locale], description: page.excerpt[locale] }, h1: page.title[locale], content: [],
+    publishedDate: INVOICE_DATE, updatedDate: INVOICE_DATE, author: 'Iter Advisors', category: page.category[locale], readingMinutes: 3,
+    breadcrumbs: { resourcesLabel: { fr: 'Ressources', en: 'Resources', es: 'Recursos' }[locale], resourcesHref: base.slice(0, -5), blogLabel: 'Blog', blogHref: base },
   };
 }
 
