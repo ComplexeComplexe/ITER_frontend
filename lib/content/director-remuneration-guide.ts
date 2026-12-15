@@ -13,27 +13,26 @@ export const REMUNERATION_ALTS: Record<Locale, string> = {
   es: 'Ilustración del presupuesto repartido entre la remuneración del directivo, la empresa y una reserva de tesorería, junto a un calendario de pagos.',
 };
 
-const common = { publishedDate: '2026-10-21', updatedDate: '2026-10-21', author: 'Iter Advisors', content: [] };
+const common = { publishedDate: '2026-10-21', updatedDate: '2026-12-15', author: 'Iter Advisors', content: [] };
 
 export const REMUNERATION_GUIDE: Record<Locale, BlogPostData> = {
   fr: {
     ...common,
-    updatedDate: '2026-12-08',
     meta: {
       title: 'Rémunération du dirigeant et trésorerie | Iter Advisors',
-      description: 'Construisez un budget de rémunération compatible avec la trésorerie de votre PME : coût complet, calendrier, scénarios et validations nécessaires.',
+      description: 'Votre PME peut-elle financer une hausse de rémunération si un client paie en retard ? Exemple chiffré et points à vérifier pour une société française.',
     },
     h1: 'Rémunération du dirigeant : combien verser sans fragiliser la trésorerie de sa PME ?',
     category: 'Gestion financière',
     breadcrumbs: { resourcesLabel: 'Ressources', resourcesHref: '/ressources', blogLabel: 'Blog', blogHref: '/ressources/blog' },
     htmlContent: `
-<p>Une rémunération soutenable permet au dirigeant de couvrir ses besoins tout en laissant à l’entreprise les moyens de fonctionner et d’investir. Pour la déterminer, il faut rapprocher le revenu personnel recherché du coût complet pour la société et des dates auxquelles elle devra payer.</p>
-<p>Le travail commence par un budget. Les arbitrages entre rémunération régulière, dividendes et autres dispositifs doivent ensuite être chiffrés et validés selon la situation du dirigeant et de l’entreprise.</p>
-<p><strong>Périmètre :</strong> les dispositifs juridiques et fiscaux évoqués dans ce guide concernent une société française. La méthode de pilotage reste utilisable ailleurs, avec des hypothèses adaptées au pays concerné.</p>
+<p>Vous aimeriez augmenter votre rémunération dès janvier. Sur l’année, le budget le permet. Mais que reste-t-il sur le compte le lendemain de la paie si votre principal client règle avec deux semaines de retard ?</p>
+<p>Commencez par inscrire deux montants côte à côte. Combien voulez-vous recevoir chaque mois ? Combien la société devra-t-elle décaisser pour vous verser cette somme, et à quelles dates ?</p>
+<p>Les exemples juridiques et fiscaux concernent une société française. Si votre entreprise est établie ailleurs, refaites les calculs avec les règles locales.</p>
 <h2 id="revenu">Quel revenu personnel faut-il financer ?</h2>
-<p>Le premier montant à préciser est le revenu dont le dirigeant souhaite disposer, en indiquant s’il est exprimé avant ou après impôt personnel.</p>
-<p>Il est utile de distinguer le besoin mensuel régulier d’un objectif annuel complémentaire. Un besoin de revenu stable toute l’année ne pose pas les mêmes contraintes qu’un versement ponctuel, envisagé après examen des comptes et de la trésorerie.</p>
-<p>Cette distinction permet de construire des scénarios comparables. Elle évite de rapprocher un salaire mensuel net, un dividende brut annuel et une économie fiscale estimée comme s’il s’agissait de montants équivalents.</p>
+<p>Notez si le montant que vous visez correspond à votre revenu avant ou après impôt personnel.</p>
+<p>De quelle somme avez-vous besoin tous les mois, même en basse saison ? Quelle part pourrait attendre la clôture des comptes ?</p>
+<p>Comparez ensuite les options sur la même période et sur la même base. Additionner douze salaires nets et les comparer à un dividende brut laisserait de côté une partie du calcul.</p>
 <h2 id="cout-complet">Comment calculer le coût complet pour l’entreprise ?</h2>
 <p>Le budget doit faire apparaître tous les flux associés à l’option étudiée, ainsi que leurs échéances. Le montant reçu sur le compte personnel du dirigeant ne représente pas nécessairement la totalité des décaissements de la société.</p>
 <p>Pour chaque scénario, préparez une fiche simple :</p>
@@ -55,32 +54,32 @@ export const REMUNERATION_GUIDE: Record<Locale, BlogPostData> = {
 <p>Le budget annuel montre le coût global. Le prévisionnel de trésorerie révèle les moments où l’entreprise devra effectivement mobiliser l’argent.</p>
 <p>Les versements au dirigeant doivent y apparaître aux côtés des salaires, fournisseurs, impôts, remboursements d’emprunts et investissements. Les encaissements clients doivent être positionnés à leur date probable de règlement.</p>
 <p>Notre guide sur les <a href="/ressources/blog/flux-de-tresorerie">flux de trésorerie et leur prévision</a> détaille cette distinction entre résultat et mouvements d’argent.</p>
-<p>Une méthode consiste à comparer un scénario central avec un scénario de retard d’encaissement. Pour chaque option de rémunération, on observe alors le point bas de trésorerie et les dépenses qui pourraient devenir difficiles à financer.</p>
+<p>Exemple fictif. Votre point bas de trésorerie est de 12 000 € après rémunération. Il comprend un règlement client de 15 000 €. Si ce règlement arrive après la date critique, le solde de ce jour tombe à −3 000 €. Refaites le calcul avec la rémunération actuelle pour isoler l’effet de la hausse.</p>
 <h2 id="arbitrage">Que faire si le budget ne permet pas le revenu souhaité ?</h2>
-<p>L’écart doit être rendu visible avant de prendre des engagements.</p>
-<p>Le dirigeant peut examiner le montant envisagé, son calendrier et les autres décisions de l’entreprise. Certaines dépenses peuvent être revues ; d’autres correspondent à des obligations ou à des engagements déjà pris. Les modifications doivent tenir compte des règles applicables à chaque forme de versement.</p>
+<p>Dans cet exemple, une première question à poser au client serait de savoir si la facture a bien été approuvée et à quelle date il prévoit de la régler.</p>
+<p>Séparez ce qui peut encore bouger dans le calendrier des échéances déjà engagées. Vérifiez avec vos conseils les conditions à respecter avant de modifier un versement.</p>
 <p>Il faut également comprendre l’origine de l’écart. Une tension liée à un retard client appelle un traitement différent d’une activité durablement insuffisamment rentable. Financer systématiquement une rémunération par de nouveaux emprunts ne résout pas un déséquilibre d’exploitation.</p>
 <h2 id="documents">Quels documents préparer pour décider ?</h2>
-<p>Une revue utile peut partir des éléments suivants :</p>
+<p>Pour refaire le calcul avec votre équipe, réunissez ces documents.</p>
 <ul><li>Les derniers comptes et une situation comptable récente.</li><li>Le détail des rémunérations et versements actuels.</li><li>Les créances clients et les dettes fournisseurs avec leurs échéances.</li><li>Le calendrier des impôts, cotisations et emprunts.</li><li>Le budget des recrutements et investissements.</li><li>Les simulations des conseils, avec leur date et leurs hypothèses.</li><li>Les contrats et justificatifs propres aux dispositifs envisagés.</li></ul>
-<p>Le DAF rapproche ces informations et prépare les scénarios. Le dirigeant arbitre avec les conseils concernés, puis définit les événements qui déclencheront une nouvelle revue : baisse d’activité, retard d’encaissement, recrutement ou changement de situation personnelle.</p>
+<p>Fixez une date pour refaire le point avec votre DAF. Avancez-la si vous recrutez, si un gros client reporte son règlement ou si votre besoin de revenu évolue.</p>
 <p>Chez Iter Advisors, les missions de <a href="/daf-externalise">DAF externalisé</a> associent budget, prévisions de trésorerie et préparation des décisions. Le périmètre est défini selon les données disponibles et les besoins de l’entreprise.</p>
 <p><a href="/contact">Échanger sur mon besoin de pilotage financier</a></p>`,
   },
   en: {
     ...common,
-    meta: { title: 'Director remuneration and cash flow | Iter Advisors', description: 'Build a director remuneration budget that your SME can sustain: total company cost, payment timing, cash flow scenarios and the checks to complete.' },
+    meta: { title: 'Director remuneration and cash flow | Iter Advisors', description: 'Can your business afford a pay rise if a customer pays late? A cash flow example and a checklist for directors of French companies.' },
     h1: 'Director remuneration: how much can your SME afford to pay?',
     category: 'Financial management',
     breadcrumbs: { resourcesLabel: 'Resources', resourcesHref: '/en/resources', blogLabel: 'Blog', blogHref: '/en/resources/blog' },
     htmlContent: `
-<p>Sustainable director remuneration covers personal needs while leaving the company enough cash to operate and invest. To establish an affordable amount, compare the director’s target income with the full cost to the company and the dates on which payments fall due.</p>
-<p>Start with a budget. Regular remuneration, dividends and any other arrangements can then be assessed and validated against the circumstances of both the director and the business.</p>
-<p><strong>Scope:</strong> the legal and tax arrangements discussed in this guide concern a French company. The cash planning method can be used elsewhere, with assumptions adapted to the relevant jurisdiction. This is not a guide to UK remuneration rules.</p>
+<p>You want to give yourself a pay rise in January. The annual budget has room for it. How much will be left in the bank the day after payroll if your biggest customer pays two weeks late?</p>
+<p>Write down the monthly amount you want to take home. Next to it, put the full cost to the business and the dates the money will leave its account.</p>
+<p>This guide covers a French company. If your business is based elsewhere, check the local tax and legal rules before using the figures.</p>
 <h2 id="revenu">What personal income needs to be funded?</h2>
-<p>First, specify the income the director wants to receive and whether the target is before or after personal income tax.</p>
-<p>Separate regular monthly needs from an additional annual target. A stable income throughout the year creates different constraints from a one-off payment considered after reviewing the accounts and cash position.</p>
-<p>This distinction makes scenarios comparable. It prevents a monthly net salary, an annual gross dividend and an estimated tax saving from being treated as equivalent figures.</p>
+<p>Specify whether your target is before or after personal income tax.</p>
+<p>How much do you need every month, even in the quiet season? How much could wait until the year-end accounts are ready?</p>
+<p>Compare the options over the same period and on the same basis. Comparing twelve months of net salary with a gross dividend leaves part of the calculation out.</p>
 <h2 id="cout-complet">How do you calculate the full cost to the company?</h2>
 <p>The budget should show every cash flow associated with the option being considered, together with its payment date. The amount reaching the director’s personal bank account does not necessarily represent the company’s total cash outflow.</p>
 <p>Prepare a short assessment for each scenario:</p>
@@ -97,36 +96,37 @@ export const REMUNERATION_GUIDE: Record<Locale, BlogPostData> = {
 <p>A trademark royalty serves a different purpose: it pays for the right to use a trademark. An assessment must consider ownership, economic value, actual use and the terms of the licence. A royalty should not be treated as a remuneration item that can simply replace a salary.</p>
 <p>The <a href="https://remup.fr/blog/redevance-de-marque-2026/">RemUp guide to trademark royalties (in French)</a> explains this specialist’s approach. The CFO’s next step is to incorporate the project’s assumptions into the forecast accounts and payment schedule. The legal classification and legal, tax and social contribution implications still require validation by the appropriate advisers.</p>
 <p>An estimated tax saving alone does not establish that an arrangement suits the company. Its fees, obligations and cash outflows also need to be examined.</p>
+<p>Our guest articles in French explain how to <a href="/ressources/blog/budgeter-redevance-marque-tresorerie" hreflang="fr">budget for a trademark royalty</a> and what to check about <a href="/ressources/blog/marque-actif-immateriel-pme" hreflang="fr">trademark ownership and valuation</a> before signing.</p>
 <h2 id="previsionnel">How should remuneration enter the cash flow forecast?</h2>
 <p>The annual budget shows the overall cost. The cash flow forecast shows when the company will actually need the funds.</p>
 <p>Payments to the director should appear alongside payroll, supplier payments, taxes, loan repayments and investment. Customer receipts should be scheduled for the dates on which payment is realistically expected.</p>
 <p>Our guide to <a href="/en/resources/blog/cash-flow-statement">cash flow and forecasting</a> explains the distinction between accounting profit and cash movements.</p>
-<p>One approach is to compare a base scenario with a delayed-collection scenario. For each remuneration option, examine the lowest forecast cash balance and the expenditure that could become difficult to fund.</p>
+<p>In a fictional example, your lowest projected balance after paying yourself is €12,000. That includes €15,000 due from a customer. If the money arrives after that date, the balance that day falls to −€3,000. Run the numbers again at your current pay to isolate the effect of the rise.</p>
 <h2 id="arbitrage">What if the budget cannot support the desired income?</h2>
-<p>Make the gap visible before taking on commitments.</p>
-<p>The director can review the proposed amount, its timing and other business decisions. Some expenditure can be reconsidered; other payments reflect obligations or existing commitments. Any changes must take account of the rules that apply to each type of payment.</p>
+<p>In this example, ask the customer whether the invoice has been approved and when they expect to pay.</p>
+<p>Separate the dates you can still move from commitments you have already made. Check the conditions with your advisers before changing a payment.</p>
 <p>The cause of the gap matters too. A delayed customer payment calls for a different response from an operation that remains insufficiently profitable. Repeatedly borrowing to fund remuneration does not resolve an operating imbalance.</p>
 <h2 id="documents">Which documents help support the decision?</h2>
-<p>A useful review can start with:</p>
+<p>Gather these documents to run the numbers with your team.</p>
 <ul><li>The latest annual accounts and recent management accounts.</li><li>A breakdown of current remuneration and payments.</li><li>Customer receivables and supplier payables, including due dates.</li><li>The schedule of taxes, social contributions and loan payments.</li><li>The recruitment and investment budget.</li><li>Advisers’ calculations, with their dates and assumptions.</li><li>The contracts and supporting documents for any arrangements under consideration.</li></ul>
-<p>The CFO reconciles this information and prepares the scenarios. The director decides with the relevant advisers, then identifies the events that should trigger a fresh review: a downturn, delayed receipts, recruitment or a change in personal circumstances.</p>
+<p>Set a date to review the figures with your CFO. Bring it forward if you hire someone, a major customer delays payment or your income needs change.</p>
 <p>At Iter Advisors, <a href="/en/fractional-cfo">fractional CFO services</a> combine budgeting, cash flow forecasting and decision support. The scope is defined around the available data and the company’s needs.</p>
 <p><a href="/en/contact">Discuss my financial management needs</a></p>`,
   },
   es: {
     ...common,
-    meta: { title: 'Remuneración y tesorería de la pyme | Iter Advisors', description: 'Prepare un presupuesto de remuneración compatible con la tesorería de su pyme: coste total, calendario de pagos, escenarios y comprobaciones necesarias.' },
+    meta: { title: 'Remuneración y tesorería de la pyme | Iter Advisors', description: '¿Puede subirse el sueldo si un cliente se retrasa en el pago? Un ejemplo de tesorería y las comprobaciones para una sociedad francesa.' },
     h1: 'Remuneración del directivo: ¿cuánto puede pagar su pyme sin comprometer su tesorería?',
     category: 'Gestión financiera',
     breadcrumbs: { resourcesLabel: 'Recursos', resourcesHref: '/es/recursos', blogLabel: 'Blog', blogHref: '/es/recursos/blog' },
     htmlContent: `
-<p>Una remuneración sostenible permite al directivo cubrir sus necesidades personales y deja a la empresa los recursos necesarios para operar e invertir. Para determinarla, hay que relacionar los ingresos personales deseados con el coste total para la sociedad y las fechas en las que tendrá que pagar.</p>
-<p>El trabajo empieza con un presupuesto. Después se cuantifican y validan las opciones de remuneración periódica, dividendos y otros mecanismos según la situación del directivo y de la empresa.</p>
-<p><strong>Ámbito:</strong> los mecanismos jurídicos y fiscales mencionados en esta guía corresponden a una sociedad francesa. El método de planificación de tesorería puede aplicarse en otros países con hipótesis adaptadas a la normativa local. No se deben trasladar estos mecanismos automáticamente a una sociedad española.</p>
+<p>Quiere subirse el sueldo en enero. Según el presupuesto anual, puede hacerlo. ¿Cuánto quedará en la cuenta al día siguiente de pagar las nóminas si su principal cliente se retrasa dos semanas?</p>
+<p>Anote cuánto quiere recibir cada mes en su cuenta. Al lado, apunte el coste total para la empresa y las fechas en que saldrá el dinero.</p>
+<p>Los criterios fiscales y jurídicos de esta guía se refieren a una sociedad francesa. Si su empresa está en España, deberá adaptar los cálculos a la normativa española.</p>
 <h2 id="revenu">¿Qué ingresos personales hay que financiar?</h2>
-<p>El primer importe que debe concretarse es el ingreso que el directivo desea percibir, indicando si se expresa antes o después de sus impuestos personales.</p>
-<p>Conviene separar las necesidades mensuales recurrentes de un objetivo anual adicional. Un ingreso estable durante todo el año plantea condiciones distintas de un pago puntual, previsto después de revisar las cuentas y la tesorería.</p>
-<p>Esta distinción permite construir escenarios comparables. Evita tratar un salario neto mensual, un dividendo bruto anual y un ahorro fiscal estimado como si fueran importes equivalentes.</p>
+<p>Indique si el importe que desea recibir es anterior o posterior al impuesto sobre la renta.</p>
+<p>¿Cuánto necesita cada mes, incluso en temporada baja? ¿Qué parte podría esperar al cierre de las cuentas?</p>
+<p>Compare las opciones para el mismo periodo y con el mismo criterio. Si compara doce sueldos netos con un dividendo bruto, le faltará parte del cálculo.</p>
 <h2 id="cout-complet">¿Cómo calcular el coste total para la empresa?</h2>
 <p>El presupuesto debe recoger todos los flujos asociados a la opción estudiada y sus vencimientos. El importe que llega a la cuenta personal del directivo no representa necesariamente la totalidad de las salidas de caja de la sociedad.</p>
 <p>Para cada escenario, prepare una ficha sencilla:</p>
@@ -143,19 +143,20 @@ export const REMUNERATION_GUIDE: Record<Locale, BlogPostData> = {
 <p>El canon de marca responde a otra lógica: remunera un derecho de uso. Exige examinar, entre otras cuestiones, la titularidad de la marca, su valor económico, su utilización y las condiciones del contrato. No debe tratarse como una partida de remuneración que pueda sustituir sin más a un salario.</p>
 <p>La <a href="https://remup.fr/blog/redevance-de-marque-2026/">guía de RemUp sobre cánones de marca (en francés)</a> presenta el enfoque de este especialista. Para el CFO, el siguiente paso consiste en integrar las hipótesis del proyecto en las cuentas previsionales y en el calendario de pagos. La calificación y las consecuencias jurídicas, fiscales y de cotización deben validarse con los asesores competentes.</p>
 <p>Un ahorro fiscal estimado no basta para demostrar que un mecanismo sea adecuado para la empresa. También deben examinarse sus costes, obligaciones y salidas de tesorería.</p>
+<p>Dos artículos de nuestro autor invitado, en francés, explican cómo <a href="/ressources/blog/budgeter-redevance-marque-tresorerie" hreflang="fr">presupuestar un canon de marca</a> y qué comprobar sobre la <a href="/ressources/blog/marque-actif-immateriel-pme" hreflang="fr">titularidad y valoración de la marca</a> antes de firmar.</p>
 <h2 id="previsionnel">¿Cómo integrar la remuneración en la previsión de tesorería?</h2>
 <p>El presupuesto anual muestra el coste global. La previsión de tesorería señala cuándo necesitará la empresa disponer del dinero.</p>
 <p>Los pagos al directivo deben figurar junto a las nóminas, los proveedores, los impuestos, las cuotas de préstamos y las inversiones. Los cobros de clientes deben situarse en la fecha en la que razonablemente se espera recibirlos.</p>
 <p>Nuestra guía sobre <a href="/es/recursos/blog/flujo-de-caja">flujos de caja y previsiones</a> explica esta diferencia entre el resultado contable y los movimientos de dinero.</p>
-<p>Un método consiste en comparar un escenario central con otro de retrasos en los cobros. Para cada opción de remuneración, se analiza el saldo mínimo previsto y los gastos que podrían resultar difíciles de financiar.</p>
+<p>Ejemplo ficticio. El saldo mínimo previsto tras pagarse el sueldo es de 12.000 €. Incluye un cobro de 15.000 €. Si el cliente paga después de esa fecha, el saldo de ese día baja a −3.000 €. Repita el cálculo con su sueldo actual para aislar el efecto de la subida.</p>
 <h2 id="arbitrage">¿Qué hacer si el presupuesto no permite alcanzar los ingresos deseados?</h2>
-<p>La diferencia debe hacerse visible antes de asumir compromisos.</p>
-<p>El directivo puede revisar el importe previsto, su calendario y las demás decisiones de la empresa. Algunos gastos pueden reconsiderarse; otros responden a obligaciones o compromisos ya adquiridos. Los cambios deben respetar las reglas aplicables a cada tipo de pago.</p>
+<p>En este caso, pregunte al cliente si ha aprobado la factura y en qué fecha tiene previsto pagarla.</p>
+<p>Separe las fechas que aún puede modificar de los compromisos ya adquiridos. Consulte con sus asesores las condiciones antes de cambiar un pago.</p>
 <p>También hay que comprender el origen de la diferencia. Una tensión causada por el retraso de un cliente requiere una respuesta distinta de una actividad que no es suficientemente rentable de forma continuada. Financiar sistemáticamente la remuneración con nuevos préstamos no resuelve un desequilibrio operativo.</p>
 <h2 id="documents">¿Qué documentos conviene preparar para decidir?</h2>
-<p>Una revisión útil puede partir de estos documentos:</p>
+<p>Reúna estos documentos para hacer el cálculo con su equipo.</p>
 <ul><li>Las últimas cuentas anuales y una situación contable reciente.</li><li>El detalle de las remuneraciones y los pagos actuales.</li><li>Las cuentas a cobrar y a pagar, con sus vencimientos.</li><li>El calendario de impuestos, cotizaciones y préstamos.</li><li>El presupuesto de contratación e inversiones.</li><li>Las simulaciones de los asesores, con sus fechas e hipótesis.</li><li>Los contratos y justificantes de los mecanismos previstos.</li></ul>
-<p>El CFO concilia esta información y prepara los escenarios. El directivo decide con los asesores correspondientes y determina qué situaciones exigirán una nueva revisión: caída de actividad, retrasos en los cobros, contrataciones o cambios en su situación personal.</p>
+<p>Fije una fecha para revisar las cifras con su director financiero. Adelántela si contrata a alguien, un cliente importante aplaza el pago o cambian sus necesidades personales.</p>
 <p>En Iter Advisors, los servicios de <a href="/es/externalizacion-daf">CFO externo</a> combinan presupuesto, previsiones de tesorería y apoyo a las decisiones. El alcance se define según los datos disponibles y las necesidades de la empresa.</p>
 <p><a href="/es/contacto">Consultar mis necesidades de gestión financiera</a></p>`,
   },

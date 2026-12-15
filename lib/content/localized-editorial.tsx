@@ -1,3 +1,4 @@
+import InsightLinks from '@/components/blog/InsightLinks';
 import ToolFeatureEvidence from '@/components/Outils/ToolFeatureEvidence';
 import CategoryEditorial from '@/components/Outils/CategoryEditorial';
 import BlogRelatedArticles from '@/components/blog/BlogRelatedArticles';
@@ -76,6 +77,7 @@ async function localizedTree(node: ReactNode, locale: TargetLocale): Promise<Rea
   const props = Object.fromEntries(Object.entries(original).filter(([key]) => key !== 'children').map(([key, value]) => [key, data(value, locale, key)]));
   const children = await localizedTree(original.children as ReactNode, locale);
   const type = element.type as unknown as { $$typeof?: symbol; $$id?: string };
+  if (element.type === InsightLinks) return <InsightLinks locale={locale} path={original.path as string} />;
   if (element.type === ToolFeatureEvidence) return <ToolFeatureEvidence slug={original.slug as string} locale={locale} />;
   if (element.type === CategoryEditorial) return <CategoryEditorial slug={original.slug as string} locale={locale} />;
   // Select genuinely published target-language articles before rendering their cards.

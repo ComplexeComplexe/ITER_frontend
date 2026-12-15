@@ -1,3 +1,4 @@
+import InsightLinks from '@/components/blog/InsightLinks';
 import { finalPublicPath } from "@/lib/url-migration";
 import { BLOG_ILLUSTRATIONS } from "@/lib/blog-illustrations";
 import { Locale } from "@/lib/i18n";
@@ -148,6 +149,7 @@ export default function BlogPostPageRefonte({
         relatedArticles={relatedArticles}
       >
         {children}
+        <InsightLinks locale={locale} path={articleUrl} />
       </BlogPostLayout>
     </PageLayout>
   );

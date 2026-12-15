@@ -32,7 +32,7 @@ const copy = {
     amounts: [['Commande et facture', '100 × 48 € HT = 4 800 € HT'], ['Réception signée', '80 × 48 € HT = 3 840 € HT'], ['Écart à justifier', '20 × 48 € HT = 960 € HT']],
     match: 'Le rapprochement à trois voies',
     explanation: 'ajoute à la commande et à la facture la quantité effectivement réceptionnée. Ici, le montant passe sous le seuil et le prix unitaire est exact. Seul le bon de réception permet de repérer les 20 chaises manquantes.',
-    decision: 'Nous recommandons de suspendre le paiement de toute la facture le temps de comprendre l’écart. Les 3 840 € représentent ce qui a été reçu. Ils ne constituent pas une consigne de virement partiel.',
+    decision: 'À la place du responsable des paiements, nous mettrions les 4 800 € en attente. Il suffit parfois d’un appel à la personne qui a réceptionné la livraison pour comprendre l’écart. Les 3 840 € représentent ce qui a été reçu. Ils ne constituent pas une consigne de virement partiel.',
     exceptions: [
       ['Les 20 chaises sont restées chez le fournisseur.', 'L’acheteur demande une facture rectifiée ou convient d’une seconde livraison et documente la suite.'],
       ['Elles sont dans un autre bureau.', 'La personne qui les a reçues joint le second bon. La comptabilité relance alors le contrôle.'],
@@ -60,7 +60,7 @@ const copy = {
     amounts: [['Order and invoice', '100 × €48 = €4,800 excl. VAT'], ['Signed goods receipt', '80 × €48 = €3,840 excl. VAT'], ['Unexplained difference', '20 × €48 = €960 excl. VAT']],
     match: 'A three-way match',
     explanation: 'checks the quantity received alongside the purchase order and invoice. The price per chair is right and the total falls within the limit. Only the goods receipt reveals that 20 chairs are missing.',
-    decision: 'We would hold the entire invoice out of the payment run until someone can explain the gap. The €3,840 is the value of the goods received. A partial payment would need its own approval.',
+    decision: 'We would keep the full €4,800 out of the payment run. A quick call to the person who signed for the delivery may explain the gap. The €3,840 is the value of the goods received. A partial payment would need its own approval.',
     exceptions: [
       ['The supplier still has the chairs.', 'The buyer requests a corrected invoice or agrees a second delivery and records the arrangement.'],
       ['They went to another office.', 'The colleague who took delivery attaches the second goods receipt. Accounts payable can now rerun the match.'],
@@ -88,7 +88,7 @@ const copy = {
     amounts: [['Pedido y factura', '100 × 48 € = 4.800 € sin IVA'], ['Albarán firmado', '80 × 48 € = 3.840 € sin IVA'], ['Diferencia por aclarar', '20 × 48 € = 960 € sin IVA']],
     match: 'El cotejo a tres bandas',
     explanation: 'compara el pedido y la factura con la cantidad recibida. Aquí el precio unitario es correcto y el importe queda por debajo del límite. Solo el albarán permite detectar que faltan 20 sillas.',
-    decision: 'Recomendamos dejar la factura completa fuera de la remesa de pagos hasta aclarar la diferencia. Los 3.840 € reflejan el valor de lo recibido. Para realizar un pago parcial haría falta una autorización específica.',
+    decision: 'Dejaríamos los 4.800 € fuera de la remesa de pagos. Una llamada a quien firmó el albarán puede bastar para aclarar la diferencia. Los 3.840 € reflejan el valor de lo recibido. Para realizar un pago parcial haría falta una autorización específica.',
     exceptions: [
       ['Las sillas siguen en el almacén del proveedor.', 'Compras solicita una factura rectificativa o acuerda una segunda entrega y deja constancia del acuerdo.'],
       ['Llegaron a otra oficina.', 'Quien recibió las sillas adjunta el segundo albarán. Contabilidad vuelve a cotejar los documentos.'],
@@ -118,7 +118,7 @@ export default function InvoiceApprovalPage({ locale }: { locale: Locale }) {
     locale={locale} slug={item.paths[locale].split('/').pop()}
     breadcrumbs={{ resourcesLabel: hub.resources, resourcesHref: hub.resourcesPath, blogLabel: 'Blog', blogHref: hub.blog }}
     category={item.category[locale]} title={item.title[locale]} dek={t.dek}
-    author={{ name: 'Iter Advisors' }} readingTime={3} toc={toc}
+    author={{ name: 'Iter Advisors', url: parityHref('/a-propos', locale) }} readingTime={3} toc={toc}
     datePublished={INVOICE_DATE} dateModified={INVOICE_DATE} metaDescription={item.excerpt[locale]}>
     <h2 id={toc[0].id}>{toc[0].label}</h2>
     <p>{t.news} <a href={release[locale]}>{t.release}</a> {t.nuance}</p>

@@ -33,7 +33,13 @@ for (const locale of ['fr', 'en', 'es']) {
     assert.ok(existsSync(`public${item.image.src}`), `${item.source}: image file`);
     assert.ok(item.image.width >= 1200 && item.image.width * item.image.height > 300000, `${item.source}: image dimensions`);
     const article = htmlAt(item.paths[locale]);
+    assert.ok(sitemap.includes(`<loc>${base}${item.paths[locale]}</loc>`), `${item.source}: sitemap ${locale}`);
+    assert.ok(tags(article, 'a').some(a => attr(a, 'href') === path), `${item.source}: missing return to ${path}`);
+    assert.ok(tags(article, 'a').some(a => attr(a, 'rel') === 'author' && attr(a, 'href')), `${item.source}: author link ${locale}`);
     const links = tags(article, 'link');
+    for (const [lang, target] of Object.entries({ 'fr-FR': item.paths.fr, 'en-GB': item.paths.en, 'es-ES': item.paths.es, 'x-default': item.paths.fr })) {
+      assert.ok(links.some(t => attr(t, 'hrefLang') === lang && attr(t, 'href') === base + target), `${item.source}: ${locale} to ${lang}`);
+    }
     assert.ok(links.some(t => attr(t, 'rel') === 'canonical' && attr(t, 'href') === base + item.paths[locale]), `${item.source}: canonical`);
     assert.deepEqual(metas(article, 'og:image'), [base + item.image.src], `${item.source}: og image ${locale}`);
     assert.deepEqual(metas(article, 'twitter:image'), [base + item.image.src], `${item.source}: Twitter image ${locale}`);

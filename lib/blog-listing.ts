@@ -1,4 +1,4 @@
-import { invoiceIllustrations } from "./content/invoice-approval";
+import { insightForPath, INSIGHT_COPY } from "./content/insights";
 import { blogHref, resolveBlogArticleHref } from "./path-localization";
 import registry from "./content/editorial-locales/registry.json";
 import { editorialText } from "./content/editorial-text";
@@ -47,18 +47,19 @@ const LEGACY_COVER_BY_SLUG: Record<string, string> = {
 const DEFAULT_COVER = "/images/logos/iter-advisors-brand.png";
 
 function coverFor(slug: string): string {
-  return invoiceIllustrations[slug]?.src ?? BLOG_COVERS[slug]?.cover ?? LEGACY_COVER_BY_SLUG[slug] ?? DEFAULT_COVER;
+  return BLOG_COVERS[slug]?.cover ?? LEGACY_COVER_BY_SLUG[slug] ?? DEFAULT_COVER;
 }
 
 function altFor(slug: string, fallbackTitle: string): string {
-  return invoiceIllustrations[slug]?.alt ?? BLOG_COVERS[slug]?.alt ?? fallbackTitle;
+  return BLOG_COVERS[slug]?.alt ?? fallbackTitle;
 }
 
-function buildMedia(slug: string, title: string): StrapiMedia {
+function buildMedia(slug: string, title: string, locale: Locale): StrapiMedia {
+  const image = insightForPath(`${INSIGHT_COPY[locale].blog}/${slug}`)?.image;
   return {
     id: 0,
-    url: coverFor(slug),
-    alternativeText: altFor(slug, title),
+    url: image?.src ?? coverFor(slug),
+    alternativeText: image?.alt[locale] ?? altFor(slug, title),
   } as unknown as StrapiMedia;
 }
 
@@ -84,7 +85,7 @@ export function getStaticBlogListing(locale: Locale): StrapiBlogArticle[] {
       // BlogListingPage doesn't use these, but the type requires them.
       content: [],
       excerpt: description,
-      featuredImage: buildMedia(slug, post.h1 ?? slug),
+      featuredImage: buildMedia(slug, post.h1 ?? slug, locale),
       publishedDate,
       tableOfContents: false,
       category: post.category ?? "",
@@ -166,7 +167,7 @@ export function blogCatalogue(locale: Locale, articles: StrapiBlogArticle[]) {
       title,
       content: [],
       excerpt: translate(post?.meta.description ?? page.description),
-      featuredImage: buildMedia(slug, title),
+      featuredImage: buildMedia(slug, title, locale),
       publishedDate: details?.publishedDate ?? post?.publishedDate ?? "",
       tableOfContents: false,
       category: details?.category ?? post?.category ?? "",
