@@ -33,6 +33,12 @@ for (const locale of ['fr', 'en', 'es']) {
     assert.ok(existsSync(`public${item.image.src}`), `${item.source}: image file`);
     assert.ok(item.image.width >= 1200 && item.image.width * item.image.height > 300000, `${item.source}: image dimensions`);
     const article = htmlAt(item.paths[locale]);
+    if (item.source.includes('/cash-burn-') && locale === 'es') {
+      const body = article.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1]?.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, '') || '';
+      assert.match(body, /cash burn/i);
+      assert.match(body, /runway/i);
+      assert.doesNotMatch(body, /\b(?:pista|quema de efectivo|tasa de quemado)\b/i, 'Check Spanish financial terminology after glossary links are inserted');
+    }
     assert.ok(sitemap.includes(`<loc>${base}${item.paths[locale]}</loc>`), `${item.source}: sitemap ${locale}`);
     assert.ok(tags(article, 'a').some(a => attr(a, 'href') === path), `${item.source}: missing return to ${path}`);
     assert.ok(tags(article, 'a').some(a => attr(a, 'rel') === 'author' && attr(a, 'href')), `${item.source}: author link ${locale}`);
