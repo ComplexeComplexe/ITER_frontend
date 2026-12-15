@@ -1,3 +1,4 @@
+import { invoiceIllustrations } from "./content/invoice-approval";
 import { blogHref, resolveBlogArticleHref } from "./path-localization";
 import registry from "./content/editorial-locales/registry.json";
 import { editorialText } from "./content/editorial-text";
@@ -46,11 +47,11 @@ const LEGACY_COVER_BY_SLUG: Record<string, string> = {
 const DEFAULT_COVER = "/images/logos/iter-advisors-brand.png";
 
 function coverFor(slug: string): string {
-  return BLOG_COVERS[slug]?.cover ?? LEGACY_COVER_BY_SLUG[slug] ?? DEFAULT_COVER;
+  return invoiceIllustrations[slug]?.src ?? BLOG_COVERS[slug]?.cover ?? LEGACY_COVER_BY_SLUG[slug] ?? DEFAULT_COVER;
 }
 
 function altFor(slug: string, fallbackTitle: string): string {
-  return BLOG_COVERS[slug]?.alt ?? fallbackTitle;
+  return invoiceIllustrations[slug]?.alt ?? BLOG_COVERS[slug]?.alt ?? fallbackTitle;
 }
 
 function buildMedia(slug: string, title: string): StrapiMedia {

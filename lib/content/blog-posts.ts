@@ -1,3 +1,4 @@
+import { INVOICE_DATE, INVOICE_INSIGHT } from './invoice-approval';
 import { PENNYLANE_ALTERNATIVE_PATHS, pennylaneAlternativeContent } from './pennylane-alternatives';
 import { CFO_ALTERNATIVE_PATHS, cfoAlternativeContent, CFO_ALTERNATIVES_DATE } from './cfo-alternatives';
 import { REMUNERATION_GUIDE, REMUNERATION_SLUGS } from "./director-remuneration-guide";
@@ -2462,6 +2463,16 @@ for (const locale of ['fr', 'en', 'es'] as const) {
     meta: { title: page.title, description: page.description }, h1: page.title, content: [],
     publishedDate: '2026-12-03', updatedDate: '2026-12-03', author: 'Sébastien Doat', category: page.category, readingMinutes: 4,
     breadcrumbs: { resourcesLabel: page.read, resourcesHref: base.replace(/\/blog$/, ''), blogLabel: page.blog, blogHref: base },
+  };
+}
+
+for (const locale of ['fr', 'en', 'es'] as const) {
+  const page = INVOICE_INSIGHT;
+  const base = page.paths[locale].slice(0, page.paths[locale].lastIndexOf('/'));
+  blogPosts[locale][page.paths[locale].split('/').pop()!] = {
+    meta: { title: page.title[locale], description: page.excerpt[locale] }, h1: page.title[locale], content: [],
+    publishedDate: INVOICE_DATE, updatedDate: INVOICE_DATE, author: 'Iter Advisors', category: page.category[locale], readingMinutes: 3,
+    breadcrumbs: { resourcesLabel: { fr: 'Ressources', en: 'Resources', es: 'Recursos' }[locale], resourcesHref: base.slice(0, -5), blogLabel: 'Blog', blogHref: base },
   };
 }
 

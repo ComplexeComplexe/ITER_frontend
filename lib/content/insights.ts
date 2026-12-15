@@ -1,3 +1,4 @@
+import { INVOICE_DATE, INVOICE_INSIGHT } from './invoice-approval';
 import type { Metadata } from 'next';
 import type { Locale } from '@/lib/i18n';
 
@@ -7,7 +8,7 @@ export const INSIGHT_PATHS: Record<Locale, string> = {
   en: '/en/resources/insights',
   es: '/es/recursos/analisis',
 };
-export const INSIGHTS_MODIFIED = '2026-12-02';
+export const INSIGHTS_MODIFIED = INVOICE_DATE;
 
 export const INSIGHT_COPY = {
   fr: {
@@ -59,6 +60,7 @@ interface Insight {
 
 /** Only published, translated articles. Dates and authors remain owned by the articles. */
 export const INSIGHTS: Insight[] = [
+  INVOICE_INSIGHT,
   {
     source: '/ressources/blog/cash-burn-calculer-runway-anticiper-levee',
     paths: {

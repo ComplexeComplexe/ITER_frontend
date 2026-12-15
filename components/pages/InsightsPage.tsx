@@ -12,7 +12,7 @@ import { latestRevision, PAGE_REVISIONS } from '@/lib/content/page-revisions';
 export function insightsMetadata(locale: Locale) {
   const t = INSIGHT_COPY[locale];
   const meta = buildMetadata({ locale, path: INSIGHT_PATHS[locale], title: t.title, description: t.description, localizedPaths: INSIGHT_PATHS });
-  return { ...meta, openGraph: { ...meta.openGraph, images: [{ url: INSIGHTS[0].image.src, width: 1200, height: 630, alt: INSIGHTS[0].image.alt[locale] }] }, twitter: { ...meta.twitter, images: [INSIGHTS[0].image.src] } };
+  return { ...meta, openGraph: { ...meta.openGraph, images: [{ url: INSIGHTS[0].image.src, width: INSIGHTS[0].image.width, height: INSIGHTS[0].image.height, alt: INSIGHTS[0].image.alt[locale] }] }, twitter: { ...meta.twitter, images: [INSIGHTS[0].image.src] } };
 }
 
 export default function InsightsPage({ locale, cmsNavigation }: { locale: Locale; cmsNavigation?: CmsNavItem[] }) {
@@ -43,7 +43,7 @@ export default function InsightsPage({ locale, cmsNavigation }: { locale: Locale
             const post = blogPosts.fr[item.source.split('/').pop()!];
             const published = post.publishedDate;
             const updated = latestRevision(post.updatedDate, post.publishedDate, PAGE_REVISIONS[item.source]);
-            return <article key={item.source} className={index === 0 ? 'lg:row-span-2' : 'border-t border-border pt-6 lg:border-t-0 lg:pt-0'}>
+            return <article key={item.source} className={index === 0 ? 'lg:row-span-3' : 'border-t border-border pt-6 lg:border-t-0 lg:pt-0'}>
               <Link href={item.paths[locale]} className={`group rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-iter-violet ${index === 0 ? 'block' : 'grid sm:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] gap-5'}`}>
                 <div className="relative aspect-[16/9] overflow-hidden rounded-2xl bg-muted">
                   <Image src={item.image.src} alt={item.image.alt[locale]} fill priority={index === 0} sizes={index === 0 ? '(max-width: 1023px) 100vw, 560px' : '(max-width: 639px) 100vw, (max-width: 1023px) 40vw, 230px'} className="object-cover" />

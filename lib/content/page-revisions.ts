@@ -1,8 +1,11 @@
 /** Substantive page changes. Shared navigation changes do not refresh every URL. */
 export const PAGE_REVISIONS: Record<string, string> = {
-  "/ressources/blog": "2026-12-14",
-  "/en/resources/blog": "2026-12-14",
-  "/es/recursos/blog": "2026-12-14",
+  "/ressources/blog/ia-validation-facture": "2026-12-15",
+  "/en/resources/blog/ai-invoice-approval": "2026-12-15",
+  "/es/recursos/blog/ia-aprobacion-facturas": "2026-12-15",
+  "/ressources/blog": "2026-12-15",
+  "/en/resources/blog": "2026-12-15",
+  "/es/recursos/blog": "2026-12-15",
   "/en/resources/blog/pennylane-alternatives": "2026-12-03",
   "/en/resources/tools/agicap": "2026-12-03",
   "/en/resources/tools/carta": "2026-12-03",

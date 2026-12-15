@@ -1822,6 +1822,17 @@
     "noindex": false,
     "sharedEditorial": false
   },
+  "/ressources/blog/ia-validation-facture": {
+    "title": "Votre IA peut-elle valider une facture sans votre accord ?",
+    "description": "100 chaises facturées, 80 livrées. Comment éviter de payer 960 € de trop quand l’IA valide une facture conforme au bon de commande ?",
+    "paths": {
+      "fr": "/ressources/blog/ia-validation-facture",
+      "en": "/en/resources/blog/ai-invoice-approval",
+      "es": "/es/recursos/blog/ia-aprobacion-facturas"
+    },
+    "noindex": false,
+    "sharedEditorial": false
+  },
   "/ressources/blog/alternatives-pennylane": {
     "title": "Alternatives à Pennylane : quel outil choisir ?",
     "description": "Sage, Cegid Loop, Qonto ou Power BI : distinguez un remplacement de Pennylane d’un complément. Comparez comptabilité, reporting, droits et migration.",
