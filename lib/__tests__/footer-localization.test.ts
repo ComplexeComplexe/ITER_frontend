@@ -41,6 +41,8 @@ describe('translated footer destinations', () => {
       const taxGuide = footer.querySelector(`a[href="${parityHref('/ressources/fiscalite-espagne-france', locale)}"]`);
       expect(taxGuide).not.toBeNull();
       expect(taxGuide?.closest('ul')?.querySelectorAll('a')).toHaveLength(1);
+      expect(taxGuide?.closest('div[data-nosnippet]')).toBeTruthy();
+      expect(footer.querySelector('address')!.closest('[data-nosnippet]')).toBeNull();
       expect(footer.textContent).not.toMatch(/Articles populaires|Popular Articles|Artículos populares/);
       const feeLink = links.find(a => a.getAttribute('href') === parityHref('/daf-externalise/tarifs', locale));
       expect(feeLink?.textContent).toBe(locale === 'fr' ? 'Tarifs DAF' : locale === 'en' ? 'CFO pricing' : 'Honorarios CFO');
@@ -66,7 +68,7 @@ describe('translated footer destinations', () => {
       const header = parse(renderToStaticMarkup(createElement(Header, { locale })));
       const resources = navigation[locale].find(item => ['Ressources', 'Resources', 'Recursos'].includes(item.title))!;
       for (const child of resources.children!) {
-        expect(header.querySelector(`header a[href="${child.href}"]`)).not.toBeNull();
+        expect(header.querySelector(`header div[data-nosnippet] a[href="${child.href}"]`)).not.toBeNull();
       }
     });
   }

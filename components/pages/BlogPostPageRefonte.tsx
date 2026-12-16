@@ -120,6 +120,7 @@ export default function BlogPostPageRefonte({
       <div className="bg-background pt-28 sm:pt-32 pb-4">
         <div className="container">
           <Breadcrumb
+            compactOnMobile
             locale={locale}
             items={[
               {

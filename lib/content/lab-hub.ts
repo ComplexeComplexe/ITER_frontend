@@ -33,7 +33,7 @@ export const labHub = {
   },
   es: {
     title: '¿Qué puede automatizar su equipo financiero?',
-    intro: 'El responsable comercial quiere aceptar una oferta. ¿Queda presupuesto? Pruebe cuatro situaciones con datos ficticios y descubra cuándo debe intervenir su equipo.',
+    intro: 'El responsable comercial quiere aceptar el presupuesto de un proveedor. ¿Queda saldo disponible? Pruebe cuatro situaciones con datos ficticios y descubra cuándo debe intervenir su equipo.',
     articles: '¿Qué conviene comprobar antes de dar el visto bueno?',
     cases: 'Dos proyectos de dirección financiera',
     caveat: 'Estos proyectos ilustran las necesidades que inspiraron el LAB. Las simulaciones no utilizan datos de clientes.',
