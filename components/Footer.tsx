@@ -93,7 +93,7 @@ export default function Footer({ locale }: { locale: Locale }) {
 
           {/* Services */}
           {serviceNav?.children && (
-            <div>
+            <div data-nosnippet="">
               <p className="text-sm font-semibold text-white uppercase tracking-wider mb-3 sm:mb-4">
                 {serviceNav.title}
               </p>
@@ -115,7 +115,7 @@ export default function Footer({ locale }: { locale: Locale }) {
 
           {/* Resources */}
           {resourceLinks.length > 0 && (
-            <div>
+            <div data-nosnippet="">
               <p className="text-sm font-semibold text-white uppercase tracking-wider mb-3 sm:mb-4">
                 {resourceNav?.title}
               </p>
@@ -132,7 +132,7 @@ export default function Footer({ locale }: { locale: Locale }) {
           )}
 
           {/* France-Spain taxation: one localized hub in each language. */}
-          {(<div>
+          {(<div data-nosnippet="">
               <p className="text-sm font-semibold text-white uppercase tracking-wider mb-3 sm:mb-4">
                 {locale === "fr" ? "Fiscalité France-Espagne" : locale === "en" ? "France-Spain taxation" : "Fiscalidad Francia-España"}
               </p>
@@ -188,7 +188,7 @@ export default function Footer({ locale }: { locale: Locale }) {
           </div>
 
           {/* Language & Legal */}
-          <div>
+          <div data-nosnippet="">
             <p className="text-sm font-semibold text-white uppercase tracking-wider mb-3 sm:mb-4">
               {locale === "fr" ? "Autres langues" : locale === "en" ? "Languages" : "Idiomas"}
             </p>

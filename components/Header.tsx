@@ -117,7 +117,8 @@ export default function Header({
           : "bg-transparent"
       }`}
     >
-      <div className="container grid grid-cols-[1fr_auto] xl:grid-cols-[1fr_auto_1fr] items-center h-16 lg:h-[72px] gap-2 xl:gap-4">
+      {/* Keep navigation links crawlable without contributing menu copy to search snippets. */}
+      <div data-nosnippet="" className="container grid grid-cols-[1fr_auto] xl:grid-cols-[1fr_auto_1fr] items-center h-16 lg:h-[72px] gap-2 xl:gap-4">
         {/* Logo */}
         <Link locale={locale} href={homePath} className="flex items-center gap-2 group relative z-10 min-w-0">
           <Image
@@ -323,6 +324,7 @@ export default function Header({
       <AnimatePresence>
         {mobileOpen && (
           <motion.div
+            data-nosnippet=""
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
