@@ -68,7 +68,9 @@ describe("reviewed AI-finance journeys", () => {
       expect(blocks(rendered[i])).toEqual(blocks(rendered[0]));
       const page = doc(rendered[i]);
       expect(page.querySelectorAll("h1")).toHaveLength(1);
-      expect(page.querySelectorAll("h2")).toHaveLength(6);
+      expect(page.querySelectorAll("h2")).toHaveLength(7);
+      expect(page.querySelectorAll("#automatisations article")).toHaveLength(5);
+      expect(page.querySelectorAll("#automatisations a")).toHaveLength(9);
       for (const slug of Object.keys(IA_GUIDES)) expect(page.querySelector(`a[href="${iaGuideHref(slug, locale)}"]`)).not.toBeNull();
       const schema = JSON.parse(page.querySelector('script[type="application/ld+json"]')!.textContent!);
       expect(schema.hasPart).toHaveLength(8);
