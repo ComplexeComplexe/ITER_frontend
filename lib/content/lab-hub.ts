@@ -37,7 +37,7 @@ export const labHub = {
     articles: '¿Qué conviene comprobar antes de dar el visto bueno?',
     cases: 'Dos proyectos de dirección financiera',
     caveat: 'Estos proyectos ilustran las necesidades que inspiraron el LAB. Las simulaciones no utilizan datos de clientes.',
-    opti: 'En Opti Digital, Iter acompañó la migración del ERP, organizó los procedimientos de cierre e implantó el reporting mensual.',
+    opti: 'En Opti Digital, Iter colaboró en la migración del ERP, organizó los procedimientos de cierre e implantó el reporting mensual.',
     season: 'En Seasonly, el equipo sigue el margen por canal, desde los estudios hasta el comercio electrónico, y actualiza cada semana la previsión de tesorería.',
     build: '¿Cuándo conviene crear una herramienta financiera a medida?',
     answer: 'Pruebe su programa con un pedido parcialmente facturado. Si permite ver el presupuesto disponible por equipo y aplicar los límites de firma, configúrelo. Si los pedidos están en otro sistema, pruebe un conector.',

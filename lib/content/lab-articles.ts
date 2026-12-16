@@ -9,7 +9,7 @@ export const labArticles = {
     title: {
       fr: 'Migration ERP financière : quand donner le feu vert ?',
       en: 'ERP migration for finance teams: when to go live',
-      es: 'Migración de ERP en finanzas. ¿cuándo dar el visto bueno?',
+      es: 'Migración de ERP en finanzas. ¿Cuándo dar el visto bueno?',
     },
     description: {
       fr: 'Avant de changer d’ERP, vérifiez les créances, les avoirs et les échéances. Testez un écart de 2 000 € et préparez la décision de bascule.',
@@ -29,7 +29,7 @@ export const labArticles = {
     title: {
       fr: 'Suivi budgétaire mensuel : combien reste-t-il à engager ?',
       en: 'Monthly budget tracking: how much can you commit?',
-      es: 'Control presupuestario mensual. ¿cuánto puede gastar?',
+      es: 'Control presupuestario mensual. ¿Cuánto puede gastar?',
     },
     description: {
       fr: 'Calculez le budget disponible après les commandes non facturées. Un exemple chiffré montre qui peut signer un devis et comment éviter un double compte.',
