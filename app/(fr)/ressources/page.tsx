@@ -20,7 +20,7 @@ const schema = {
     ["Tableau de bord : les 12 KPIs financiers", "/ressources/blog/tableau-de-bord-financier-startup-12-kpis"],
     ["Comprendre le coût d’un DAF externalisé", "/ressources/blog/cout-daf-externalise-tarifs-prix-2026"],
     ["Checklist de due diligence financière", "/ressources/blog/checklist-due-diligence-levee-de-fonds"],
-    ["Explorer les guides IA et finance", "/ressources/ia-finance"],
+    ["Tester les quatre démos du LAB IA", "/ressources/ia-finance"],
     ["Tous les cas clients", "/ressources/cas-clients"],
     ["Tout le glossaire financier", "/ressources/glossaire"],
   ].map(([source, path], index) => ({ "@type": "ListItem", position: index + 1,

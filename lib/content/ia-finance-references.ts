@@ -27,5 +27,5 @@ export const IA_SOURCES = {
   mistralPricing: { title: "Tarifs Mistral : offres Vibe, API et Entreprise", source: "Mistral AI", url: "https://mistral.ai/fr/pricing", date: "consulté le 28 novembre 2026" },
 } satisfies Record<string, ExternalReference>;
 export type IaSourceKey = keyof typeof IA_SOURCES;
-export const IA_FINANCE_HUB = { label: "IA & Finance", href: "/ressources/ia-finance" } as const;
+export const IA_FINANCE_HUB = { label: "LAB IA", href: "/ressources/ia-finance" } as const;
 export const IA_FINANCE_AUTHOR = { name: "Benjamin Ziza", url: "/a-propos/benjamin-ziza" } as const;

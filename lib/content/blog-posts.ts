@@ -1,3 +1,4 @@
+import { labArticles, LAB_DATE } from './lab-articles';
 import { INVOICE_DATE, INVOICE_INSIGHT } from './invoice-approval';
 import { PENNYLANE_ALTERNATIVE_PATHS, pennylaneAlternativeContent } from './pennylane-alternatives';
 import { CFO_ALTERNATIVE_PATHS, cfoAlternativeContent, CFO_ALTERNATIVES_DATE } from './cfo-alternatives';
@@ -2468,6 +2469,16 @@ for (const locale of ['fr', 'en', 'es'] as const) {
 }
 
 for (const locale of ['fr', 'en', 'es'] as const) {
+  for (const article of Object.values(labArticles)) {
+    const path = article.paths[locale];
+    const blogHref = path.slice(0, path.lastIndexOf('/'));
+    blogPosts[locale][path.split('/').pop()!] = {
+      meta: { title: article.title[locale], description: article.description[locale] },
+      h1: article.title[locale], content: [], publishedDate: LAB_DATE, updatedDate: LAB_DATE,
+      author: 'Iter Advisors', category: locale === 'en' ? 'AI LAB' : 'LAB IA', readingMinutes: 2,
+      breadcrumbs: { resourcesLabel: { fr: 'Ressources', en: 'Resources', es: 'Recursos' }[locale], resourcesHref: blogHref.slice(0, -5), blogLabel: 'Blog', blogHref },
+    };
+  }
   const page = INVOICE_INSIGHT;
   const base = page.paths[locale].slice(0, page.paths[locale].lastIndexOf('/'));
   blogPosts[locale][page.paths[locale].split('/').pop()!] = {

@@ -35,7 +35,7 @@ const needs = [
     { title: "Comparer les régimes fiscaux France-Espagne", href: "/ressources/blog/regimes-fiscaux-france-vs-espagne" },
   ] },
   { title: "Utiliser l’IA en finance", text: "Choisir un cas d’usage, prévoir les contrôles et comprendre les limites.", links: [
-    { title: "Explorer les guides IA et finance", href: "/ressources/ia-finance" },
+    { title: "Tester les quatre démos du LAB IA", href: "/ressources/ia-finance" },
     { title: "Automatiser le reporting financier", href: "/ressources/ia-finance/automatiser-reporting-financier" },
     { title: "ChatGPT pour la finance : usages et limites", href: "/ressources/ia-finance/chatgpt-finance" },
   ] },

@@ -151,15 +151,11 @@ ${CABINET_EXPERTISES.map(({ label, description, href }) => `### ${label}
 ${description}
 [Offre ou ressources](${BASE}${href})`).join("\n\n")}
 
-### IA & Finance
-Automatisation du reporting financier (méthode en quatre étapes et 90 jours),
-usage encadré de ChatGPT et des LLM en direction financière (charte : données
-anonymisées, rédaction seulement, relecture systématique, offre professionnelle),
-comparatif d'outils sans affiliation (Power BI, Looker Studio, connecteurs
-comptables, offres LLM professionnelles). Position : l'IA ne remplace pas un DAF,
-elle remplace les tâches qui l'empêchent de faire son travail. Les guides
-distinguent les cas publics documentés, les simulations et les résultats de
-mission validés.
+### LAB IA
+Quatre simulations sur données fictives permettent de tester une délégation
+budgétaire, une migration ERP, un rapport mensuel et le lettrage d’un règlement.
+Les calculs sont locaux et les commentaires simulés. Les huit guides distinguent
+les exemples pédagogiques des missions et des résultats publiés par des tiers.
 
 ## Pages principales
 
@@ -192,9 +188,11 @@ mission validés.
 
 - [Facturation électronique en France : calendrier, formats et déploiement](${BASE}/ressources/facturation-electronique)
 
-## IA & Finance
+## LAB IA
 
-- [Hub IA & Finance](${BASE}/ressources/ia-finance) : méthode en 90 jours, ChatGPT et LLM en finance, comparatif d'outils
+- [LAB IA et ses quatre simulations](${BASE}/ressources/ia-finance)
+- [Contrôles avant une migration ERP](${BASE}/ressources/blog/migration-erp-finance)
+- [Suivi budgétaire mensuel](${BASE}/ressources/blog/suivi-budgetaire-mensuel)
 - [IA et finance : cas publics documentés et limites](${BASE}/ressources/ia-finance/retours-experience)
 
 ## Ressources

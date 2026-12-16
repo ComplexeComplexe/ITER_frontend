@@ -20,7 +20,7 @@ export const IA_GUIDES: Record<string, IaGuide> = {
     title: "Automatiser le reporting financier : méthode, contrôles et ROI",
     metaTitle: "Automatiser le reporting financier : méthode et contrôles",
     description: "Automatisez le reporting d’une PME : sources, rapprochements, contrôles, exemple de ROI et cas documenté. Une méthode pilotée par la direction financière.",
-    dek: "Automatiser le reporting financier consiste à fiabiliser la collecte, appliquer des règles de calcul reproductibles et préparer les commentaires. Le point de départ est un reporting approuvé auquel comparer le nouveau dispositif, avec un responsable pour chaque écart.",
+    dek: "Comment automatiser le reporting financier ? Reprenez un mois déjà clôturé. Importez les écritures et recalculez un indicateur. Si le total diffère du chiffre signé, cherchez d’abord la ligne en cause. L’IA peut ensuite proposer un commentaire sur l’écart vérifié.",
     published: "2026-09-01", image: financeImage,
     summary: ["Séparez la connexion des données, les calculs et les commentaires assistés par IA.", "Validez les totaux et les exceptions avant de diffuser un tableau de bord.", "Mesurez le temps de contrôle et de maintenance dans le retour sur investissement."],
     sections: [
@@ -42,7 +42,7 @@ export const IA_GUIDES: Record<string, IaGuide> = {
     title: "ChatGPT pour la finance : prompts, Excel et offres 2026 pour une équipe DAF",
     metaTitle: "ChatGPT pour la finance : prompts testés, Excel et prix 2026",
     description: "Prompts testés pour commenter un écart, relancer une pièce et préparer un board, ChatGPT dans Excel et offres Business au 28 novembre 2026, avec les contrôles.",
-    dek: "ChatGPT peut aider une direction financière à commenter un budget, préparer une demande de pièces, analyser un fichier et travailler dans Excel. Ce guide présente les offres disponibles au 28 novembre 2026 et des exercices sur données fictives. Une réponse fluide ne prouve pas qu’un chiffre est juste : chaque résultat se vérifie.",
+    dek: "Que demander à ChatGPT dans Excel ? Donnez-lui un budget fictif et demandez les lignes qui expliquent un dépassement, avec leurs références. Refaites la somme dans Excel. Si une ligne manque, écartez le commentaire, même si le total paraît plausible.",
     published: "2026-09-01", updated: "2026-11-28", updateNote: "Mise à jour du 28 novembre 2026 : offres ChatGPT pour la finance, ChatGPT dans Excel et prix publics vérifiés sur les pages d’OpenAI.", image: financeImage,
     summary: ["Au 28 novembre 2026, ChatGPT Business coûte 20 $ par utilisateur et par mois en facturation annuelle ; ChatGPT pour Excel est en bêta.", "Demandez les étapes du calcul et vérifiez les résultats dans votre outil de référence.", "Choisissez un environnement autorisé avant de transférer des données de l’entreprise."],
     sections: [
@@ -60,7 +60,7 @@ export const IA_GUIDES: Record<string, IaGuide> = {
   "llm-finance": {
     label:"Choisir un LLM pour la finance", title:"LLM en finance : ChatGPT, Claude, Gemini, Copilot ou Mistral ?",metaTitle:"ChatGPT, Claude ou Gemini : quel LLM pour la finance ?",
     description:"ChatGPT, Claude, Gemini, Copilot ou Mistral : quel LLM choisir pour une équipe finance selon vos outils, vos données et les prix au 28 novembre 2026.",
-    dek:"Le bon LLM pour une équipe finance dépend de son environnement (Microsoft 365 ou Google Workspace), des données à traiter et du temps de vérification. Ce guide compare cinq assistants sur des critères financiers, avec les prix publics relevés le 28 novembre 2026, puis donne un protocole de test à reproduire sur vos propres dossiers.",
+    dek:"Pour choisir un assistant financier, donnez à chaque modèle le même dossier anonymisé et une question dont vous connaissez la réponse. Comptez les erreurs de montant, les références introuvables et les minutes de correction. Écartez tout outil incompatible avec vos règles de confidentialité.",
     published:"2026-09-01",updated:"2026-11-28",updateNote:"Mise à jour du 28 novembre 2026 : comparatif de ChatGPT, Claude, Gemini, Copilot et Mistral pour la finance, avec les prix publics vérifiés sur les pages des éditeurs.",image:financeImage,
     summary:["Dans Microsoft 365, testez d’abord Copilot ; dans Google Workspace, Gemini ; pour l’analyse de documents et de modèles, comparez ChatGPT et Claude sur le même dossier.", "Au 28 novembre 2026, les offres d’équipe vont de 13,60 € par utilisateur et par mois (Google Workspace avec Gemini) à 29,99 € TTC (Mistral Team), hors temps de relecture.", "Conservez la version de l’outil et les réglages : les offres évoluent."],
     sections:[
@@ -76,7 +76,7 @@ export const IA_GUIDES: Record<string, IaGuide> = {
   "outils": {
     label:"Outils IA pour la finance",title:"Outils IA pour la finance : comparatif 2026 des assistants, d’Excel et du reporting",metaTitle:"Outils IA pour la finance : comparatif et prix 2026",
     description:"ChatGPT, Claude, Copilot, Gemini, Power BI : quels outils d’IA pour l’équipe finance d’une PME, avec les prix publics au 28 novembre 2026 et les critères de choix.",
-    dek:"Équiper une équipe finance en IA revient à choisir quatre familles d’outils : un assistant généraliste, l’IA intégrée à Excel et à la bureautique, les fonctions des logiciels finance et le reporting. Ce comparatif donne les prix publics relevés le 28 novembre 2026 et les contrôles à prévoir avant d’acheter.",
+    dek:"Quel outil acheter en premier ? Si quelqu’un recopie les ventes dans Excel, vérifiez l’export du logiciel et les connecteurs disponibles. Si les chiffres sont déjà fiables et que l’équipe passe sa matinée à expliquer les écarts, testez un assistant sur le dernier rapport validé.",
     published:"2026-09-01",updated:"2026-11-28",updateNote:"Mise à jour du 28 novembre 2026 : comparatif des assistants IA et prix publics vérifiés sur les pages des éditeurs.",image:financeImage,
     summary:["Choisissez d’abord la famille d’outils selon la tâche, puis l’éditeur selon votre environnement Microsoft ou Google.", "Au 28 novembre 2026, un assistant professionnel coûte entre 13,60 € et 20 $ par utilisateur et par mois en engagement annuel, hors intégration.", "Une API disponible n’est pas un connecteur prêt à l’emploi : testez sur un export autorisé avant de vous engager."],
     sections:[
@@ -93,7 +93,7 @@ export const IA_GUIDES: Record<string, IaGuide> = {
   "feuille-de-route-90-jours": {
     label:"Feuille de route à 90 jours",title:"IA et finance : feuille de route à 90 jours pour un pilote",
     description:"Un plan de déploiement IA et reporting pour PME : responsables, livrables, critères de passage, mesure des gains et retour au processus manuel si nécessaire.",
-    dek:"En 90 jours, l’objectif est de tester un processus financier sur un périmètre maîtrisé et de décider s’il mérite d’être étendu. Le calendrier dépend des accès, du rythme des clôtures et de la qualité des données. Il ne garantit ni un gain de productivité ni une clôture à J+5.",
+    dek:"Comment savoir si le pilote mérite de continuer ? Avant le premier essai, chronométrez une tâche jusqu’à sa validation. Au jour 90, comparez le temps total, corrections comprises, et les erreurs sur le même périmètre. Une anomalie importante passée inaperçue justifie de suspendre le déploiement.",
     published:"2026-09-01",image:financeImage,
     summary:["Un processus prioritaire, un responsable métier et une référence avant/après.","La progression dépend de critères de qualité, pas seulement de dates.","Deux clôtures mensuelles ne tiennent pas forcément dans le dernier mois : prolongez la validation si nécessaire."],
     sections:[
@@ -108,7 +108,7 @@ export const IA_GUIDES: Record<string, IaGuide> = {
   "retours-experience": {
     label:"Cas réels et retours d’expérience",title:"IA en finance : 6 cas d’usage réels, résultats publiés et limites",metaTitle:"IA en finance : 6 cas d’usage réels et leurs résultats",
     description:"U.S. Venture, Armanino, Hebbia, Citadel, Hg et une mission Iter : six cas d’usage de l’IA en finance, avec ce qui est mesuré, estimé ou non chiffré.",
-    dek:"Six cas publiés montrent des usages précis de l’IA en finance : rapprochements, demandes de pièces, analyse documentaire, modélisation dans Excel et structuration du reporting. Pour chacun, nous indiquons qui publie le résultat, s’il est mesuré, estimé ou absent, et ce qu’une PME peut tester. Seule Opti Digital est cliente d’Iter Advisors.",
+    dek:"Que prouvent les chiffres publiés sur l’IA en finance ? Vérifiez qui a mesuré le gain, sur quelle tâche et si la relecture est comprise. Parmi ces six cas, seul Opti Digital est un client d’Iter. Cette mission documente la préparation des données et du reporting, sans gain attribué à l’IA.",
     published:"2026-09-05",updated:"2026-11-28",updateNote:"Mise à jour du 28 novembre 2026 : six cas d’usage relus sur les pages des éditeurs, avec la nature de chaque chiffre publié.",image:financeImage,
     summary:["Les résultats publiés par les éditeurs ne sont ni un audit indépendant ni une promesse : sur six cas, un seul chiffre de gain provient d’un témoignage client sur une tâche financière précise.", "Les applications proposées pour une PME sont notre lecture des cas, à tester localement.", "Le cas Iter Opti Digital documente une structuration financière, sans gain IA revendiqué."],
     sections:[
@@ -126,7 +126,7 @@ export const IA_GUIDES: Record<string, IaGuide> = {
     "title": "Agents IA en direction financière : 12 workflows réels et leurs contrôles",
     "metaTitle": "Agents IA en finance : 12 workflows réels et leurs contrôles",
     "description": "Levée de fonds, reporting, trésorerie, lettrage, audit : les workflows IA qu’Iter utilise en mission, leur statut et le contrôle humain prévu.",
-    "dek": "Un agent IA en direction financière enchaîne des étapes définies sur les données d’un dossier (lire, rapprocher, calculer, rédiger) et remet un livrable qu’un responsable valide. Voici les workflows qu’Iter Advisors utilise en mission, avec leur statut réel, leur déclencheur et le contrôle humain prévu.",
+    "dek": "Un agent IA peut-il lettrer un règlement ? Il peut proposer une facture à partir du client, du montant et de la référence. Si deux factures ont le même montant et que le virement arrive sans référence, le comptable doit lever le doute avant de valider.",
     "published": "2026-11-28",
     "image": financeImage,
     "summary": [
@@ -199,7 +199,7 @@ export const IA_GUIDES: Record<string, IaGuide> = {
     "title": "Claude pour la finance : projets, skills et agents pour une équipe finance",
     "metaTitle": "Claude pour la finance : projets, skills et agents",
     "description": "Utiliser Claude dans une équipe finance de PME : projets par dossier, skills, agents, Excel, données confiées et limites, avec l’usage d’Iter.",
-    "dek": "Claude, l’assistant d’Anthropic, s’utilise en finance de trois façons : un projet par dossier qui garde le contexte, des skills qui appliquent une méthode et des agents qui enchaînent les étapes d’un livrable. Ce guide sépare ce que l’éditeur annonce de ce que nous utilisons en mission.",
+    "dek": "Comment réutiliser une méthode dans Claude sans mélanger les dossiers ? Gardez les documents de chaque client dans un projet distinct. Placez les étapes communes dans une procédure réutilisable, appelée skill, puis vérifiez sur un dossier fictif qu’elle signale une pièce manquante.",
     "published": "2026-11-28",
     "image": financeImage,
     "summary": [
@@ -249,8 +249,8 @@ export const IA_GUIDES: Record<string, IaGuide> = {
         "answer": "Les projets et les skills existent sur le forfait gratuit, avec des limites. Les plugins d’agents financiers annoncés en mai 2026 nécessitent un forfait payant, et le partage des projets dans l’équipe un forfait Team ou Enterprise."
       },
       {
-        "question": "Claude ou ChatGPT pour la finance ?",
-        "answer": "Aucun n’est meilleur pour toutes les équipes. Testez les deux sur un même dossier, avec un corrigé préparé à l’avance, dans un environnement autorisé par l’entreprise."
+        "question": "Que doit contenir une procédure de contrôle dans Claude ?",
+        "answer": "Indiquez les pièces attendues, la règle de calcul et le cas qui impose un arrêt. Demandez la référence de chaque montant et nommez la personne qui valide."
       },
       {
         "question": "Comment Iter utilise-t-il Claude ?",

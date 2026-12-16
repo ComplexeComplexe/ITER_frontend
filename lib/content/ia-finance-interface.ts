@@ -4,8 +4,8 @@ import type { Locale } from "@/lib/i18n";
 const translations: Record<"en" | "es", Record<string, string>> = {
   "en": {
     "IA & Finance": "AI & Finance",
-    "IA et finance : guides et cas réels pour l’équipe finance": "AI and finance: guides and real cases for finance teams",
-    "Agents IA, Claude, ChatGPT, reporting automatisé et cas documentés : comment équiper une équipe finance et utiliser l’IA avec des contrôles vérifiables.": "AI agents, Claude, ChatGPT, automated reporting and documented cases: how to equip a finance team and use AI with verifiable controls.",
+    "LAB IA · Automatisation financière et ERP": "AI LAB · Finance automation and ERP",
+    "Testez quatre contrôles sur des chiffres fictifs. Budget disponible, migration ERP, reporting et lettrage des règlements avec validation humaine.": "Try four finance checks with sample data. Explore budget approvals, ERP migration, reporting and payment matching with human review.",
     "L’IA peut aider une équipe finance à préparer des commentaires, traiter des documents et repérer des écarts. Les connexions et les règles de calcul restent les fondations du reporting. Ces guides vous aident à choisir un premier usage, le tester et vérifier son intérêt avant de l’étendre.": "AI can help finance teams prepare commentary, process documents and identify variances. Connections and calculation rules remain the foundations of reporting. These guides help you choose a first use case, test it and verify its value before expanding.",
     "Ressources": "Resources",
     "Par": "By",
@@ -106,8 +106,8 @@ const translations: Record<"en" | "es", Record<string, string>> = {
   },
   "es": {
     "IA & Finance": "IA y Finanzas",
-    "IA et finance : guides et cas réels pour l’équipe finance": "IA y finanzas: guías y casos reales para equipos financieros",
-    "Agents IA, Claude, ChatGPT, reporting automatisé et cas documentés : comment équiper une équipe finance et utiliser l’IA avec des contrôles vérifiables.": "Agentes de IA, Claude, ChatGPT, reporting automatizado y casos documentados: cómo equipar a un equipo financiero y usar la IA con controles verificables.",
+    "LAB IA · Automatisation financière et ERP": "LAB IA · Automatización financiera y ERP",
+    "Testez quatre contrôles sur des chiffres fictifs. Budget disponible, migration ERP, reporting et lettrage des règlements avec validation humaine.": "Pruebe cuatro controles con datos ficticios. Revise el presupuesto, la migración de ERP, los informes y la conciliación de cobros.",
     "L’IA peut aider une équipe finance à préparer des commentaires, traiter des documents et repérer des écarts. Les connexions et les règles de calcul restent les fondations du reporting. Ces guides vous aident à choisir un premier usage, le tester et vérifier son intérêt avant de l’étendre.": "La IA puede ayudar a finanzas a preparar comentarios, tratar documentos y detectar desviaciones. Las conexiones y reglas de cálculo siguen siendo la base del reporting. Estas guías ayudan a elegir un primer uso, probarlo y verificar su interés antes de ampliarlo.",
     "Ressources": "Recursos",
     "Par": "Por",
