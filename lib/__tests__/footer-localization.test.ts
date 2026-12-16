@@ -1,6 +1,7 @@
 import { describe, expect, it, vi } from 'vitest';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
+import { TRUSTFOLIO_REVIEW_COUNT, TRUSTFOLIO_RATING } from '@/lib/content/facts';
 import Footer from '@/components/Footer';
 import Header from '@/components/Header';
 import FooterLanguages from '@/components/FooterLanguages';
@@ -44,7 +45,9 @@ describe('translated footer destinations', () => {
       const feeLink = links.find(a => a.getAttribute('href') === parityHref('/daf-externalise/tarifs', locale));
       expect(feeLink?.textContent).toBe(locale === 'fr' ? 'Tarifs DAF' : locale === 'en' ? 'CFO pricing' : 'Honorarios CFO');
       const trustfolio = footer.querySelector('a[href="https://trustfolio.co/profil/iter-advisors-q3yNQhXTUNc"]');
-      expect(trustfolio?.textContent).toContain('5/5 Trustfolio');
+      const label = { fr: 'avis', en: 'reviews', es: 'opiniones' }[locale];
+      const rating = TRUSTFOLIO_RATING.toLocaleString(locale);
+      expect(trustfolio?.textContent).toContain(`${rating}/5 Trustfolio · ${TRUSTFOLIO_REVIEW_COUNT} ${label}`);
       expect(trustfolio?.getAttribute('rel')).toBe('noopener noreferrer');
       expect(footer.querySelector('address')?.textContent).toContain('Carrer Casp, 54, 5-1° · 08010 Barcelona');
       expect(footer.querySelector('address')?.textContent).toContain('B42960849');

@@ -7,7 +7,7 @@ import { getCmsNavigation } from "@/lib/static-content";
 import {
   CLIENTS_ACCOMPAGNES,
   TEAM_LABEL,
-  TRUSTFOLIO_RATING,
+  trustfolioScore,
   TRUSTFOLIO_REVIEW_COUNT,
 } from "@/lib/content/facts";
 import PageLayout from "@/components/PageLayout";
@@ -408,12 +408,9 @@ export default async function Page() {
                 A, Series B)
               </li>
               <li>
-                {/* SEO-DAF-02 (2026-08-09) — annonçait 35 avis quand le reste
-                    du site en annonce 31, balisage JSON-LD compris. */}
                 •{" "}
                 <strong>
-                  {TRUSTFOLIO_RATING}/5 sur {TRUSTFOLIO_REVIEW_COUNT} avis
-                  Trustfolio
+                  {`${trustfolioScore("fr")} sur ${TRUSTFOLIO_REVIEW_COUNT} avis Trustfolio`}
                 </strong>
               </li>
               <li>

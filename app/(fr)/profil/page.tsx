@@ -4,7 +4,7 @@ import LeadGenPage from "@/components/pages/LeadGenPage";
 import { getCmsNavigation } from "@/lib/static-content";
 import {
   CLIENTS_ACCOMPAGNES,
-  TRUSTFOLIO_RATING,
+  trustfolioScore,
 } from "@/lib/content/facts";
 
 export const metadata: Metadata = {
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     description:
       // SEO-DAF-02 (2026-08-09) — annonçait « +100 entreprises accompagnées »
       // quand le reste du site en annonce 85.
-      `Évaluez vos besoins en 2 min et obtenez un diagnostic personnalisé. ${CLIENTS_ACCOMPAGNES} entreprises accompagnées, ${TRUSTFOLIO_RATING}/5 Trustfolio.`,
+      `Évaluez vos besoins en 2 min et obtenez un diagnostic personnalisé. ${CLIENTS_ACCOMPAGNES} entreprises accompagnées, ${trustfolioScore("fr")} Trustfolio.`,
     type: "website",
   },
 };

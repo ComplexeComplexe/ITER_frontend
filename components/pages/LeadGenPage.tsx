@@ -32,7 +32,7 @@ import PageLayout from "@/components/PageLayout";
 import Breadcrumb from "@/components/Breadcrumb";
 import { Locale } from "@/lib/i18n";
 import { BOOKING_URL } from "@/lib/navigation";
-import { CLIENTS_ACCOMPAGNES } from "@/lib/content/facts";
+import { CLIENTS_ACCOMPAGNES, trustfolioScore } from "@/lib/content/facts";
 import type { NavItem } from "@/lib/navigation";
 
 /* ─────────────────────────── i18n Content ─────────────────────────── */
@@ -126,7 +126,7 @@ const content: Record<
       // SEO-DAF-02 (2026-08-09) — « +100 entreprises » se lisait comme le
       // nombre de clients, en contradiction avec les 85 annoncés ailleurs.
       socialProof: `Rejoint par ${CLIENTS_ACCOMPAGNES} entreprises`,
-      trustfolio: "5/5 Trustfolio",
+      trustfolio: `${trustfolioScore("fr")} Trustfolio`,
     },
     problem: {
       surtitle: "LE CONSTAT",
@@ -308,7 +308,7 @@ const content: Record<
       cta: "Get my free diagnostic",
       ctaSecondary: "Discover our services",
       socialProof: `Trusted by ${CLIENTS_ACCOMPAGNES} companies`,
-      trustfolio: "5/5 Trustfolio",
+      trustfolio: `${trustfolioScore("en")} Trustfolio`,
     },
     problem: {
       surtitle: "THE CHALLENGE",
@@ -481,7 +481,7 @@ const content: Record<
       cta: "Obtener mi diagnóstico gratuito",
       ctaSecondary: "Descubrir nuestros servicios",
       socialProof: `${CLIENTS_ACCOMPAGNES} empresas asesoradas`,
-      trustfolio: "5/5 Trustfolio",
+      trustfolio: `${trustfolioScore("es")} Trustfolio`,
     },
     problem: {
       surtitle: "EL DESAFÍO",

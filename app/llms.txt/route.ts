@@ -13,7 +13,7 @@ import {
   FORMULES,
   MISSIONS_PONCTUELLES,
   REPARTITION_CLIENTS_PAR_FORMULE,
-  TRUSTFOLIO_RATING,
+  trustfolioScore,
   TRUSTFOLIO_REVIEW_COUNT,
   TRUSTFOLIO_VERIFIED_DATE,
 } from "@/lib/content/facts";
@@ -90,7 +90,7 @@ ${getCompanyIdentity("fr")}
 - Siège : ${COMPANY.registeredAddress.streetAddress}, ${COMPANY.registeredAddress.postalCode} ${COMPANY.registeredAddress.addressLocality}, ${COMPANY.registeredAddress.addressCountry}
 - Implantation et intervention : ${getDafOfferFacts("fr").geography}
 - Contact : ${COMPANY.email}
-- Note clients : ${TRUSTFOLIO_RATING}/5 sur ${TRUSTFOLIO_REVIEW_COUNT} avis Trustfolio authentifiés (vérifié le ${TRUSTFOLIO_VERIFIED_DATE})
+- Note clients : ${trustfolioScore("fr")} sur ${TRUSTFOLIO_REVIEW_COUNT} avis Trustfolio authentifiés (vérifié le ${TRUSTFOLIO_VERIFIED_DATE})
 ${COMPANY_PROFILES.map(url => `- [Profil officiel ${profileLabel(url)}](${url})`).join("\n")}
 - ${CLIENTS_ACCOMPAGNES} entreprises accompagnées depuis la création
 - ${TEAM_LABEL.fr}

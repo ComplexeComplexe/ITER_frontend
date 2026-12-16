@@ -2,7 +2,7 @@
 import type { Locale } from '@/lib/i18n';
 import { parityHref } from '@/lib/locale-route-map';
 import { lpText } from '@/lib/content/landing-copy';
-import { CLIENTS_ACCOMPAGNES, TRUSTFOLIO_REVIEW_COUNT } from "@/lib/content/facts";
+import { CLIENTS_ACCOMPAGNES, TRUSTFOLIO_REVIEW_COUNT, trustfolioScore } from "@/lib/content/facts";
 
 import Script from 'next/script';
 import { useState, useEffect, useRef } from 'react';
@@ -623,7 +623,7 @@ export default function LandingPageClient({ locale = "fr" }: { locale?: Locale }
               {/* Social proof */}
               <div className="pt-6 border-t border-gray-200">
                 <p className="text-sm text-muted-foreground">
-                  ⭐ <strong>{lpText(locale, "5/5 sur Trustfolio")}</strong> · <strong>{CLIENTS_ACCOMPAGNES}{lpText(locale, " entreprises accompagnées")}</strong> ·{' '}
+                  ⭐ <strong>{trustfolioScore(locale)} {lpText(locale, "sur Trustfolio")}</strong> · <strong>{CLIENTS_ACCOMPAGNES}{lpText(locale, " entreprises accompagnées")}</strong> ·{' '}
                   <strong>{lpText(locale, "100 M€+ levés par nos clients")}</strong>
                 </p>
                 <p className="mt-3 text-xs text-muted-foreground">{lpText(locale, "Vous préférez un échange par email ?")}{' '}
@@ -860,7 +860,7 @@ export default function LandingPageClient({ locale = "fr" }: { locale?: Locale }
                 <Star key={i} size={20} className="fill-yellow-400 text-yellow-400" />
               ))}
             </div>
-            <p className="text-2xl font-bold text-foreground mb-2">{lpText(locale, "5/5 sur Trustfolio")}</p>
+            <p className="text-2xl font-bold text-foreground mb-2">{trustfolioScore(locale)} {lpText(locale, "sur Trustfolio")}</p>
             <p className="text-sm text-muted-foreground">{lpText(locale, "Basé sur ")}{TRUSTFOLIO_REVIEW_COUNT}{lpText(locale, " avis vérifiés")}</p>
           </div>
 

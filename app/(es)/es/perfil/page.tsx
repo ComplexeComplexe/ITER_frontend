@@ -1,5 +1,5 @@
 import { publishedMetadataAlternates } from "@/lib/metadata";
-import { CLIENTS_ACCOMPAGNES } from "@/lib/content/facts";
+import { CLIENTS_ACCOMPAGNES, trustfolioScore } from "@/lib/content/facts";
 import { Metadata } from "next";
 import LeadGenPage from "@/components/pages/LeadGenPage";
 import { getCmsNavigation } from "@/lib/static-content";
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Diagnóstico Financiero Gratuito | Iter Advisors",
     description:
-      `Evalúe sus necesidades en 2 min y obtenga un diagnóstico personalizado. ${CLIENTS_ACCOMPAGNES} empresas asesoradas, 5/5 Trustfolio.`,
+      `Evalúe sus necesidades en 2 min y obtenga un diagnóstico personalizado. ${CLIENTS_ACCOMPAGNES} empresas asesoradas, ${trustfolioScore("es")} Trustfolio.`,
     type: "website",
   },
 };

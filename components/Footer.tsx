@@ -8,7 +8,7 @@ import { MapPin, Linkedin } from "lucide-react";
 import { Locale } from "@/lib/i18n";
 import { navigation, footerContent } from "@/lib/navigation";
 import { colon } from "@/lib/quote-marks";
-import { TRUSTFOLIO_RATING, TRUSTFOLIO_REVIEW_COUNT } from "@/lib/content/facts";
+import { trustfolioScore, TRUSTFOLIO_REVIEW_COUNT } from "@/lib/content/facts";
 
 export default function Footer({ locale }: { locale: Locale }) {
   const content = footerContent[locale];
@@ -67,7 +67,7 @@ export default function Footer({ locale }: { locale: Locale }) {
               </div>
               {/* NATIF-EN-ES phase 2 (2026-10-18) — la note vient de facts.ts et
                   s'accompagne du nombre d'avis vérifiés, seule preuve publiable. */}
-              <span className="text-white/70 text-sm">{TRUSTFOLIO_RATING}/5 Trustfolio · {TRUSTFOLIO_REVIEW_COUNT} {locale === "fr" ? "avis" : locale === "en" ? "reviews" : "opiniones"}</span>
+              <span className="text-white/70 text-sm">{trustfolioScore(locale)} Trustfolio · {TRUSTFOLIO_REVIEW_COUNT} {locale === "fr" ? "avis" : locale === "en" ? "reviews" : "opiniones"}</span>
             </a>
             <p className="text-sm text-white/80 mb-4">{ui.financeContact}{colon(locale)}<Link locale={locale} href={parityHref(FINANCE_EXPERT.href, locale)} className="text-white underline underline-offset-4">{FINANCE_EXPERT.name}</Link></p>
             {/* Company Legal Details — E-E-A-T trust signals.

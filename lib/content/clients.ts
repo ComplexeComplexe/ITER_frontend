@@ -1,4 +1,4 @@
-import { CLIENTS_ACCOMPAGNES } from "@/lib/content/facts";
+import { CLIENTS_ACCOMPAGNES, trustfolioScore } from "@/lib/content/facts";
 import { Locale } from "../i18n";
 
 /**
@@ -153,7 +153,7 @@ const contentFr: ClientsPageContent = {
   meta: {
     title: `Nos clients — ${CLIENTS_ACCOMPAGNES} startups & PME tech | Iter Advisors`,
     description:
-      `Startups et PME tech accompagnées par Iter Advisors : Happy Scribe, Surfe, Ukio, Yego. SaaS, fintech, proptech. ${CLIENTS_ACCOMPAGNES} entreprises, 5/5 Trustfolio.`,
+      `Startups et PME tech accompagnées par Iter Advisors : Happy Scribe, Surfe, Ukio, Yego. SaaS, fintech, proptech. ${CLIENTS_ACCOMPAGNES} entreprises, ${trustfolioScore("fr")} Trustfolio.`,
   },
   breadcrumbLabel: "Nos clients",
   h1: `Nos clients : ${CLIENTS_ACCOMPAGNES} startups et PME tech accompagnées`,
@@ -172,7 +172,7 @@ const contentEn: ClientsPageContent = {
   meta: {
     title: `Our clients — ${CLIENTS_ACCOMPAGNES} tech startups & SMEs | Iter Advisors`,
     description:
-      `Tech startups and SMEs supported by Iter Advisors: Happy Scribe, IMPACT+, Surfe, Ukio. SaaS, fintech, proptech. ${CLIENTS_ACCOMPAGNES} companies, 5/5 Trustfolio.`,
+      `Tech startups and SMEs supported by Iter Advisors: Happy Scribe, IMPACT+, Surfe, Ukio. SaaS, fintech, proptech. ${CLIENTS_ACCOMPAGNES} companies, ${trustfolioScore("en")} Trustfolio.`,
   },
   breadcrumbLabel: "Our clients",
   h1: `Our clients: ${CLIENTS_ACCOMPAGNES} tech startups and SMEs we've supported`,
@@ -190,7 +190,7 @@ const contentEs: ClientsPageContent = {
   meta: {
     title: `Nuestros clientes: ${CLIENTS_ACCOMPAGNES} startups y PYMES tech | Iter Advisors`,
     description:
-      `Startups y PYMES tech con Iter Advisors: Happy Scribe, IMPACT+, Surfe, Ukio. SaaS, fintech, proptech. ${CLIENTS_ACCOMPAGNES} empresas, 5/5 Trustfolio.`,
+      `Startups y PYMES tech con Iter Advisors: Happy Scribe, IMPACT+, Surfe, Ukio. SaaS, fintech, proptech. ${CLIENTS_ACCOMPAGNES} empresas, ${trustfolioScore("es")} Trustfolio.`,
   },
   breadcrumbLabel: "Nuestros clientes",
   h1: `Nuestros clientes: ${CLIENTS_ACCOMPAGNES} startups y PYMES tech asesoradas`,

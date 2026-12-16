@@ -1,6 +1,6 @@
 "use client";
 import { getCompanyGeography } from "@/lib/company-facts";
-import { CLIENTS_ACCOMPAGNES, TRUSTFOLIO_REVIEW_COUNT } from "@/lib/content/facts";
+import { CLIENTS_ACCOMPAGNES, TRUSTFOLIO_REVIEW_COUNT, trustfolioScore } from "@/lib/content/facts";
 
 import { useState, type ReactNode } from "react";
 import Link from "next/link";
@@ -189,7 +189,7 @@ export default function DafPage({
               {locale === "fr" && (
                 <div className="mt-6 sm:mt-8 flex flex-col sm:flex-row flex-wrap items-start sm:items-center gap-4 sm:gap-x-8 sm:gap-y-4">
                   <div className="flex items-center gap-2.5">
-                    <span className="flex" aria-label="Note 5 sur 5">
+                    <span className="flex" aria-hidden="true">
                       {[0, 1, 2, 3, 4].map((i) => (
                         <svg
                           key={i}
@@ -204,7 +204,7 @@ export default function DafPage({
                         </svg>
                       ))}
                     </span>
-                    <span className="text-xs sm:text-sm font-semibold text-foreground">5/5</span>
+                    <span className="text-xs sm:text-sm font-semibold text-foreground">{trustfolioScore(locale)}</span>
                     <span className="text-xs sm:text-sm text-muted-foreground">{TRUSTFOLIO_REVIEW_COUNT} avis Trustfolio</span>
                   </div>
                   <div className="flex items-center gap-3 sm:gap-5 opacity-70 overflow-x-auto">

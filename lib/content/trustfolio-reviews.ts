@@ -1,10 +1,4 @@
-/**
- * Trustfolio reviews data for rich snippets
- * Source: https://trustfolio.co/profil/iter-advisors-q3yNQhXTUNc/reviews
- * Last updated: 2026-05-04
- * Review count: 35
- */
-
+/** Sélection de témoignages individuels. La moyenne et le total sont dans facts.ts. */
 export interface TrustfolioReview {
   name: string;
   jobTitle: string;
@@ -12,9 +6,6 @@ export interface TrustfolioReview {
   datePublished: string; // ISO 8601 format
   reviewBody: string;
 }
-
-export const TRUSTFOLIO_REVIEW_COUNT = 35;
-export const TRUSTFOLIO_RATING = 5;
 
 export const TRUSTFOLIO_REVIEWS: TrustfolioReview[] = [
   {

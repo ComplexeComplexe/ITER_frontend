@@ -1,4 +1,5 @@
 import { getCompanyGeography, PEOPLE } from "@/lib/company-facts";
+import { trustfolioScore, TRUSTFOLIO_REVIEW_COUNT } from "./facts";
 import { contractCopy } from "./contract-copy";
 import { decodeHTML } from "entities";
 import english from './editorial-locales/en.json';
@@ -55,6 +56,11 @@ const MONTHS: Record<TargetLocale, string[]> = {
   es: ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'],
 };
 function translateDynamic(text: string, locale: TargetLocale): string | undefined {
+  if (text.endsWith("avis Trustfolio") && text === `${trustfolioScore("fr")} sur ${TRUSTFOLIO_REVIEW_COUNT} avis Trustfolio`) {
+    return locale === "en"
+      ? `${trustfolioScore(locale)} from ${TRUSTFOLIO_REVIEW_COUNT} Trustfolio reviews`
+      : `${trustfolioScore(locale)} según ${TRUSTFOLIO_REVIEW_COUNT} opiniones en Trustfolio`;
+  }
   const read = text.match(/^(\d+) min de lecture$/);
   if (read) return locale === 'en' ? `${read[1]} min read` : `${read[1]} min de lectura`;
   // Byline dates are separate text nodes from the translated "Updated on" label.
@@ -113,7 +119,11 @@ export function editorialText(text: string, locale: TargetLocale): string {
     const phrase = /\p{L}/u.test(text) && text.trim().split(/\s+/).length >= 4;
     return phrase ? text : nativePunctuation(formatNumbers(text, locale), locale);
   }
-  const body = nativePunctuation(formatNumbers(contractCopy(translated, locale), locale), locale);
+  const copy = translated.includes('{trustfolio')
+    ? translated.replaceAll('{trustfolioScore}', trustfolioScore(locale))
+        .replaceAll('{trustfolioCount}', String(TRUSTFOLIO_REVIEW_COUNT))
+    : translated;
+  const body = nativePunctuation(formatNumbers(contractCopy(copy, locale), locale), locale);
   // En anglais, un nœud qui commence par « % » suit un nombre rendu dans le
   // nœud voisin (« {pct} % de nos clients ») : l'espace française avant le
   // signe est retirée pour obtenir « 50% of our customers ».

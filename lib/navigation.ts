@@ -1,6 +1,6 @@
 import { parityHref } from "./locale-route-map";
 import { getCompanyGeography } from "./company-facts";
-import { TRUSTFOLIO_REVIEW_COUNT } from "@/lib/content/facts";
+import { TRUSTFOLIO_REVIEW_COUNT, trustfolioScore } from "@/lib/content/facts";
 import { Locale } from "./i18n";
 
 
@@ -101,7 +101,7 @@ export const footerContent: Record<Locale, FooterContent> = {
     description:
       `Direction financière et RH à temps partagé pour startups et PME tech. ${getCompanyGeography("fr").presence}`,
     copyright: "Copyright \u00A9 2025-2026 Iter Advisors. Tous droits réservés.",
-    trustfolio: `Note de 5/5 sur ${TRUSTFOLIO_REVIEW_COUNT} avis sur notre profil`,
+    trustfolio: `Note de ${trustfolioScore("fr")} sur ${TRUSTFOLIO_REVIEW_COUNT} avis sur notre profil`,
     legalLinks: [
       { text: "Mentions légales", href: "/mentions-legales" },
       { text: "Politique de confidentialité", href: "/politique-de-confidentialite" },
@@ -129,7 +129,7 @@ export const footerContent: Record<Locale, FooterContent> = {
     description:
       `Fractional CFO and HR leadership for tech startups and SMEs. ${getCompanyGeography("en").presence}`,
     copyright: "Copyright \u00A9 2025-2026 Iter Advisors. All Rights Reserved.",
-    trustfolio: `5/5 rating based on ${TRUSTFOLIO_REVIEW_COUNT} reviews on our profile`,
+    trustfolio: `${trustfolioScore("en")} rating based on ${TRUSTFOLIO_REVIEW_COUNT} reviews on our profile`,
     legalLinks: [
       { text: "Terms of use", href: "/en/legal-notice" },
       { text: "Privacy policy", href: "/en/privacy-policy" },
@@ -155,7 +155,7 @@ export const footerContent: Record<Locale, FooterContent> = {
     description:
       `Dirección financiera y de RR. HH. a tiempo parcial para startups y pymes tech. ${getCompanyGeography("es").presence}`,
     copyright: "Copyright \u00A9 2025-2026 Iter Advisors. Todos los derechos reservados.",
-    trustfolio: `Puntuación de 5/5 basada en ${TRUSTFOLIO_REVIEW_COUNT} opiniones en nuestro perfil`,
+    trustfolio: `Puntuación de ${trustfolioScore("es")} basada en ${TRUSTFOLIO_REVIEW_COUNT} opiniones en nuestro perfil`,
     legalLinks: [
       { text: "Información jurídica", href: "/es/aviso-legal" },
       { text: "Política de privacidad", href: "/es/politica-de-privacidad" },
