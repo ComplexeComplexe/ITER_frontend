@@ -54,7 +54,7 @@ export default function IaFinanceGuide({ slug, locale = "fr" }: { slug: string; 
       <h2 id={section.id} className="scroll-mt-24">{section.title}</h2>
       <div className="[&_tbody_th]:px-4 [&_tbody_th]:py-3 [&_tbody_th]:text-left [&_tbody_th]:align-top [&_caption]:text-left [&_caption]:p-3 [&_caption]:font-medium" dangerouslySetInnerHTML={{ __html: section.html }} />
     </section>)}
-    {hasKit && <ReportingKit locale={locale} />}
+    {hasKit && <ReportingKit locale={locale} checkComment={!hasCalculator} />}
     {hasCalculator && locale === "fr" && (
       <p>Pour prolonger cet exercice en équipe, l’<a href="https://wegoto.ai/fr/equipes/finance/">atelier IA pour les équipes finance de WeGoTo.ai</a> propose de recalculer un écart dans un tableur et de relire le commentaire généré à partir des chiffres vérifiés.</p>
     )}

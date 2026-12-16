@@ -535,8 +535,8 @@
       },
       {
         "id": "memoire",
-        "title": "Why keep a second brain for each client file?",
-        "html": "<p>An assistant forgets everything between two conversations unless it is given context. For each client, we keep a structured memory: a one-page client sheet, dated and sourced assumptions, a decision log that is only ever added to, and dated deliverables.</p><p>This memory does three things: it prepares the weekly review with the founder without re-explaining the context, it lets every agent read the same information, and it hands the file over if the CFO changes. The lead CFO on the file owns it.</p>"
+        "title": "How do you keep track of each client’s decisions?",
+        "html": "<p>A conversation can miss a decision made the previous month. For each client, we keep a structured memory: a one-page client sheet, dated and sourced assumptions, a decision log that is only ever added to, and dated deliverables.</p><p>This memory does three things: it prepares the weekly review with the founder without re-explaining the context, it lets every agent read the same information, and it hands the file over if the CFO changes. The lead CFO on the file owns it.</p>"
       },
       {
         "id": "commencer",

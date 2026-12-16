@@ -535,8 +535,8 @@
       },
       {
         "id": "memoire",
-        "title": "¿Por qué mantener un second brain por cliente?",
-        "html": "<p>Un asistente olvida todo entre dos conversaciones si no se le da contexto. Para cada cliente mantenemos una memoria estructurada: una ficha de una página, hipótesis fechadas y con su fuente, un registro de decisiones al que solo se añade información y los entregables fechados.</p><p>Esta memoria sirve para tres cosas: preparar la revisión semanal con el fundador sin volver a explicar el contexto, permitir que todos los agentes lean la misma información y traspasar el expediente si cambia el CFO. El CFO responsable es su titular.</p>"
+        "title": "¿Cómo se conservan las decisiones de cada cliente?",
+        "html": "<p>Una conversación puede omitir una decisión tomada el mes anterior. Para cada cliente mantenemos una memoria estructurada: una ficha de una página, hipótesis fechadas y con su fuente, un registro de decisiones al que solo se añade información y los entregables fechados.</p><p>Esta memoria sirve para tres cosas: preparar la revisión semanal con el fundador sin volver a explicar el contexto, permitir que todos los agentes lean la misma información y traspasar el expediente si cambia el CFO. El CFO responsable es su titular.</p>"
       },
       {
         "id": "commencer",

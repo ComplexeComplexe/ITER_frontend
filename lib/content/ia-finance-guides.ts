@@ -157,8 +157,8 @@ export const IA_GUIDES: Record<string, IaGuide> = {
       },
       {
         "id": "memoire",
-        "title": "Pourquoi tenir un « second brain » par dossier client ?",
-        "html": "<p>Un assistant oublie tout entre deux conversations si on ne lui donne pas de contexte. Pour chaque client, nous tenons une mémoire structurée : une fiche d’une page, les hypothèses datées et sourcées, un journal de décisions où l’on ajoute sans jamais effacer, et les livrables datés.</p><p>Cette mémoire sert à trois choses : préparer la revue hebdomadaire avec le dirigeant sans réexpliquer le contexte, permettre à tous les agents de lire les mêmes informations, et transmettre le dossier si le CFO change. Le CFO responsable du dossier en est le propriétaire.</p>"
+        "title": "Comment conserver les décisions prises avec chaque client ?",
+        "html": "<p>Une conversation peut laisser de côté une décision prise le mois précédent. Pour chaque client, nous tenons une mémoire structurée : une fiche d’une page, les hypothèses datées et sourcées, un journal de décisions où l’on ajoute sans jamais effacer, et les livrables datés.</p><p>Cette mémoire sert à trois choses : préparer la revue hebdomadaire avec le dirigeant sans réexpliquer le contexte, permettre à tous les agents de lire les mêmes informations, et transmettre le dossier si le CFO change. Le CFO responsable du dossier en est le propriétaire.</p>"
       },
       {
         "id": "commencer",
