@@ -1,3 +1,4 @@
+import { LabChecks } from '@/components/finance/LabToolLinks';
 import FinanceExpert from "@/components/FinanceExpert";
 import Link from "@/components/PublishedLocaleLink";
 import { formatLongDate, type Locale } from "@/lib/i18n";
@@ -55,6 +56,7 @@ export default async function IaFinanceHub({ locale = "fr" }: { locale?: Locale 
         <p className="max-w-4xl leading-relaxed">{c.example}</p>
         <Link locale={locale} className="inline-block font-semibold text-iter-violet underline" href="/ressources/ia-finance/outils">{getIaGuide(locale, "outils").title}</Link>
       </section>
+      <LabChecks locale={locale} />
       <section id="preuves" data-block-key="evidence">
         <h2 className="mb-3">{c.cases}</h2>
         <p className="mb-5 text-muted-foreground">{c.caveat}</p>

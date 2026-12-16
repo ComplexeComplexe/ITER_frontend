@@ -53,6 +53,14 @@ export default function IaFinanceGuide({ slug, locale = "fr" }: { slug: string; 
     {guide.sections.map(section => <section key={section.id}>
       <h2 id={section.id} className="scroll-mt-24">{section.title}</h2>
       <div className="[&_tbody_th]:px-4 [&_tbody_th]:py-3 [&_tbody_th]:text-left [&_tbody_th]:align-top [&_caption]:text-left [&_caption]:p-3 [&_caption]:font-medium" dangerouslySetInnerHTML={{ __html: section.html }} />
+      {demo === 2 && section.id === 'methode' && <p>
+        {{ fr: 'Exemple fictif. Une charge de 10 000 € apparaît deux fois dans un dépassement de 15 000 €. Si le grand livre confirme le doublon dans le fichier, il reste 5 000 € à expliquer. ', en: 'Suppose an expense of €10,000 appears twice in a report showing a €15,000 overspend. If the ledger confirms the duplicate in the file, €5,000 still needs explaining. ', es: 'En este ejemplo ficticio, un gasto de 10.000 € aparece dos veces en un informe con un exceso de 15.000 €. Si el libro mayor confirma el duplicado en el fichero, aún quedan 5.000 € por explicar. ' }[locale]}
+        <Link locale={locale} href="/ressources/outils/power-bi#automation">{{ fr: 'Vérifier la fusion des tables dans Power BI', en: 'Check the table merge in Power BI', es: 'Revisar el cruce de tablas en Power BI' }[locale]}</Link>
+      </p>}
+      {demo === 3 && section.id === 'lettrage' && <p>
+        {{ fr: 'Deux factures du même montant restent ouvertes ? Demandez le détail du règlement avant de choisir la pièce. ', en: 'Two open invoices for the same amount? Ask for remittance advice before matching either one. ', es: '¿Hay dos facturas pendientes por el mismo importe? Pida el detalle del pago antes de asignarlo. ' }[locale]}
+        <Link locale={locale} href="/ressources/outils/pennylane#automation">{{ fr: 'Voir le contrôle entre EBP et Pennylane', en: 'See how to cross-check EBP against Pennylane', es: 'Ver cómo cotejar EBP con Pennylane' }[locale]}</Link>
+      </p>}
     </section>)}
     {hasKit && <ReportingKit locale={locale} checkComment={!hasCalculator} />}
     {hasCalculator && locale === "fr" && (
