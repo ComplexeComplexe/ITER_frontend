@@ -4,7 +4,8 @@ import {
   CLIENTS_ACCOMPAGNES,
   TEAM_LABEL,
   FINANCE_TEAM_SIZE,
-  TRUSTFOLIO_RATING,
+  trustfolioScore,
+  TRUSTFOLIO_REVIEW_COUNT,
 } from "./facts";
 import { getDafOfferFacts } from "./offer-facts";
 import { TRUSTFOLIO_REVIEWS } from "./trustfolio-reviews";
@@ -30,7 +31,7 @@ export const HOME_CASH_EXAMPLE = [
   130, 112, 119, 97, 88, 77, 61, 99, 130, 143, 158, 172, 184,
 ] as const;
 export const HOME_TRUSTFOLIO_URL =
-  "https://trustfolio.co/profil/iter-advisors-q3yNQhXTUNc/reviews";
+  "https://trustfolio.co/profil/iter-advisors-q3yNQhXTUNc";
 export const HOME_LEAD_SLUGS = [
   "sebastien-doat",
   "benjamin-ziza",
@@ -61,7 +62,7 @@ const copy = {
     noMinimum: "Sans durée minimale.",
     companies: "entreprises accompagnées",
     raised: "levés par nos clients",
-    rating: "sur Trustfolio",
+    rating: `${TRUSTFOLIO_REVIEW_COUNT} avis Trustfolio`,
     logoLabel: "À leurs côtés, dans les décisions qui comptent",
     sheet: {
       badge: "Données fictives",
@@ -229,7 +230,7 @@ const copy = {
     noMinimum: "No minimum term.",
     companies: "businesses supported",
     raised: "raised by our clients",
-    rating: "on Trustfolio",
+    rating: `${TRUSTFOLIO_REVIEW_COUNT} reviews Trustfolio`,
     logoLabel: "Alongside them when decisions matter",
     sheet: {
       badge: "Fictional data",
@@ -400,7 +401,7 @@ const copy = {
     noMinimum: "Sin permanencia mínima.",
     companies: "empresas asesoradas",
     raised: "captados por nuestros clientes",
-    rating: "en Trustfolio",
+    rating: `${TRUSTFOLIO_REVIEW_COUNT} opiniones Trustfolio`,
     logoLabel: "A su lado en las decisiones importantes",
     sheet: {
       badge: "Datos ficticios",
@@ -575,7 +576,7 @@ export function getHomePilotage(locale: Locale) {
         value: String(FINANCE_TEAM_SIZE),
         label: { fr: "professionnels de la finance", en: "finance professionals", es: "profesionales de finanzas" }[locale],
       },
-      { value: `${TRUSTFOLIO_RATING}/5`, label: t.rating },
+      { value: trustfolioScore(locale), label: t.rating },
     ],
     faqItems: t.faq.questions.flatMap((q, i) => i === 1 ? [] : [{
       q,

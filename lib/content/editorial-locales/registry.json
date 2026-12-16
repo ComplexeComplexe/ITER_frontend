@@ -198,7 +198,7 @@
       "es": "/es/campana"
     },
     "title": "Cas clients | Iter Advisors",
-    "description": "Découvrez comment Iter Advisors accompagne startups et PME. Cas clients concrets, résultats mesurables, 5/5 sur Trustfolio avec 35 avis vérifiés.",
+    "description": "Découvrez comment Iter Advisors accompagne startups et PME. Cas clients concrets, résultats mesurables, {trustfolioScore} sur Trustfolio avec {trustfolioCount} avis vérifiés.",
     "noindex": true,
     "source": "/campagne",
     "sharedEditorial": true
@@ -222,7 +222,7 @@
       "es": "/es/clientes"
     },
     "title": "Nos clients — 90 startups & PME tech | Iter Advisors",
-    "description": "Startups et PME tech accompagnées par Iter Advisors : Happy Scribe, Surfe, Ukio, Yego. SaaS, fintech, proptech. 90 entreprises, 5/5 Trustfolio.",
+    "description": "Startups et PME tech accompagnées par Iter Advisors : Happy Scribe, Surfe, Ukio, Yego. SaaS, fintech, proptech. 90 entreprises, {trustfolioScore} Trustfolio.",
     "noindex": false,
     "source": "/clients",
     "sharedEditorial": false
@@ -966,7 +966,7 @@
       "es": "/es/recursos/casos-de-exito"
     },
     "title": "Cas Clients DAF | Iter Advisors",
-    "description": "Cas clients DAF externalisé : témoignages PME, startups, scale-ups. 5/5 sur Trustfolio (35 avis vérifiés). Missions, accompagnement et résultats documentés.",
+    "description": "Cas clients DAF externalisé : témoignages PME, startups, scale-ups. {trustfolioScore} sur Trustfolio ({trustfolioCount} avis vérifiés). Missions, accompagnement et résultats documentés.",
     "noindex": false,
     "source": "/ressources/cas-clients",
     "sharedEditorial": true

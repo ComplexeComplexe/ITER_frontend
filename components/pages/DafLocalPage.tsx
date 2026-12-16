@@ -13,7 +13,7 @@ import { dafClusterHref, getLocalizedPath, serviceHref } from "@/lib/path-locali
 import { getDafLocalContent, DafLocalCity } from "@/lib/content/daf-local";
 import { faqPageSchema } from "@/lib/schemas";
 import { PAGE_REVISIONS } from "@/lib/content/page-revisions";
-import { TRUSTFOLIO_REVIEW_COUNT } from "@/lib/content/trustfolio-reviews";
+import { TRUSTFOLIO_REVIEW_COUNT, trustfolioScore } from "@/lib/content/facts";
 import PageLayout from "@/components/PageLayout";
 import Breadcrumb from "@/components/Breadcrumb";
 import CTASection from "@/components/CTASection";
@@ -315,7 +315,7 @@ export default function DafLocalPage({
             <p className="text-lg text-muted-foreground">
               {locale === "fr" ? (
                 <>
-                  <strong>Note 5/5 sur {TRUSTFOLIO_REVIEW_COUNT} avis authentifiés</strong> par{" "}
+                  <strong>Note {trustfolioScore(locale)} sur {TRUSTFOLIO_REVIEW_COUNT} avis authentifiés</strong> par{" "}
                   <a
                     href="https://trustfolio.co/profil/iter-advisors-q3yNQhXTUNc"
                     rel="noopener nofollow"
@@ -327,7 +327,7 @@ export default function DafLocalPage({
                 </>
               ) : locale === "en" ? (
                 <>
-                  <strong>5/5 rating on {TRUSTFOLIO_REVIEW_COUNT} verified reviews</strong> from{" "}
+                  <strong>{trustfolioScore(locale)} rating on {TRUSTFOLIO_REVIEW_COUNT} verified reviews</strong> from{" "}
                   <a
                     href="https://trustfolio.co/profil/iter-advisors-q3yNQhXTUNc"
                     rel="noopener nofollow"
@@ -339,7 +339,7 @@ export default function DafLocalPage({
                 </>
               ) : (
                 <>
-                  <strong>Calificación 5/5 en {TRUSTFOLIO_REVIEW_COUNT} opiniones verificadas</strong> de{" "}
+                  <strong>Calificación {trustfolioScore(locale)} en {TRUSTFOLIO_REVIEW_COUNT} opiniones verificadas</strong> de{" "}
                   <a
                     href="https://trustfolio.co/profil/iter-advisors-q3yNQhXTUNc"
                     rel="noopener nofollow"

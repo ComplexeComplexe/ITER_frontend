@@ -1,6 +1,6 @@
 import { getCompanyGeography } from "@/lib/company-facts";
 import { contractContent } from "./contract-copy";
-import { CLIENTS_ACCOMPAGNES, TEAM_LABEL, TRUSTFOLIO_REVIEW_COUNT } from "@/lib/content/facts";
+import { CLIENTS_ACCOMPAGNES, TEAM_LABEL, TRUSTFOLIO_REVIEW_COUNT, trustfolioScore } from "@/lib/content/facts";
 import { getFinanceStackSummary } from "./finance-stack";
 import { Locale } from "../i18n";
 import { getDafOffer } from "./daf-offer";
@@ -166,11 +166,11 @@ export const dafContent: Record<Locale, DafContent> = {
     meta: {
       // T#2 (2026-07-13) — Title/meta réécrits pour booster le CTR (0,27 %
       // GSC 90j → cible 1,5-2,5 %). Chiffres inclus : prix d'entrée, preuve
-      // sociale (85 clients, 5/5, +100 M€), promesse temporelle (24 h).
+      // sociale (clients, note Trustfolio, fonds levés), promesse temporelle (24 h).
       // GSC-06 (2026-07-19) — ajout de "2026" pour signal de fraîcheur
       // (page en chute de position 16→23 sur "daf externalisé" ces 6 mois).
       // Meta description reformulée avec `(${TRUSTFOLIO_REVIEW_COUNT} avis)` pour préciser la source
-      // du 5/5 et booster le CTR SERP.
+      // de la note et booster le CTR SERP.
       // SEO-03 (S31 2026-07-27) — la page perdait 3 formulations du même
       // besoin à 0 clic malgré des volumes réels : "directeur financier
       // externalisé" (725 impressions), "direction financière externalisée"
@@ -203,8 +203,7 @@ export const dafContent: Record<Locale, DafContent> = {
         // même phrase (règle 2 de facts.ts).
         { label: "Engagement", text: "sans durée minimale, résiliable avec un préavis de 30 jours." },
         // SEO-003 (2026-08-10) — ligne retirée : l'introduction juste au-dessus
-        // pose déjà « 85 entreprises accompagnées, 100 M€ levés, 5/5 sur
-        // Trustfolio », et le badge du hero l'affiche une troisième fois. Le
+        // présente déjà les chiffres du cabinet et la note Trustfolio, et le badge du hero l'affiche une troisième fois. Le
         // TL;DR reste sur le service, pas sur le cabinet.
       ],
     },
@@ -240,7 +239,7 @@ export const dafContent: Record<Locale, DafContent> = {
     // une modalité, avec lien vers sa page propriétaire.
     h1: "DAF externalisé pour PME et startups : votre direction financière externalisée",
     intro: [
-      `Iter Advisors est un cabinet de DAF externalisé spécialisé dans l'accompagnement des PME, startups et scale-ups. Notre offre couvre toutes les modalités : directeur financier externalisé en mission longue, direction financière externalisée à l'année, DAF à temps partagé sur 1 à 8 jours par mois, ou CFO externalisé en mission ponctuelle. Mission démarrée sous 8 à 15 jours, sans durée minimale et avec un préavis de 30 jours. ${CLIENTS_ACCOMPAGNES} entreprises accompagnées, 100 M€ levés, note 5/5 sur Trustfolio (${TRUSTFOLIO_REVIEW_COUNT} avis vérifiés) : nous sommes un acteur de référence du DAF externalisé en France et en Espagne, avec une présence à ${getCompanyGeography("fr").cityList}.`,
+      `Iter Advisors est un cabinet de DAF externalisé spécialisé dans l'accompagnement des PME, startups et scale-ups. Notre offre couvre toutes les modalités : directeur financier externalisé en mission longue, direction financière externalisée à l'année, DAF à temps partagé sur 1 à 8 jours par mois, ou CFO externalisé en mission ponctuelle. Mission démarrée sous 8 à 15 jours, sans durée minimale et avec un préavis de 30 jours. ${CLIENTS_ACCOMPAGNES} entreprises accompagnées, 100 M€ levés, note ${trustfolioScore("fr")} sur Trustfolio (${TRUSTFOLIO_REVIEW_COUNT} avis vérifiés) : nous sommes un acteur de référence du DAF externalisé en France et en Espagne, avec une présence à ${getCompanyGeography("fr").cityList}.`,
       "Un DAF externalisé — aussi appelé DAF à temps partagé ou CFO externalisé — est un directeur financier senior qui intervient dans votre entreprise sans en être salarié. Il co-pilote le dirigeant sur les sujets financiers : pilotage, trésorerie, reporting, relations investisseurs. Le format est flexible : temps partagé, mission ponctuelle ou abonnement mensuel. Pour la nuance avec son équivalent anglo-saxon, consultez notre fiche [Le CFO (Chief Financial Officer)](/ressources/glossaire/cfo). Pour la version dédiée aux startups VC-backed, voir notre offre [Fractional CFO pour startups](/fractional-cfo-startups).",
     ],
     // SEO-003 (2026-08-09) — section resserrée. Ses trois paragraphes
@@ -531,7 +530,7 @@ export const dafContent: Record<Locale, DafContent> = {
       content: [
         `Iter Advisors se distingue par la qualité de ses équipes et la profondeur de son accompagnement. Nos professionnels de la finance interviennent sur le pilotage financier et la structuration de la fonction finance.`,
         getFinanceStackSummary("fr"),
-        `La satisfaction de nos clients est notre priorité : nous affichons une note de 5/5 sur Trustfolio, avec ${TRUSTFOLIO_REVIEW_COUNT} avis vérifiés. Cette excellence se traduit par des relations durables et des résultats concrets pour les entreprises que nous accompagnons.`,
+        `La satisfaction de nos clients est notre priorité : nous affichons une note de ${trustfolioScore("fr")} sur Trustfolio, avec ${TRUSTFOLIO_REVIEW_COUNT} avis vérifiés. Cette excellence se traduit par des relations durables et des résultats concrets pour les entreprises que nous accompagnons.`,
       ],
     },
     trustfolioReviews: [
@@ -542,7 +541,7 @@ export const dafContent: Record<Locale, DafContent> = {
         rating: 5,
         quote: "Iter Advisors a transformé notre gestion financière. Notre DAF a structuré nos tableaux de bord de pilotage, renforcé nos relations investisseurs et anticipé les besoins de trésorerie de notre croissance. Un vrai partenaire stratégique.",
         date: "2024-08-15",
-        url: "https://trustfolio.co/c/iter-advisors"
+        url: "https://trustfolio.co/profil/iter-advisors-q3yNQhXTUNc"
       },
       {
         author: "Audrey Delorme",
@@ -551,7 +550,7 @@ export const dafContent: Record<Locale, DafContent> = {
         rating: 5,
         quote: "Sans Iter Advisors, nous n'aurions jamais levé notre Série A. Le DAF a construit le modèle financier de notre business plan, animé les discussions avec les VC et assuré la continuité après la levée. Incontournable.",
         date: "2024-07-22",
-        url: "https://trustfolio.co/c/iter-advisors"
+        url: "https://trustfolio.co/profil/iter-advisors-q3yNQhXTUNc"
       },
       {
         author: "Guillaume Verdier",
@@ -560,7 +559,7 @@ export const dafContent: Record<Locale, DafContent> = {
         rating: 5,
         quote: "Flexibilité, expertise, réactivité. Avec Iter Advisors, nous avons un DAF qui comprend nos enjeux SaaS et qui s'adapte à nos phases de croissance. Aucun turnover, aucune surprise budgétaire. Formule parfaite pour une startup.",
         date: "2024-09-03",
-        url: "https://trustfolio.co/c/iter-advisors"
+        url: "https://trustfolio.co/profil/iter-advisors-q3yNQhXTUNc"
       },
       {
         author: "Marine Touzet",
@@ -569,7 +568,7 @@ export const dafContent: Record<Locale, DafContent> = {
         rating: 5,
         quote: "Nous avions une gestion financière fragmentée. Le DAF d'Iter Advisors a centralisé les données, automatisé les rapports et créé un plan de trésorerie crédible. L'efficacité en plus de la stratégie.",
         date: "2024-10-11",
-        url: "https://trustfolio.co/c/iter-advisors"
+        url: "https://trustfolio.co/profil/iter-advisors-q3yNQhXTUNc"
       },
       {
         author: "Thierry Dubois",
@@ -578,7 +577,7 @@ export const dafContent: Record<Locale, DafContent> = {
         rating: 5,
         quote: "Le meilleur investissement RH que nous ayons fait. Notre DAF nous a fait gagner 6 mois de structuration en 4 semaines. Opérationnel J+1, expert, connecté au réseau VC. Je recommande sans hésiter.",
         date: "2024-11-02",
-        url: "https://trustfolio.co/c/iter-advisors"
+        url: "https://trustfolio.co/profil/iter-advisors-q3yNQhXTUNc"
       },
     ],
     faq: [
@@ -692,7 +691,7 @@ export const dafContent: Record<Locale, DafContent> = {
         { label: "Who it's for", text: "startups raising funds, growing SMEs, scale-ups in transformation." },
         { label: "Lead time", text: `engagement starts within ${offerEn.start}.` },
         { label: "Commitment", text: offerEn.commitment },
-        { label: "Iter Advisors in numbers", text: `${TEAM_LABEL.en}, ${CLIENTS_ACCOMPAGNES} companies supported, EUR 100M raised, 5/5 on Trustfolio (${TRUSTFOLIO_REVIEW_COUNT} reviews).` },
+        { label: "Iter Advisors in numbers", text: `${TEAM_LABEL.en}, ${CLIENTS_ACCOMPAGNES} companies supported, EUR 100M raised, ${trustfolioScore("en")} on Trustfolio (${TRUSTFOLIO_REVIEW_COUNT} reviews).` },
       ],
     },
     definitionBox: {
@@ -916,7 +915,7 @@ export const dafContent: Record<Locale, DafContent> = {
       content: [
         `Iter Advisors stands out for the quality of its teams and the depth of its support. Our finance professionals support financial management and the structuring of the finance function.`,
         getFinanceStackSummary("en"),
-        `Client satisfaction is our priority: we have a 5/5 rating on Trustfolio with ${TRUSTFOLIO_REVIEW_COUNT} verified reviews. This excellence translates into lasting relationships and tangible results for the companies we support.`,
+        `Client satisfaction is our priority: we have a ${trustfolioScore("en")} rating on Trustfolio with ${TRUSTFOLIO_REVIEW_COUNT} verified reviews. This excellence translates into lasting relationships and tangible results for the companies we support.`,
       ],
     },
     trustfolioReviews: [
@@ -1044,7 +1043,7 @@ export const dafContent: Record<Locale, DafContent> = {
         { label: "Para quién", text: "startups en ronda de financiación, pymes en crecimiento, empresas en transformación." },
         { label: "Plazo", text: `inicio de la misión en ${offerEs.start}.` },
         { label: "Compromiso", text: offerEs.commitment },
-        { label: "Iter Advisors en cifras", text: `${TEAM_LABEL.es}, ${CLIENTS_ACCOMPAGNES} empresas acompañadas, 100 M€ levantados, nota 5/5 en Trustfolio (${TRUSTFOLIO_REVIEW_COUNT} opiniones).` },
+        { label: "Iter Advisors en cifras", text: `${TEAM_LABEL.es}, ${CLIENTS_ACCOMPAGNES} empresas acompañadas, 100 M€ levantados, nota ${trustfolioScore("es")} en Trustfolio (${TRUSTFOLIO_REVIEW_COUNT} opiniones).` },
       ],
     },
     definitionBox: {
@@ -1216,7 +1215,7 @@ export const dafContent: Record<Locale, DafContent> = {
       content: [
         `Iter Advisors se distingue por la calidad de sus equipos y la profundidad de su acompanamiento. Nuestros profesionales de las finanzas acompañan la gestión financiera y la estructuración de la función financiera.`,
         getFinanceStackSummary("es"),
-        `La satisfaccion de nuestros clientes es nuestra prioridad: contamos con una nota de 5/5 en Trustfolio, con ${TRUSTFOLIO_REVIEW_COUNT} opiniones verificadas. Esta excelencia se traduce en relaciones duraderas y resultados concretos para las empresas que acompanamos.`,
+        `La satisfacción de nuestros clientes es nuestra prioridad: contamos con una nota de ${trustfolioScore("es")} en Trustfolio, con ${TRUSTFOLIO_REVIEW_COUNT} opiniones verificadas. Esta excelencia se traduce en relaciones duraderas y resultados concretos para las empresas que acompanamos.`,
       ],
     },
     trustfolioReviews: [],

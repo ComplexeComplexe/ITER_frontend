@@ -1,6 +1,6 @@
 "use client";
 import { parityHref } from "@/lib/locale-route-map";
-import { CLIENTS_ACCOMPAGNES, TRUSTFOLIO_REVIEW_COUNT } from "@/lib/content/facts";
+import { CLIENTS_ACCOMPAGNES, TRUSTFOLIO_REVIEW_COUNT, trustfolioScore } from "@/lib/content/facts";
 
 import { getDafOfferFacts } from "@/lib/content/offer-facts";
 import { getDafOffer } from "@/lib/content/daf-offer";
@@ -41,7 +41,7 @@ const leadContent = {
     ctaPrimary: "Obtenir mon diagnostic gratuit",
     ctaSecondary: "Prendre rendez-vous",
     trustLine: "entreprises accompagnées",
-    trustRating: "5/5 sur Trustfolio",
+    trustRating: `${trustfolioScore("fr")} sur Trustfolio`,
     trustReviews: "avis authentifiés",
     /* Problem / Solution */
     problemTitle: "Vous pilotez à vue ?",
@@ -179,7 +179,7 @@ const leadContent = {
     ctaPrimary: "Get my free assessment",
     ctaSecondary: "Book a meeting",
     trustLine: "companies supported",
-    trustRating: "5/5 on Trustfolio",
+    trustRating: `${trustfolioScore("en")} on Trustfolio`,
     trustReviews: "verified reviews",
     problemTitle: "Flying blind?",
     problemItems: [
@@ -306,7 +306,7 @@ const leadContent = {
     ctaPrimary: "Obtener mi diagnóstico gratuito",
     ctaSecondary: "Concertar una cita",
     trustLine: "empresas asesoradas",
-    trustRating: "5/5 en Trustfolio",
+    trustRating: `${trustfolioScore("es")} en Trustfolio`,
     trustReviews: "opiniones verificadas",
     problemTitle: "¿Navega a ciegas?",
     problemItems: [

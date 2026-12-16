@@ -1,5 +1,5 @@
 "use client";
-import { CLIENTS_ACCOMPAGNES, FINANCE_TEAM_SIZE } from "@/lib/content/facts";
+import { CLIENTS_ACCOMPAGNES, FINANCE_TEAM_SIZE, trustfolioScore } from "@/lib/content/facts";
 import Link from "next/link";
 import Image from "next/image";
 import { motion, useInView, AnimatePresence } from "framer-motion";
@@ -226,7 +226,7 @@ function getContent(locale: Locale) {
           { value: String(CLIENTS_ACCOMPAGNES), label: "Entreprises accompagnées" },
           { value: String(FINANCE_TEAM_SIZE), label: "Professionnels de la finance et une direction RH" },
 
-          { value: "5/5", label: "Note Trustfolio" },
+          { value: trustfolioScore("fr"), label: "Note Trustfolio" },
         ],
       },
       detail: {
@@ -440,7 +440,7 @@ function getContent(locale: Locale) {
           { value: String(CLIENTS_ACCOMPAGNES), label: "Companies supported" },
           { value: String(FINANCE_TEAM_SIZE), label: "Finance professionals and an HR leadership function" },
 
-          { value: "5/5", label: "Trustfolio rating" },
+          { value: trustfolioScore("en"), label: "Trustfolio rating" },
         ],
       },
       detail: {
@@ -654,7 +654,7 @@ function getContent(locale: Locale) {
           { value: String(CLIENTS_ACCOMPAGNES), label: "Empresas asesoradas" },
           { value: String(FINANCE_TEAM_SIZE), label: "Profesionales de las finanzas y una dirección de RR. HH." },
 
-          { value: "5/5", label: "Nota Trustfolio" },
+          { value: trustfolioScore("es"), label: "Nota Trustfolio" },
         ],
       },
       detail: {
@@ -1035,7 +1035,7 @@ export default function CasClientsPage({
               {[...Array(5)].map((_, i) => (
                 <Star key={i} size={14} className="text-iter-chartreuse fill-iter-chartreuse" />
               ))}
-              <span className="text-white/50 text-xs ml-1">5/5 Trustfolio</span>
+              <span className="text-white/50 text-xs ml-1">{trustfolioScore(locale)} Trustfolio</span>
             </div>
           </motion.div>
         </div>

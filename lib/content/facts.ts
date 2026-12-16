@@ -35,15 +35,16 @@ import { COMPANY, COMPANY_GEOGRAPHY } from "@/lib/company-facts";
  */
 export const ANNEE_FONDATION = COMPANY.foundingYear;
 
-/** Note Trustfolio, sur 5. */
-export const TRUSTFOLIO_RATING = "5";
-
-/**
- * Avis clients authentifiés sur le profil public Trustfolio, vérifié le
- * 26 septembre 2026. Exclut les deux avis externes non authentifiés.
+/** https://trustfolio.co/profil/iter-advisors-q3yNQhXTUNc
+ * Seuls les avis authentifiés par Trustfolio entrent dans la moyenne et le total.
  */
-export const TRUSTFOLIO_REVIEW_COUNT = 35;
-export const TRUSTFOLIO_VERIFIED_DATE = "2026-09-26";
+export const TRUSTFOLIO_RATING = 4.9;
+export const TRUSTFOLIO_REVIEW_COUNT = 41;
+export const TRUSTFOLIO_VERIFIED_DATE = "2026-12-16";
+
+export function trustfolioScore(locale: "fr" | "en" | "es") {
+  return `${TRUSTFOLIO_RATING.toLocaleString(locale)}/5`;
+}
 
 /** Entreprises accompagnées depuis la création, confirmé par Guillaume le 3 octobre 2026. */
 export const CLIENTS_ACCOMPAGNES = COMPANY.clientsCount;

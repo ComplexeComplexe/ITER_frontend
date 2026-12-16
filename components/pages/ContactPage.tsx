@@ -1,6 +1,6 @@
 "use client";
 import { isClientLogoApproved } from "@/lib/content/client-logo-permissions";
-import { CLIENTS_ACCOMPAGNES } from "@/lib/content/facts";
+import { CLIENTS_ACCOMPAGNES, trustfolioScore } from "@/lib/content/facts";
 
 import { useState, useEffect, FormEvent, useRef } from "react";
 import Image from "next/image";
@@ -32,7 +32,7 @@ const contactPageText = {
     subtitle:
       "Échangez avec un DAF expérimenté pour identifier les leviers de croissance de votre entreprise. Premier échange gratuit et sans engagement.",
     trustBadge: `${CLIENTS_ACCOMPAGNES} entreprises accompagnées`,
-    ratingLabel: "5/5 sur Trustfolio",
+    ratingLabel: `${trustfolioScore("fr")} sur Trustfolio`,
     formTitle: "Décrivez votre besoin",
     formSubtitle: "Premier échange gratuit pour comprendre votre besoin et convenir de la suite. Toute analyse approfondie ou mission fait ensuite l’objet d’un périmètre et d’un devis.",
     infoTitle: "Autres moyens de nous contacter",
@@ -52,7 +52,7 @@ const contactPageText = {
     subtitle:
       "Talk with an experienced CFO to identify growth levers for your business. First call is free, no commitment.",
     trustBadge: `${CLIENTS_ACCOMPAGNES} companies supported`,
-    ratingLabel: "5/5 on Trustfolio",
+    ratingLabel: `${trustfolioScore("en")} on Trustfolio`,
     formTitle: "Send us a message",
     formSubtitle: "The first conversation is free and helps define your needs. Any detailed analysis or engagement is then scoped and quoted separately.",
     infoTitle: "Other ways to reach us",
@@ -72,7 +72,7 @@ const contactPageText = {
     subtitle:
       "Hable con un CFO experimentado para identificar las palancas de crecimiento de su empresa. Primera llamada gratuita y sin compromiso.",
     trustBadge: `${CLIENTS_ACCOMPAGNES} empresas asesoradas`,
-    ratingLabel: "5/5 en Trustfolio",
+    ratingLabel: `${trustfolioScore("es")} en Trustfolio`,
     formTitle: "Envíenos un mensaje",
     formSubtitle: "La primera conversación es gratuita y permite definir su necesidad. Un análisis detallado o un encargo se concretan después en un alcance y un presupuesto.",
     infoTitle: "Otras formas de contactarnos",

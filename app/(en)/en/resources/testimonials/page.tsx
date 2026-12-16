@@ -1,3 +1,4 @@
+import { trustfolioScore } from "@/lib/content/facts";
 import { Metadata } from "next";
 import TestimonialsListingPage from "@/components/pages/TestimonialsListingPage";
 import { buildMetadata } from "@/lib/metadata";
@@ -6,7 +7,7 @@ import { getCmsNavigation } from "@/lib/static-content";
 export const metadata: Metadata = buildMetadata({
   locale: "en",
   title: "Fractional CFO case studies - Client results | Iter Advisors",
-  description: "Fractional CFO case studies: SMEs, startups, scale-ups. Real results from Iter Advisors' fractional CFO services. Verified client testimonials, 5/5 rated.",
+  description: `Read how SMEs and startups work with a fractional CFO at Iter Advisors. Clients rate us ${trustfolioScore("en")} on Trustfolio.`,
   path: "/ressources/testimonials",
 });
 
