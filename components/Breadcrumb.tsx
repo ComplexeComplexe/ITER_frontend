@@ -15,10 +15,12 @@ export default function Breadcrumb({
   locale,
   items,
   variant = "light",
+  compactOnMobile = false,
 }: {
   locale: Locale;
   items: BreadcrumbItem[];
   variant?: "light" | "dark";
+  compactOnMobile?: boolean;
 }) {
   const isDark = variant === "dark";
   const homePath = getHomePath(locale);
@@ -62,7 +64,12 @@ export default function Breadcrumb({
             </Link>
           </li>
           {items.map((item, i) => (
-            <li key={i} className="flex min-w-0 items-center gap-2">
+            <li
+              key={i}
+              className={compactOnMobile && !item.href && i === items.length - 1
+                ? "max-sm:sr-only flex min-w-0 items-center gap-2"
+                : "flex min-w-0 items-center gap-2"}
+            >
               <span aria-hidden="true" className="shrink-0">/</span>
               {item.href ? (
                 <Link
