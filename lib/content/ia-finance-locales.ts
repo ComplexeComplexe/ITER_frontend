@@ -20,7 +20,7 @@ export function getIaGuide(locale: Locale, slug: string): IaGuide {
   return locale === "fr" ? guide : { ...guide, sections: guide.sections.map(s => ({ ...s, html: localizeIaHtml(s.html, locale) })) };
 }
 export function iaHub(locale: Locale) {
-  return { label: { fr: "IA & Finance", en: "AI & Finance", es: "IA y Finanzas" }[locale], href: parityHref(IA_FINANCE_HUB.href, locale) };
+  return { label: { fr: "LAB IA", en: "AI LAB", es: "LAB IA" }[locale], href: parityHref(IA_FINANCE_HUB.href, locale) };
 }
 export function iaGuideHref(slug: string, locale: Locale) { return parityHref(`${IA_FINANCE_HUB.href}/${slug}`, locale); }
 const sourceTitles: Record<"en" | "es", Record<IaSourceKey, string>> = {

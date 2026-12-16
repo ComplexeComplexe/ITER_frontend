@@ -1,3 +1,4 @@
+import { labImages } from './content/lab-articles';
 import { invoiceIllustrations } from "./content/invoice-approval";
 import { REMUNERATION_SLUGS, REMUNERATION_IMAGE, REMUNERATION_ALTS } from "./content/director-remuneration-guide";
 /**
@@ -23,6 +24,7 @@ export interface BlogIllustration {
 }
 
 export const BLOG_ILLUSTRATIONS: Record<string, BlogIllustration> = {
+  ...labImages,
   ...invoiceIllustrations,
   'marque-actif-immateriel-pme': { src: '/images/blog/illustrations/checklist-due-diligence-levee-de-fonds.webp', alt: 'Illustration de la préparation financière et des actifs à examiner dans un projet de financement.' },
   'budgeter-redevance-marque-tresorerie': { src: REMUNERATION_IMAGE, alt: 'Illustration du budget partagé entre le dirigeant, les dépenses de la société et la réserve de trésorerie.' },

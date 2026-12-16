@@ -1241,8 +1241,8 @@
       "en": "/en/resources/ai-finance",
       "es": "/es/recursos/ia-finanzas"
     },
-    "title": "IA et finance : guides et cas réels pour l’équipe finance",
-    "description": "Agents IA, Claude, ChatGPT, reporting automatisé et cas documentés : comment équiper une équipe finance et utiliser l’IA avec des contrôles vérifiables.",
+    "title": "LAB IA · Automatisation financière et ERP",
+    "description": "Testez quatre contrôles sur des chiffres fictifs. Budget disponible, migration ERP, reporting et lettrage des règlements avec validation humaine.",
     "noindex": false,
     "source": "/ressources/ia-finance",
     "sharedEditorial": false
@@ -1840,6 +1840,28 @@
       "fr": "/ressources/blog/alternatives-pennylane",
       "en": "/en/resources/blog/pennylane-alternatives",
       "es": "/es/recursos/blog/alternativas-pennylane"
+    },
+    "noindex": false,
+    "sharedEditorial": false
+  },
+  "/ressources/blog/migration-erp-finance": {
+    "title": "Migration ERP financière : quand donner le feu vert ?",
+    "description": "Avant de changer d’ERP, vérifiez les créances, les avoirs et les échéances. Testez un écart de 2 000 € et préparez la décision de bascule.",
+    "paths": {
+      "fr": "/ressources/blog/migration-erp-finance",
+      "en": "/en/resources/blog/erp-migration-finance",
+      "es": "/es/recursos/blog/migracion-erp-finanzas"
+    },
+    "noindex": false,
+    "sharedEditorial": false
+  },
+  "/ressources/blog/suivi-budgetaire-mensuel": {
+    "title": "Suivi budgétaire mensuel : combien reste-t-il à engager ?",
+    "description": "Calculez le budget disponible après les commandes non facturées. Un exemple chiffré montre qui peut signer un devis et comment éviter un double compte.",
+    "paths": {
+      "fr": "/ressources/blog/suivi-budgetaire-mensuel",
+      "en": "/en/resources/blog/monthly-budget-tracking",
+      "es": "/es/recursos/blog/control-presupuestario-mensual"
     },
     "noindex": false,
     "sharedEditorial": false

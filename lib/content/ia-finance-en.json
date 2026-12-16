@@ -4,7 +4,7 @@
     "title": "Automating financial reporting: method, controls and ROI",
     "metaTitle": "Automate financial reporting: method and controls",
     "description": "Automate SME reporting: sources, reconciliations, controls, an illustrative ROI calculation and a documented case. A finance-led method.",
-    "dek": "Automating financial reporting means making data collection reliable, applying reproducible calculation rules and preparing commentary. Start with an approved report against which to compare the new process, with an owner for each discrepancy.",
+    "dek": "How do you automate financial reporting? Start with a closed month. Import the ledger and recalculate one indicator. If it differs from the signed report, trace the entry first. AI can then draft a comment on the verified variance.",
     "published": "2026-09-01",
     "image": "/images/blog/tableau-de-bord-financier-startup-12-kpis.webp",
     "summary": [
@@ -72,7 +72,7 @@
     "label": "ChatGPT for finance",
     "title": "ChatGPT for finance: prompts, Excel and 2026 plans for a finance team",
     "description": "Tested prompts to explain a variance, chase a document and prepare a board, plus ChatGPT in Excel and Business plans as of 28 November 2026, with controls.",
-    "dek": "ChatGPT can help a finance function explain a budget, prepare a document request, analyse a file and work inside Excel. This guide sets out the plans available as of 28 November 2026 and exercises built on fictitious data. A fluent answer does not prove a figure is right: every result must be checked.",
+    "dek": "What should you ask ChatGPT to do in Excel? Give it a sample budget and ask which rows explain an overspend, including their references. Sum the rows in Excel. If one is missing, discard the explanation even if the total looks plausible.",
     "published": "2026-09-01",
     "image": "/images/blog/tableau-de-bord-financier-startup-12-kpis.webp",
     "summary": [
@@ -160,7 +160,7 @@
     "label": "Choose an LLM for finance",
     "title": "LLMs in finance: ChatGPT, Claude, Gemini, Copilot or Mistral?",
     "description": "ChatGPT, Claude, Gemini, Copilot or Mistral: which LLM to choose for a finance team, based on your tools, your data and prices as of 28 November 2026.",
-    "dek": "The right LLM for a finance team depends on its environment (Microsoft 365 or Google Workspace), the data involved and the time needed to check outputs. This guide compares five assistants on finance criteria, with public prices recorded on 28 November 2026, then sets out a test protocol to run on your own files.",
+    "dek": "Give each assistant the same anonymised file and a question you can answer. Count incorrect amounts, missing references and minutes spent on corrections. Rule out any model that fails your data requirements.",
     "published": "2026-09-01",
     "image": "/images/blog/tableau-de-bord-financier-startup-12-kpis.webp",
     "summary": [
@@ -254,7 +254,7 @@
     "title": "AI tools for finance: 2026 comparison of assistants, Excel and reporting",
     "metaTitle": "AI tools for finance: 2026 comparison and pricing",
     "description": "ChatGPT, Claude, Copilot, Gemini, Power BI: which AI tools suit an SME finance team, with public prices as of 28 November 2026 and selection criteria.",
-    "dek": "Equipping a finance team with AI means choosing across four families of tools: a general assistant, AI built into Excel and office apps, features within finance software, and reporting. This comparison gives public prices recorded on 28 November 2026 and the controls to plan before buying.",
+    "dek": "Which tool should you buy first? If someone retypes sales into Excel, check the export and connector options. If the numbers are reliable but explaining variances takes all morning, test an assistant on the last approved report.",
     "published": "2026-09-01",
     "image": "/images/blog/tableau-de-bord-financier-startup-12-kpis.webp",
     "summary": [
@@ -348,7 +348,7 @@
     "label": "90-day roadmap",
     "title": "AI and finance: a 90-day roadmap for a pilot",
     "description": "An AI and reporting rollout plan for SMEs: owners, deliverables, stage gates, measured benefits and a return to manual processes when needed.",
-    "dek": "The 90-day objective is to test one financial process within a controlled scope and decide whether it warrants expansion. Timing depends on access, closing cycles and data quality. It guarantees neither productivity gains nor a close by day five.",
+    "dek": "Should you expand the pilot? Time a task through to approval before the first test. On day 90 compare total time, including corrections, and errors for the same scope. Pause the rollout if a material error went undetected.",
     "published": "2026-09-01",
     "image": "/images/blog/tableau-de-bord-financier-startup-12-kpis.webp",
     "summary": [
@@ -417,7 +417,7 @@
     "label": "Real cases and experience reports",
     "title": "AI in finance: 6 real use cases, published results and limits",
     "description": "U.S. Venture, Armanino, Hebbia, Citadel, Hg and an Iter assignment: six AI use cases in finance, showing what is measured, estimated or not quantified.",
-    "dek": "Six published cases show specific uses of AI in finance: reconciliations, document requests, document analysis, modelling in Excel and reporting structure. For each, we state who publishes the result, whether it is measured, estimated or absent, and what an SME can test. Only Opti Digital is an Iter Advisors client.",
+    "dek": "What do published AI results actually tell you? Check who measured the saving, which task it covers and whether review time counts. Only Opti Digital is an Iter client among these six cases. That project documents data preparation and reporting without attributing savings to AI.",
     "published": "2026-09-05",
     "image": "/images/blog/tableau-de-bord-financier-startup-12-kpis.webp",
     "summary": [
@@ -504,7 +504,7 @@
     "title": "AI agents in the finance function: 12 real workflows and their controls",
     "metaTitle": "AI agents in finance: 12 real workflows and their controls",
     "description": "Fundraising, reporting, cash, reconciliation, audit: the AI workflows Iter uses on engagements, their status and the human review built into each one.",
-    "dek": "An AI agent in the finance function runs defined steps on a company's data (read, match, calculate, draft) and hands over a deliverable that a named person approves. These are the workflows Iter Advisors uses on engagements, with their real status, their trigger and the human review planned for each one.",
+    "dek": "Can an AI agent match a payment? It can suggest an invoice using the customer, amount and reference. If two invoices have the same value and the transfer has no reference, an accountant needs to resolve the ambiguity before approval.",
     "published": "2026-11-28",
     "image": "/images/blog/tableau-de-bord-financier-startup-12-kpis.webp",
     "summary": [
@@ -535,8 +535,8 @@
       },
       {
         "id": "memoire",
-        "title": "Why keep a second brain for each client file?",
-        "html": "<p>An assistant forgets everything between two conversations unless it is given context. For each client, we keep a structured memory: a one-page client sheet, dated and sourced assumptions, a decision log that is only ever added to, and dated deliverables.</p><p>This memory does three things: it prepares the weekly review with the founder without re-explaining the context, it lets every agent read the same information, and it hands the file over if the CFO changes. The lead CFO on the file owns it.</p>"
+        "title": "How do you keep track of each client’s decisions?",
+        "html": "<p>A conversation can miss a decision made the previous month. For each client, we keep a structured memory: a one-page client sheet, dated and sourced assumptions, a decision log that is only ever added to, and dated deliverables.</p><p>This memory does three things: it prepares the weekly review with the founder without re-explaining the context, it lets every agent read the same information, and it hands the file over if the CFO changes. The lead CFO on the file owns it.</p>"
       },
       {
         "id": "commencer",
@@ -577,7 +577,7 @@
     "title": "Claude for finance: projects, skills and agents for a finance team",
     "metaTitle": "Claude for finance: projects, skills and agents",
     "description": "Using Claude in an SME finance team: one project per client, skills, agents, Excel, which data to share and the limits, with how Iter uses it.",
-    "dek": "Claude, Anthropic's assistant, is used in finance in three ways: a project per client file that keeps the context, skills that apply a method, and agents that chain the steps of a deliverable. This guide separates what the vendor announces from what we use on engagements.",
+    "dek": "How can you reuse a method in Claude without mixing client files? Keep each client’s documents in a separate project. Put the common steps in a reusable skill, then use a fictional file to check whether it flags a missing document.",
     "published": "2026-11-28",
     "image": "/images/blog/tableau-de-bord-financier-startup-12-kpis.webp",
     "summary": [
@@ -627,8 +627,8 @@
         "answer": "Projects and skills exist on the free plan, with limits. The financial agent plugins announced in May 2026 require a paid plan, and sharing projects across the team requires a Team or Enterprise plan."
       },
       {
-        "question": "Claude or ChatGPT for finance?",
-        "answer": "Neither is best for every team. Test both on the same file, with an answer key prepared in advance, in an environment the company has authorised."
+        "question": "What belongs in a Claude review skill?",
+        "answer": "List the documents required, the calculation rule and the condition that stops the review. Require a reference for each amount and name the approver."
       },
       {
         "question": "How does Iter use Claude?",

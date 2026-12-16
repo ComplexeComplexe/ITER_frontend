@@ -4,7 +4,7 @@
     "title": "Automatizar el reporting financiero: método, controles y ROI",
     "metaTitle": "Automatizar reporting financiero: método y controles",
     "description": "Automatice el reporting de una pyme: fuentes, conciliaciones, controles, ejemplo de ROI y caso documentado. Un método dirigido por finanzas.",
-    "dek": "Automatizar el reporting financiero consiste en asegurar la recogida de datos, aplicar reglas de cálculo reproducibles y preparar comentarios. El punto de partida es un informe aprobado con el que comparar el nuevo proceso, con un responsable para cada diferencia.",
+    "dek": "¿Cómo automatizar el reporting financiero? Tome un mes cerrado, importe los asientos y recalcule un indicador. Si difiere del informe aprobado, localice primero el apunte. La IA podrá redactar un comentario sobre la desviación comprobada.",
     "published": "2026-09-01",
     "image": "/images/blog/tableau-de-bord-financier-startup-12-kpis.webp",
     "summary": [
@@ -72,7 +72,7 @@
     "label": "ChatGPT para finanzas",
     "title": "ChatGPT para finanzas: prompts, Excel y planes 2026 para un equipo financiero",
     "description": "Prompts probados para comentar una desviación, reclamar un documento y preparar un consejo, ChatGPT en Excel y planes Business a 28 de noviembre de 2026.",
-    "dek": "ChatGPT puede ayudar a una dirección financiera a comentar un presupuesto, preparar una solicitud de documentos, analizar un archivo y trabajar en Excel. Esta guía presenta los planes disponibles a 28 de noviembre de 2026 y ejercicios con datos ficticios. Una respuesta fluida no demuestra que una cifra sea correcta: cada resultado debe comprobarse.",
+    "dek": "¿Qué pedir a ChatGPT en Excel? Facilítele un presupuesto ficticio y pida las filas que explican una desviación, con sus referencias. Repita la suma en Excel. Si falta una fila, descarte la explicación aunque el total parezca razonable.",
     "published": "2026-09-01",
     "image": "/images/blog/tableau-de-bord-financier-startup-12-kpis.webp",
     "summary": [
@@ -160,7 +160,7 @@
     "label": "Elegir un LLM para finanzas",
     "title": "LLM en finanzas: ChatGPT, Claude, Gemini, Copilot o Mistral",
     "description": "ChatGPT, Claude, Gemini, Copilot o Mistral: qué LLM elegir para un equipo financiero según sus herramientas, sus datos y los precios a 28 de noviembre de 2026.",
-    "dek": "El LLM adecuado para un equipo financiero depende de su entorno (Microsoft 365 o Google Workspace), de los datos que se tratan y del tiempo de verificación. Esta guía compara cinco asistentes con criterios financieros, con los precios públicos consultados el 28 de noviembre de 2026, y propone un protocolo de prueba para aplicar a sus propios expedientes.",
+    "dek": "Entregue a cada asistente el mismo expediente anonimizado y una pregunta cuya respuesta conozca. Cuente los importes erróneos, las referencias que faltan y los minutos de revisión. Descarte cualquier herramienta que incumpla sus reglas de confidencialidad.",
     "published": "2026-09-01",
     "image": "/images/blog/tableau-de-bord-financier-startup-12-kpis.webp",
     "summary": [
@@ -254,7 +254,7 @@
     "title": "Herramientas de IA para finanzas: comparativa 2026 de asistentes, Excel y reporting",
     "metaTitle": "Herramientas de IA para finanzas: comparativa y precios 2026",
     "description": "ChatGPT, Claude, Copilot, Gemini, Power BI: qué herramientas de IA para el equipo financiero de una pyme, con precios públicos a 28 de noviembre de 2026.",
-    "dek": "Equipar con IA a un equipo financiero supone elegir entre cuatro familias de herramientas: un asistente generalista, la IA integrada en Excel y en la ofimática, las funciones del software financiero y el reporting. Esta comparativa recoge los precios públicos consultados el 28 de noviembre de 2026 y los controles que conviene prever antes de comprar.",
+    "dek": "¿Qué herramienta comprar primero? Si alguien copia las ventas a mano en Excel, revise las opciones de exportación y conexión. Si las cifras cuadran y explicar las desviaciones ocupa toda la mañana, pruebe un asistente con el último informe aprobado.",
     "published": "2026-09-01",
     "image": "/images/blog/tableau-de-bord-financier-startup-12-kpis.webp",
     "summary": [
@@ -348,7 +348,7 @@
     "label": "Hoja de ruta de 90 días",
     "title": "IA y finanzas: hoja de ruta de 90 días para un piloto",
     "description": "Plan de despliegue IA y reporting para pymes: responsables, entregables, criterios de paso, medición de beneficios y vuelta al proceso manual si hace falta.",
-    "dek": "En 90 días, el objetivo es probar un proceso financiero con un alcance controlado y decidir si merece ampliarse. El calendario depende de accesos, cierres y calidad de los datos. No garantiza productividad ni cierre en cinco días.",
+    "dek": "¿Conviene ampliar el piloto? Antes del primer ensayo, mida una tarea hasta su aprobación. A los 90 días compare el tiempo total, incluidas las correcciones, y los errores con el mismo alcance. Si se ha pasado por alto un error importante, detenga el despliegue.",
     "published": "2026-09-01",
     "image": "/images/blog/tableau-de-bord-financier-startup-12-kpis.webp",
     "summary": [
@@ -417,7 +417,7 @@
     "label": "Casos reales y experiencias",
     "title": "IA en finanzas: 6 casos de uso reales, resultados y límites",
     "description": "U.S. Venture, Armanino, Hebbia, Citadel, Hg y un encargo de Iter: seis casos de uso de la IA en finanzas, con lo que se mide, se estima o no se cifra.",
-    "dek": "Seis casos publicados muestran usos concretos de la IA en finanzas: conciliaciones, solicitudes de documentos, análisis documental, modelización en Excel y estructuración del reporting. Para cada uno indicamos quién publica el resultado, si está medido, estimado o ausente, y qué puede probar una pyme. Solo Opti Digital es cliente de Iter Advisors.",
+    "dek": "¿Qué demuestran las cifras publicadas sobre IA en finanzas? Compruebe quién midió el ahorro, en qué tarea y si incluyó la revisión. De los seis casos, solo Opti Digital es cliente de Iter. El proyecto documenta la preparación de datos e informes sin atribuir ahorros a la IA.",
     "published": "2026-09-05",
     "image": "/images/blog/tableau-de-bord-financier-startup-12-kpis.webp",
     "summary": [
@@ -504,7 +504,7 @@
     "title": "Agentes de IA en la dirección financiera: 12 flujos reales y sus controles",
     "metaTitle": "Agentes de IA en finanzas: 12 flujos reales y sus controles",
     "description": "Ronda de financiación, reporting, tesorería, punteo, auditoría: los flujos de IA que Iter usa en sus encargos, su estado y la revisión humana prevista.",
-    "dek": "Un agente de IA en la dirección financiera encadena pasos definidos sobre los datos de una empresa (leer, conciliar, calcular, redactar) y entrega un documento que valida un responsable. Estos son los flujos que Iter Advisors utiliza en sus encargos, con su estado real, su activador y la revisión humana prevista.",
+    "dek": "¿Puede un agente de IA conciliar un cobro? Puede proponer una factura a partir del cliente, el importe y la referencia. Si hay dos facturas del mismo importe y la transferencia llega sin referencia, contabilidad debe aclararlo antes de validar.",
     "published": "2026-11-28",
     "image": "/images/blog/tableau-de-bord-financier-startup-12-kpis.webp",
     "summary": [
@@ -535,8 +535,8 @@
       },
       {
         "id": "memoire",
-        "title": "¿Por qué mantener un second brain por cliente?",
-        "html": "<p>Un asistente olvida todo entre dos conversaciones si no se le da contexto. Para cada cliente mantenemos una memoria estructurada: una ficha de una página, hipótesis fechadas y con su fuente, un registro de decisiones al que solo se añade información y los entregables fechados.</p><p>Esta memoria sirve para tres cosas: preparar la revisión semanal con el fundador sin volver a explicar el contexto, permitir que todos los agentes lean la misma información y traspasar el expediente si cambia el CFO. El CFO responsable es su titular.</p>"
+        "title": "¿Cómo se conservan las decisiones de cada cliente?",
+        "html": "<p>Una conversación puede omitir una decisión tomada el mes anterior. Para cada cliente mantenemos una memoria estructurada: una ficha de una página, hipótesis fechadas y con su fuente, un registro de decisiones al que solo se añade información y los entregables fechados.</p><p>Esta memoria sirve para tres cosas: preparar la revisión semanal con el fundador sin volver a explicar el contexto, permitir que todos los agentes lean la misma información y traspasar el expediente si cambia el CFO. El CFO responsable es su titular.</p>"
       },
       {
         "id": "commencer",
@@ -577,7 +577,7 @@
     "title": "Claude para finanzas: proyectos, skills y agentes para un equipo financiero",
     "metaTitle": "Claude para finanzas: proyectos, skills y agentes",
     "description": "Usar Claude en el equipo financiero de una pyme: un proyecto por cliente, skills, agentes, Excel, qué datos compartir y sus límites, con el uso de Iter.",
-    "dek": "Claude, el asistente de Anthropic, se usa en finanzas de tres maneras: un proyecto por expediente que conserva el contexto, skills que aplican un método y agentes que encadenan los pasos de un entregable. Esta guía separa lo que anuncia el proveedor de lo que usamos en nuestros encargos.",
+    "dek": "¿Cómo reutilizar un método en Claude sin mezclar expedientes? Guarde los documentos de cada cliente en un proyecto separado. Reúna los pasos comunes en un procedimiento reutilizable o skill y pruebe si detecta un documento ausente en un expediente ficticio.",
     "published": "2026-11-28",
     "image": "/images/blog/tableau-de-bord-financier-startup-12-kpis.webp",
     "summary": [
@@ -627,8 +627,8 @@
         "answer": "Los proyectos y las skills existen en el plan gratuito, con límites. Los plugins de agentes financieros anunciados en mayo de 2026 requieren un plan de pago, y compartir proyectos en el equipo, un plan Team o Enterprise."
       },
       {
-        "question": "¿Claude o ChatGPT para finanzas?",
-        "answer": "Ninguno es el mejor para todos los equipos. Pruebe ambos en el mismo expediente, con una solución preparada de antemano, en un entorno autorizado por la empresa."
+        "question": "¿Qué debe incluir una rutina de revisión en Claude?",
+        "answer": "Indique los documentos exigidos, la regla de cálculo y el supuesto que obliga a detener la revisión. Pida una referencia para cada importe e identifique a quien valida."
       },
       {
         "question": "¿Cómo utiliza Iter Claude?",

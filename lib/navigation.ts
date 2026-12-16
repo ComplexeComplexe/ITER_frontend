@@ -56,7 +56,7 @@ const navFr: NavItem[] = [
       { text: "Outils", href: "/ressources/outils" },
       // IA-FINANCE (2026-09-01) — hub de la nouvelle section, en sous-menu
       // (pas d'entrée de niveau 1 : le header en a déjà cinq).
-      { text: "IA & Finance", href: "/ressources/ia-finance" },
+      { text: "LAB IA", href: "/ressources/ia-finance" },
       { text: "Facturation électronique", href: "/ressources/facturation-electronique" },
       { text: "Blog & Actualités", href: "/ressources/blog" },
       { text: "Cas clients", href: "/ressources/cas-clients" },
@@ -79,13 +79,13 @@ const navFr: NavItem[] = [
 const navigationLabels = {
   en: {
     titles: ["Fractional CFO", "Finance Services", "Part-time HR", "Resources", "The Firm", "Contact"],
-    children: [[], ["Part-time CFO", "Interim CFO", "Management accounting", "Cash flow forecasting", "Accounting coordination", "Fundraising support", "M&A and due diligence"], [], ["Tools", "AI and Finance", "Electronic invoicing", "Blog and News", "Case studies", "Glossary", "The CFO role"], ["Our team", "Our clients", "Careers"], []],
-    editorial: ["Finance glossary", "The CFO role", "Finance tools", "AI and Finance", "Electronic invoicing", "External HR leadership", "Our clients", "Careers"],
+    children: [[], ["Part-time CFO", "Interim CFO", "Management accounting", "Cash flow forecasting", "Accounting coordination", "Fundraising support", "M&A and due diligence"], [], ["Tools", "AI LAB", "Electronic invoicing", "Blog and News", "Case studies", "Glossary", "The CFO role"], ["Our team", "Our clients", "Careers"], []],
+    editorial: ["Finance glossary", "The CFO role", "Finance tools", "AI LAB", "Electronic invoicing", "External HR leadership", "Our clients", "Careers"],
   },
   es: {
     titles: ["CFO externo", "Servicios financieros", "RR. HH. a tiempo parcial", "Recursos", "La firma", "Contacto"],
-    children: [[], ["CFO a tiempo parcial", "CFO de transición", "Control de gestión externo", "Previsión de tesorería", "Coordinación contable", "Apoyo a la financiación", "M&A y due diligence"], [], ["Herramientas", "IA y Finanzas", "Facturación electrónica", "Blog y Noticias", "Casos de éxito", "Glosario", "Funciones del CFO"], ["Nuestro equipo", "Nuestros clientes", "Empleo"], []],
-    editorial: ["Glosario financiero", "Funciones del CFO", "Herramientas financieras", "IA y Finanzas", "Facturación electrónica", "Dirección externa de RR. HH.", "Nuestros clientes", "Empleo"],
+    children: [[], ["CFO a tiempo parcial", "CFO de transición", "Control de gestión externo", "Previsión de tesorería", "Coordinación contable", "Apoyo a la financiación", "M&A y due diligence"], [], ["Herramientas", "LAB IA", "Facturación electrónica", "Blog y Noticias", "Casos de éxito", "Glosario", "Funciones del CFO"], ["Nuestro equipo", "Nuestros clientes", "Empleo"], []],
+    editorial: ["Glosario financiero", "Funciones del CFO", "Herramientas financieras", "LAB IA", "Facturación electrónica", "Dirección externa de RR. HH.", "Nuestros clientes", "Empleo"],
   },
 };
 function localizeNavigation(locale: "en" | "es"): NavItem[] {
@@ -112,7 +112,7 @@ export const footerContent: Record<Locale, FooterContent> = {
       { text: "Glossaire financier", href: "/ressources/glossaire" },
       { text: "Fiche métier DAF", href: "/daf-externalise/metier" },
       { text: "Outils finance", href: "/ressources/outils" },
-      { text: "IA & Finance", href: "/ressources/ia-finance" },
+      { text: "LAB IA", href: "/ressources/ia-finance" },
       { text: "Facturation électronique", href: "/ressources/facturation-electronique" },
       { text: "Direction RH externalisée", href: "/drh-externalise" },
       { text: "Nos clients", href: "/clients" },

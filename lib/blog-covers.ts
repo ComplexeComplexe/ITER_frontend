@@ -1,3 +1,4 @@
+import { labImages } from './content/lab-articles';
 import { REMUNERATION_SLUGS, REMUNERATION_IMAGE, REMUNERATION_ALTS } from "./content/director-remuneration-guide";
 /**
  * Maps each blog article slug to its cover image and the alt text
@@ -19,6 +20,7 @@ export interface BlogCover {
 }
 
 export const BLOG_COVERS: Record<string, BlogCover> = {
+  ...labImages,
   'marque-actif-immateriel-pme': { cover: '/images/blog/illustrations/checklist-due-diligence-levee-de-fonds.webp', alt: 'Préparer un dossier de financement et documenter les actifs de la PME.' },
   'budgeter-redevance-marque-tresorerie': { cover: REMUNERATION_IMAGE, alt: 'Budget du dirigeant, dépenses de la société et réserve de trésorerie.' },
   [REMUNERATION_SLUGS.fr]: { cover: REMUNERATION_IMAGE, alt: REMUNERATION_ALTS.fr },
