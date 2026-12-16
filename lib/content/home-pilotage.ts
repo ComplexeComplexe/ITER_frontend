@@ -62,7 +62,7 @@ const copy = {
     noMinimum: "Sans durée minimale.",
     companies: "entreprises accompagnées",
     raised: "levés par nos clients",
-    rating: `${TRUSTFOLIO_REVIEW_COUNT} avis Trustfolio`,
+    rating: `${TRUSTFOLIO_REVIEW_COUNT} avis sur Trustfolio`,
     logoLabel: "À leurs côtés, dans les décisions qui comptent",
     sheet: {
       badge: "Données fictives",
@@ -230,7 +230,7 @@ const copy = {
     noMinimum: "No minimum term.",
     companies: "businesses supported",
     raised: "raised by our clients",
-    rating: `${TRUSTFOLIO_REVIEW_COUNT} reviews Trustfolio`,
+    rating: `${TRUSTFOLIO_REVIEW_COUNT} reviews on Trustfolio`,
     logoLabel: "Alongside them when decisions matter",
     sheet: {
       badge: "Fictional data",
@@ -401,7 +401,7 @@ const copy = {
     noMinimum: "Sin permanencia mínima.",
     companies: "empresas asesoradas",
     raised: "captados por nuestros clientes",
-    rating: `${TRUSTFOLIO_REVIEW_COUNT} opiniones Trustfolio`,
+    rating: `${TRUSTFOLIO_REVIEW_COUNT} opiniones en Trustfolio`,
     logoLabel: "A su lado en las decisiones importantes",
     sheet: {
       badge: "Datos ficticios",
