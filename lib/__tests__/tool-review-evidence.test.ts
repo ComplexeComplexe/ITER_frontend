@@ -1,3 +1,4 @@
+import { editorialText } from '@/lib/content/editorial-text';
 import { describe, it, expect } from 'vitest';
 import { existsSync } from 'node:fs';
 import { tools } from '@/data/tools';
@@ -20,6 +21,19 @@ describe('tool review evidence and crawlable inventory', () => {
       if (tool.logo) expect(existsSync(`public${tool.logo}`)).toBe(true);
     }
     expect(new Set(Object.values(toolReviews).map(review => review.verdict)).size).toBe(20);
+  });
+  it.each(['en', 'es'] as const)('translates short FAQ questions and accessible contents labels after a tool rename in %s', locale => {
+    for (const { name } of tools) {
+      for (const label of [
+        `Sommaire ${name}`,
+        `À qui s’adresse ${name} ?`,
+        `Quelles limites examiner avant de choisir ${name} ?`,
+        `Quel budget prévoir pour ${name} ?`,
+        `Quel test demander pour évaluer ${name} ?`,
+      ]) {
+        expect(editorialText(label, locale), label).not.toBe(label);
+      }
+    }
   });
   it('shares the same review inventory in each hub without inventing translated review routes', () => {
     for (const locale of ['fr', 'en', 'es'] as const) expect(getToolDirectory(locale).map(tool => tool.slug)).toEqual([...tools.map(tool => tool.slug), "malibou"]);
