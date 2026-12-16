@@ -1,3 +1,4 @@
+import HappyScribeLink from "@/components/finance/HappyScribeLink";
 import { CFO_ALTERNATIVE_PATHS } from '@/lib/content/cfo-alternatives';
 import { PAGE_REVISIONS } from '@/lib/content/page-revisions';
 import { cfoHiringFaq } from '@/lib/content/cfo-hiring-faq';
@@ -145,6 +146,7 @@ export default function DafPillarPage({ cmsNavigation, teamMembers, locale = "fr
     <Section id="expert-comptable" tinted={locale === "fr"} title={decisions.comparison.title}>
       <p className={body}>{t.accounting.text}</p>
       <ServiceTable caption={decisions.comparison.title} headers={decisions.comparison.headers} rows={decisions.comparison.rows} captionHidden />
+      <HappyScribeLink locale={locale} />
     </Section>
 
     {locale !== "fr" && cases}

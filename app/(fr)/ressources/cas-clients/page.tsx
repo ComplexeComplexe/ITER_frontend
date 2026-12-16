@@ -1,3 +1,4 @@
+import HappyScribeLink from "@/components/finance/HappyScribeLink";
 import { Metadata } from "next";
 import { TRUSTFOLIO_REVIEW_COUNT, trustfolioScore } from "@/lib/content/facts";
 import { Locale } from "@/lib/i18n";
@@ -73,6 +74,7 @@ function CasClientsPageContent({ locale }: { locale: Locale }) {
                 ? "Discover how we have supported SMEs, startups and scale-ups in their financial growth."
                 : "Descubra cómo hemos apoyado a PYMEs, startups y scale-ups en su crecimiento financiero."}
             </p>
+            <div className="mt-4"><HappyScribeLink locale={locale} /></div>
           </div>
         </div>
       </section>
