@@ -146,15 +146,36 @@ export const FINANCE_SERVICES: Record<string, FinanceService> = {
     "exampleTitle": "Ce que peut contenir votre rendez-vous finance",
     "example": "Un point sur la trésorerie à venir, une lecture du réalisé face au budget et une liste de décisions avec leurs responsables. Le reporting prépare la discussion ; la réunion se termine par des actions suivies au rendez-vous suivant.",
     calendar: {
-      caption: "Exemple de calendrier à adapter à votre mission",
-      headers: ["Rendez-vous", "Travaux préparés", "Décision à éclairer"],
-      rows: [
-        ["Chaque semaine, si le besoin le justifie", "Encaissements, paiements et factures en retard", "Prioriser les paiements et les relances"],
-        ["Après la clôture mensuelle", "Résultat, rapprochements et écarts au budget", "Comprendre les écarts et ajuster les hypothèses"],
-        ["Revue avec la direction", "Scénarios de trésorerie, charges et recrutements", "Arbitrer un recrutement ou un investissement"],
-        ["Échéance exceptionnelle", "Scénarios et dossier bancaire ou investisseur", "Examiner les conditions de financement"],
+      "heading": "Comment se passe le premier mois avec un DAF à temps partagé ?",
+      "caption": "Exemple pour une PME qui hésite à verser un acompte à un fournisseur",
+      "headers": [
+        "Quand",
+        "Travail du binôme finance",
+        "Décision du dirigeant"
       ],
-      note: "Ce calendrier est illustratif. Les réunions, les travaux et la disponibilité sont convenus au cadrage. Chaque point se termine par une décision, un responsable et une échéance, suivis au rendez-vous suivant.",
+      "rows": [
+        [
+          "Semaine 1",
+          "Le responsable financier rapproche les relevés bancaires des factures et recense les échéances de paie et les dettes fournisseurs.",
+          "Quel solde minimum faut-il préserver pour assurer la paie ?"
+        ],
+        [
+          "Semaine 2",
+          "Le DAF examine le prévisionnel à 13 semaines avec le responsable financier. Ils repèrent le point bas de trésorerie.",
+          "À quelle date peut-on verser l’acompte ?"
+        ],
+        [
+          "Semaine 3",
+          "Un client annonce un retard. Le binôme recalcule la trésorerie avec et sans cet encaissement.",
+          "Faut-il fractionner le paiement ou renégocier la date avec le fournisseur ?"
+        ],
+        [
+          "Semaine 4",
+          "Le DAF présente le résultat du mois, les mouvements bancaires et les écarts avec le budget.",
+          "Qui confirme les conditions au fournisseur et quand vérifier à nouveau le solde ?"
+        ]
+      ],
+      "note": "Entre les rendez-vous, le responsable financier met à jour la trésorerie chaque semaine. Le DAF vérifie les hypothèses. Cet exemple suppose que les comptes et les relevés sont disponibles dès le départ. Le calendrier dépend de la mission."
     },
     "steps": [
       [

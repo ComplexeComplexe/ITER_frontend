@@ -354,35 +354,36 @@
     "exampleTitle": "Qué puede incluir su revisión financiera",
     "example": "Una revisión de la tesorería prevista, de los resultados frente al presupuesto y de las decisiones con sus responsables. El reporting prepara la conversación; la reunión termina con acciones cuyo avance se revisa en el siguiente encuentro.",
     "calendar": {
-      "caption": "Ejemplo de calendario que debe adaptarse al encargo",
+      "heading": "¿Cómo es el primer mes con un CFO a tiempo parcial?",
+      "caption": "Ejemplo de una pyme que debe decidir cuándo pagar un anticipo a un proveedor",
       "headers": [
-        "Revisión",
-        "Trabajo preparado",
-        "Decisión que se apoya"
+        "Cuándo",
+        "Trabajo del equipo financiero",
+        "Decisión de la dirección"
       ],
       "rows": [
         [
-          "Cada semana, si es necesario",
-          "Cobros, pagos y facturas pendientes",
-          "Priorizar pagos y seguimiento de cobros"
+          "Semana 1",
+          "El responsable financiero concilia los extractos bancarios con las facturas y revisa las fechas de pago de nóminas y proveedores.",
+          "¿Qué saldo mínimo debemos reservar para las nóminas?"
         ],
         [
-          "Después del cierre mensual",
-          "Resultados, conciliaciones y desviaciones presupuestarias",
-          "Entender las desviaciones y actualizar las hipótesis"
+          "Semana 2",
+          "El CFO y el responsable financiero revisan la previsión a 13 semanas e identifican el momento de menor liquidez.",
+          "¿Cuándo podemos pagar el anticipo?"
         ],
         [
-          "Revisión con la dirección",
-          "Escenarios de tesorería, gastos y contrataciones",
-          "Decidir sobre una contratación o inversión"
+          "Semana 3",
+          "Un cliente avisa de que pagará tarde. El equipo recalcula la tesorería con y sin ese cobro.",
+          "¿Conviene fraccionar el pago o negociar otra fecha con el proveedor?"
         ],
         [
-          "Vencimiento excepcional",
-          "Escenarios y documentación para bancos o inversores",
-          "Examinar las condiciones de financiación"
+          "Semana 4",
+          "El CFO presenta el resultado mensual, los movimientos de tesorería y las desviaciones frente al presupuesto.",
+          "¿Quién confirma las condiciones al proveedor y cuándo volvemos a revisar el saldo?"
         ]
       ],
-      "note": "El calendario es ilustrativo. Las reuniones, el trabajo y la disponibilidad se acuerdan al definir el alcance. Cada revisión concluye con una decisión, un responsable y una fecha, que se siguen en la próxima reunión."
+      "note": "Entre reuniones, el responsable financiero actualiza la previsión de tesorería cada semana y el CFO revisa las hipótesis. Este ejemplo parte de que las cuentas y los extractos están disponibles desde el principio. Los plazos dependen del encargo."
     },
     "steps": [
       [
