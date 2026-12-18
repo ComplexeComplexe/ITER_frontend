@@ -1509,12 +1509,13 @@ export const blogPosts: Record<Locale, Record<string, BlogPostData>> = {
 <li>Que se passe-t-il si mon DAF est indisponible un mois ?</li>
 <li>Sur quelles missions comparables à la mienne êtes-vous intervenus, et que puis-je vérifier ?</li>
 </ul>
+<p><a href="/daf-externalise#preuves">Voir trois missions de DAF externalisé chez nos clients</a></p>
 <h2>Les signaux d'alerte</h2>
 <p><strong>L'opacité tarifaire.</strong> Un cabinet qui refuse d'expliquer sa grille avant le rendez-vous commercial vous fera la même chose en cours de mission. Une grille publique — comme notre page <a href="/daf-externalise/tarifs">tarifs du DAF externalisé</a> — n'est pas un argument marketing, c'est un test de transparence.</p>
 <p><strong>La promesse sans réserve.</strong> Un démarrage « garanti sous 48 h », une économie « garantie », un résultat chiffré promis avant d'avoir vu vos comptes : la finance ne se garantit pas sur plaquette. Méfiez-vous des chiffres ronds sans méthode.</p>
 <p><strong>Le verrouillage contractuel.</strong> Engagement de 12 mois reconductible tacitement, préavis de 3 mois, pénalités de sortie : ces clauses signalent un cabinet qui retient ses clients par le contrat plutôt que par le service.</p>
 <h2>Et si la bonne réponse n'était pas un cabinet ?</h2>
-<p>Soyez honnête sur votre besoin. Pour une mission ponctuelle de trois mois sur un sujet précis, un indépendant expérimenté peut suffire. Pour un remplacement urgent à temps plein, c'est un <a href="/daf-externalise/transition">DAF de transition</a>. Le cabinet en retainer prend son sens quand le besoin est récurrent et que la continuité compte — c'est le format <a href="/daf-externalise/temps-partage">DAF à temps partagé</a>, décrit sur notre page <a href="/daf-externalise">DAF externe</a>.</p>`,
+<p>Soyez honnête sur votre besoin. Pour une mission ponctuelle de trois mois sur un sujet précis, un indépendant expérimenté peut suffire. Pour un remplacement urgent à temps plein, c'est un <a href="/daf-externalise/transition">DAF de transition</a>. Si vous avez besoin d’un suivi régulier, demandez au cabinet qui reprendra vos dossiers en cas d’absence de votre <a href="/daf-externalise/temps-partage">DAF à temps partagé</a>.</p>`,
       content: [],
     },
 

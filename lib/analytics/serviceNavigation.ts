@@ -11,6 +11,9 @@ export function recordServiceNavigation(href: string, placement: string) {
   if (url.origin !== window.location.origin) return;
   const family = rhPaths.has(url.pathname) ? "rh" : financePaths.has(url.pathname) ? "finance" : undefined;
   if (!family) return;
+  const guideCases = placement === "content"
+    && window.location.pathname === "/ressources/blog/choisir-cabinet-daf-externalise"
+    && url.pathname === "/daf-externalise" && url.hash === "#preuves";
   window.dataLayer = window.dataLayer || [];
-  window.dataLayer.push({ event: "service_navigation", service_family: family, placement: ["home-hero", "home-rh-section", "navigation", "footer", "content"].includes(placement) ? placement : "content", target_path: url.pathname, page_variant: "finance-first-rh-2026-10" });
+  window.dataLayer.push({ event: "service_navigation", service_family: family, placement: guideCases ? "daf-guide-cases" : ["home-hero", "home-rh-section", "navigation", "footer", "content"].includes(placement) ? placement : "content", target_path: url.pathname, page_variant: "finance-first-rh-2026-10" });
 }

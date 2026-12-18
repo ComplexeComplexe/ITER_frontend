@@ -354,35 +354,36 @@
     "exampleTitle": "What your finance review can cover",
     "example": "A review of upcoming cash flow, actual results against budget and a list of decisions with assigned owners. Reporting prepares the discussion; the meeting ends with actions reviewed at the next meeting.",
     "calendar": {
-      "caption": "Example calendar to adapt to your engagement",
+      "heading": "What happens in the first month with a part-time CFO?",
+      "caption": "An example for a business deciding when to pay a supplier deposit",
       "headers": [
-        "Review",
-        "Prepared work",
-        "Decision to support"
+        "When",
+        "What the finance team does",
+        "What the business owner decides"
       ],
       "rows": [
         [
-          "Weekly, where needed",
-          "Collections, payments and overdue invoices",
-          "Prioritize payments and collection follow-ups"
+          "Week 1",
+          "The finance manager reconciles bank statements with invoices and lists payroll dates and supplier payment deadlines.",
+          "How much cash do we need to keep available for payroll?"
         ],
         [
-          "After the monthly close",
-          "Results, reconciliations and budget variances",
-          "Understand variances and update assumptions"
+          "Week 2",
+          "The CFO and finance manager review the 13-week forecast and identify when cash will be at its lowest.",
+          "When can we pay the deposit?"
         ],
         [
-          "Review with management",
-          "Cash flow, expense and recruitment scenarios",
-          "Decide on a hire or investment"
+          "Week 3",
+          "A customer says they will pay late. The team runs the forecast with and without that payment.",
+          "Should we split the deposit or negotiate a later payment date?"
         ],
         [
-          "An exceptional deadline",
-          "Scenarios and bank or investor documentation",
-          "Assess financing terms"
+          "Week 4",
+          "The CFO reviews monthly profit, cash movements and variances against budget.",
+          "Who will confirm the terms with the supplier and when will we check the balance again?"
         ]
       ],
-      "note": "This calendar is illustrative. Reviews, work and availability are agreed during scoping. Each review ends with a decision, an owner and a deadline, followed up at the next review."
+      "note": "Between meetings, the finance manager updates the cash forecast weekly and the CFO checks the assumptions. This example assumes the accounts and bank statements are available from the outset. Timing depends on the engagement."
     },
     "steps": [
       [
