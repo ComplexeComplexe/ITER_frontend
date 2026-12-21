@@ -8,6 +8,13 @@ import sitemap from '../../app/sitemap';
 import assets from '../content/editorial-locales/assets.json';
 
 describe('Exhaustive published locale parity', () => {
+  it('uses the team section ID of the destination page without rewriting unrelated fragments', () => {
+    expect(parityHref('/a-propos#equipe', 'es')).toBe('/es/quienes-somos#equipo');
+    expect(parityHref('/es/quienes-somos#equipo', 'en')).toBe('/en/about#equipe');
+    expect(parityHref('/en/about?ref=top#equipe', 'es')).toBe('/es/quienes-somos?ref=top#equipo');
+    expect(parityHref('/contact#equipe', 'es')).toBe('/es/contacto#equipe');
+  });
+
   it('keeps every indexed French page in exactly one reciprocal three-language sitemap cluster', async () => {
     const entries = await sitemap();
     const rules = await nextConfig.redirects!();

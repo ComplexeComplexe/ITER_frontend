@@ -11,6 +11,7 @@ const transitionBudget = (months = 1) => `${(transitionOffer.min * months).toLoc
 export type DafSubPageSlug = "metier" | "temps-partage" | "transition" | "tarifs" | "secteurs" | "ecommerce" | "industrie" | "deep-tech";
 
 export interface DafSubContent {
+  sectorPath?: string;
   meta: {
     title: string;
     description: string;

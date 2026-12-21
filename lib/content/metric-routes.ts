@@ -151,6 +151,56 @@ export const metricPaths = {
     en: "/en/resources/glossary/current-ratio",
     es: "/es/recursos/glosario/ratio-liquidez",
   },
+  day: {
+    fr: "/ressources/glossaire/taux-journalier-moyen",
+    en: "/en/resources/glossary/day-rate-calculator",
+    es: "/es/recursos/glosario/precio-hora-freelance",
+  },
+  convert: {
+    fr: "/ressources/glossaire/obligation-convertible",
+    en: "/en/resources/glossary/convertible-bonds",
+    es: "/es/recursos/glosario/bonos-convertibles",
+  },
+  prepaid: {
+    fr: "/ressources/glossaire/charges-constatees-avance",
+    en: "/en/resources/glossary/prepayments",
+    es: "/es/recursos/glosario/gastos-anticipados",
+  },
+  accrued: {
+    fr: "/ressources/glossaire/factures-non-parvenues",
+    en: "/en/resources/glossary/accrued-expenses",
+    es: "/es/recursos/glosario/facturas-pendientes-de-recibir",
+  },
+  "cap-table": {
+    fr: "/ressources/glossaire/cap-table",
+    en: "/en/resources/glossary/cap-table",
+    es: "/es/recursos/glosario/cap-table",
+  },
+  fixed: {
+    fr: "/ressources/glossaire/charges-fixes-variables",
+    en: "/en/resources/glossary/fixed-and-variable-costs",
+    es: "/es/recursos/glosario/costes-fijos-y-variables",
+  },
+  safety: {
+    fr: "/ressources/glossaire/marge-securite",
+    en: "/en/resources/glossary/margin-of-safety",
+    es: "/es/recursos/glosario/margen-de-seguridad",
+  },
+  stock: {
+    fr: "/ressources/glossaire/rotation-stocks",
+    en: "/en/resources/glossary/inventory-turnover",
+    es: "/es/recursos/glosario/rotacion-inventarios",
+  },
+  sensitivity: {
+    fr: "/ressources/glossaire/analyse-sensibilite",
+    en: "/en/resources/glossary/sensitivity-analysis",
+    es: "/es/recursos/glosario/analisis-sensibilidad",
+  },
+  zero: {
+    fr: "/ressources/glossaire/budget-base-zero",
+    en: "/en/resources/glossary/zero-based-budgeting",
+    es: "/es/recursos/glosario/presupuesto-base-cero",
+  },
 } as const;
 export type Metric = keyof typeof metricPaths;
 export const metrics = Object.keys(metricPaths) as Metric[];

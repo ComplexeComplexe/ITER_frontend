@@ -1,3 +1,4 @@
+import GlossaryNote from "@/components/GlossaryNote";
 import InsightLinks from '@/components/blog/InsightLinks';
 import SeoDecisionAnswers from '@/components/SeoDecisionAnswers';
 import HRExpert from "@/components/HRExpert";
@@ -234,6 +235,7 @@ export default function BlogPostPage({
                   <p key={i}>{paragraph}</p>
                 ))
               )}
+        <GlossaryNote path={articleUrl} locale={locale} />
         <InsightLinks locale={locale} path={articleUrl} />
       </ArticleBodyLayout>
       {locale === "fr" && <div className="container max-w-4xl">{slug?.includes("drh-externalise-quand-et-pourquoi") ? <HRExpert /> : <FinanceExpert />}</div>}

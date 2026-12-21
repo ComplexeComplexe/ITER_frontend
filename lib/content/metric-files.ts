@@ -37,6 +37,16 @@ export const sources = {
   roic: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/accounting/return-on-invested-capital/"],
   deferred: ["Stripe","https://stripe.com/fr/resources/more/deferred-revenue-explained"],
   current: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/accounting/current-ratio-vs-quick-ratio/"],
+  day: ["Shine","https://www.shine.fr/blog/fixation-tjm/"],
+  convert: ["Investor.gov","https://www.investor.gov/introduction-investing/investing-basics/glossary/convertible-securities"],
+  prepaid: ["Autorité des normes comptables","https://www.anc.gouv.fr/files/anc/files/1_Normes_fran%C3%A7aises/Plans%20comptables/2026/Plan-de-comptes-2026.pdf"],
+  accrued: ["Compta Online","https://www.compta-online.com/comptabiliser-les-factures-non-parvenues-ou-fnp-ao3062"],
+  "cap-table": ["Stripe","https://stripe.com/fr/resources/more/cap-tables-for-startups-explained-what-they-are-and-how-they-work"],
+  fixed: ["Bpifrance Création","https://bpifrance-creation.fr/encyclopedie/previsions-financieres-business-plan/previsions-financieres/seuil-rentabilite"],
+  safety: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/accounting/margin-of-safety-formula/"],
+  stock: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/accounting/inventory-turnover/"],
+  sensitivity: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/financial-modeling/what-is-sensitivity-analysis/"],
+  zero: ["ACCA","https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f5/technical-articles/budgeting4.html"],
 };
 
 export function metricFile(id: Metric, locale: Locale) {

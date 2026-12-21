@@ -1,3 +1,4 @@
+import GlossaryNote from "@/components/GlossaryNote";
 
 import PageLayout from '@/components/PageLayout';
 import Breadcrumb from '@/components/Breadcrumb';
@@ -64,6 +65,7 @@ export default function CategoryPage({
               {categoryContent.title} pour PME : le comparatif de nos DAF externalisés
             </h1>
             <CategoryEditorial slug={slug} locale={locale} />
+            <GlossaryNote path={"/ressources/outils/" + slug} locale={locale} />
             <p className="text-lg text-muted-foreground leading-relaxed mb-8">{categoryContent.intro}</p>
             {locale === "fr" && slug === "logiciels-tresorerie" && <p className="text-muted-foreground"><Link href="/ressources/blog/flux-de-tresorerie" className="text-iter-violet underline underline-offset-4">Comprendre les flux de trésorerie</Link> avant de choisir les connexions et les scénarios de votre outil.</p>}
           </div>

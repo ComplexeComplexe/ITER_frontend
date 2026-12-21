@@ -1,3 +1,4 @@
+import GlossaryNote from "@/components/GlossaryNote";
 import InsightLinks from '@/components/blog/InsightLinks';
 import { finalPublicPath } from "@/lib/url-migration";
 import { BLOG_ILLUSTRATIONS } from "@/lib/blog-illustrations";
@@ -150,6 +151,7 @@ export default function BlogPostPageRefonte({
         relatedArticles={relatedArticles}
       >
         {children}
+        <GlossaryNote path={articleUrl} locale={locale} />
         <InsightLinks locale={locale} path={articleUrl} />
       </BlogPostLayout>
     </PageLayout>

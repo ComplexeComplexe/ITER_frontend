@@ -28,6 +28,7 @@ const contexts: Record<string, { need: string; originPage: string }> = {
   tarifs: { need: "daf-pme", originPage: "/daf-externalise/tarifs" },
   daf: { need: "daf-pme", originPage: "/daf-externalise" },
   startup: { need: "daf-startup", originPage: "/fractional-cfo-startups" },
+  barcelone: { need: "daf-pme", originPage: "/daf-externalise-barcelone" },
   toulouse: { need: "daf-pme", originPage: "/daf-externalise-toulouse" },
   "cas-solarmente-serie-b-cleantech": { need: "funding", originPage: "/ressources/cas-clients/solarmente-serie-b-cleantech" },
   "cas-seasonly-marge-par-canal-bfr": { need: "cash", originPage: "/ressources/cas-clients/seasonly-marge-par-canal-bfr" },

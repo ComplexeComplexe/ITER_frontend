@@ -11,6 +11,16 @@ import Breadcrumb from "@/components/Breadcrumb";
 import MetricSimulator from "@/components/finance/MetricSimulator";
 
 const links = {
+  rates: [metricPaths.day.fr,"Revoir le TJM réalisé","Check effective day rates","Calcular la tarifa por hora"],
+  convertible: [metricPaths.convert.fr,"Simuler une conversion","Model a conversion","Simular una conversión"],
+  ownership: [metricPaths["cap-table"].fr,"Calculer la dilution","Calculate dilution","Calcular la dilución"],
+  accrual: [metricPaths.accrued.fr,"Vérifier les factures non parvenues","Check accrued expenses","Revisar las facturas pendientes de recibir"],
+  prepaid: [metricPaths.prepaid.fr,"Répartir une charge payée d’avance","Allocate a prepayment","Periodificar un gasto anticipado"],
+  inventory: [metricPaths.stock.fr,"Mesurer la rotation des stocks","Calculate inventory turnover","Calcular la rotación de existencias"],
+  fixed: [metricPaths.fixed.fr,"Isoler les charges fixes","Identify fixed costs","Separar los costes fijos"],
+  safety: [metricPaths.safety.fr,"Mesurer la marge de sécurité","Find the margin of safety","Calcular el margen de seguridad"],
+  sensitivity: [metricPaths.sensitivity.fr,"Tester la sensibilité du résultat","Test profit sensitivity","Simular cambios en el resultado"],
+  zero: [metricPaths.zero.fr,"Rebâtir le budget à partir des besoins","Build a zero-based budget","Preparar un presupuesto base cero"],
   headcount: [metricPaths.fte.fr,"Calculer les ETP","Calculate FTEs","Calcular la jornada equivalente"],
   payroll: [metricPaths.payroll.fr,"Budgéter la masse salariale","Budget for payroll","Presupuestar la masa salarial"],
   people: ["/drh-externalise","Planifier les recrutements avec un DRH","Plan hiring with an HR director","Planificar contrataciones con RR. HH."],
@@ -47,18 +57,23 @@ const links = {
   committed: [metricPaths.committed.fr,"Vérifier le budget engagé","Review committed costs","Revisar el gasto comprometido"],
 };
 const nextLinks: Record<Metric, (keyof typeof links)[]> = {
+  day:["cost","price","control"], convert:["ownership","debt","startup"],
+  "cap-table":["convertible","audit","startup"], prepaid:["accrual","deferred","budget"],
+  accrued:["prepaid","committed","control"], fixed:["marginal","threshold","zero"],
+  safety:["threshold","sensitivity","control"], stock:["cycle","cash","fund"],
+  sensitivity:["gross","safety","budget"], zero:["fixed","committed","lab"],
   payroll:["headcount","budget","people"], fte:["payroll","people"],
   caf:["op","cash","fcf"], marginal:["cost","price","control"], op:["earnings","roic","caf"],
   arpu:["recurring","retention","deferred"], earn:["earnings","debt","audit"],
-  roic:["op","capex","control"], deferred:["arpu","recurring","treasury"], current:["fund","cycle","treasury"],
-  factoring:["client","treasury","fund"], capex:["fcf","budget"], unit:["marginal","price","control"],
-  vesting:["startup","audit"], fund:["cash","current","treasury"], markup:["cost","gross"],
+  roic:["op","capex","control"], deferred:["arpu","recurring","prepaid","treasury"], current:["fund","cycle","treasury"],
+  factoring:["client","treasury","fund"], capex:["fcf","budget"], unit:["marginal","price","rates","control"],
+  vesting:["ownership","startup","audit"], fund:["cash","current","treasury"], markup:["cost","gross"],
   gross:["price","control"], dscr:["debt","fcf","treasury"], recon:["treasury","budget"],
   fcf:["capex","dscr","treasury"],
-  dso:["factoring","cash","treasury"], breakeven:["budget","control"],
-  dpo:["cycle","treasury"], ageing:["client","cash"], cycle:["client","supplier","treasury"],
+  dso:["factoring","cash","treasury"], breakeven:["fixed","safety","budget","control"],
+  dpo:["cycle","treasury"], ageing:["client","cash"], cycle:["client","supplier","inventory","treasury"],
   contribution:["threshold","control"], variance:["committed","budget","control"],
-  committed:["lab","budget"], nrr:["arpu","recurring","startup"], debt:["dscr","earnings","audit"],
+  committed:["accrual","zero","lab","budget"], nrr:["arpu","recurring","startup"], debt:["dscr","earnings","audit"],
 };
 const copy = {
   fr: ["Ressources","Glossaire","Exemple fictif","Télécharger la fiche Markdown"],
