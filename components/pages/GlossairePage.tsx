@@ -1,3 +1,5 @@
+import { metrics, metricPaths } from "@/lib/content/metric-routes";
+import { metricFile } from "@/lib/content/metric-files";
 import Link from "next/link";
 import { getGlossaryPages } from "@/lib/content/glossary-entries";
 import { getGlossaryContent } from "@/lib/content/glossary";
@@ -28,7 +30,12 @@ export default function GlossairePage({ locale, cmsNavigation, terms }: {
   const items = (terms ?? content.terms).map(({slug, title, definition}) => {
     const guide = content.terms.find(t => t.slug === slug)?.guide;
     return {slug, title, definition: definition ?? "", guide: guide && href("/ressources/glossaire/" + guide)};
-  }).sort((a,b) => a.title.localeCompare(b.title, locale));
+  });
+  for (const id of metrics) {
+    const file = metricFile(id,locale);
+    items.push({slug:id,title:file.name,definition:file.summary,guide:metricPaths[id][locale]});
+  }
+  items.sort((a,b) => a.title.localeCompare(b.title, locale));
   const guides = getGlossaryPages("fr").map(page => ({
     title: (locale === "fr" ? page.title : editorialText(page.title, locale)).replaceAll(" — ", " · "),
     href: href("/ressources/glossaire/" + page.slug),
@@ -44,7 +51,9 @@ export default function GlossairePage({ locale, cmsNavigation, terms }: {
     url, name:title, inLanguage:locale, publisher:{"@id":"https://www.iteradvisors.com/#organization"},
     hasDefinedTerm: items.map(t => ({
       "@type":"DefinedTerm", name:t.title, description:t.definition,
-      url: url + "#term-" + t.slug, inDefinedTermSet:{"@id":url + "#glossary"},
+      ...(metrics.some(id => t.slug === id) && t.guide
+        ? {"@id":"https://www.iteradvisors.com"+t.guide+"#term", url:"https://www.iteradvisors.com"+t.guide}
+        : {url:url+"#term-"+t.slug}), inDefinedTermSet:{"@id":url + "#glossary"},
     })),
   };
   return <PageLayout locale={locale} cmsNavigation={cmsNavigation}>
