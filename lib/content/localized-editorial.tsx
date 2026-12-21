@@ -1,3 +1,5 @@
+import BlogPostPage from "@/components/pages/BlogPostPage";
+import BlogPostPageRefonte from "@/components/pages/BlogPostPageRefonte";
 import GlossaryNote from "@/components/GlossaryNote";
 import CaseDirectory from "@/components/finance/CaseDirectory";
 import GlossairePage from "@/components/pages/GlossairePage";
@@ -82,6 +84,12 @@ async function localizedTree(node: ReactNode, locale: TargetLocale): Promise<Rea
   const props = Object.fromEntries(Object.entries(original).filter(([key]) => key !== 'children').map(([key, value]) => [key, data(value, locale, key)]));
   const children = await localizedTree(original.children as ReactNode, locale);
   const type = element.type as unknown as { $$typeof?: symbol; $$id?: string };
+  // The blog templates combine this root with the untranslated source slug.
+  // Localise the complete URL when traversing the rendered links and schema.
+  if (element.type === BlogPostPage || element.type === BlogPostPageRefonte) {
+    const source = original.breadcrumbs as { blogHref: string };
+    props.breadcrumbs = { ...(props.breadcrumbs as object), blogHref: source.blogHref };
+  }
   if (element.type === GlossaryNote) return <GlossaryNote locale={locale} path={original.path as string} />;
   if (element.type === InsightLinks) return <InsightLinks locale={locale} path={original.path as string} />;
   if (element.type === ToolExercise) return <ToolExercise slug={original.slug as string} locale={locale} />;
