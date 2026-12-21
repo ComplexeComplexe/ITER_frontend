@@ -2,6 +2,66 @@ import { INTL_LOCALE, type Locale } from "./i18n";
 import type { Metric } from "./content/metric-routes";
 
 export const models = {
+  quick: {
+    defaults: [25000,75000,125000], limits: [[0,250000,1000],[0,350000,1000],[1000,500000,1000]], inputs: "€€€",
+    fr: ["Banque disponible","Créances nettes à court terme","Dettes à court terme","Actifs rapides","Dettes à court terme","Ratio de liquidité réduite","Couverture hors stocks"],
+    en: ["Available cash","Net short-term receivables","Current liabilities","Quick assets","Current liabilities","Quick ratio","Coverage excluding inventory"],
+    es: ["Efectivo disponible","Créditos netos a corto plazo","Pasivo corriente","Activos líquidos","Pasivo corriente","Prueba ácida","Cobertura sin existencias"],
+  },
+  opmargin: {
+    defaults: [500000,300000,140000], limits: [[10000,3000000,10000],[0,2000000,5000],[0,1000000,5000]], inputs: "€€€",
+    fr: ["Chiffre d’affaires net","Coût des ventes","Autres charges d’exploitation","Ventes nettes","Résultat d’exploitation","Marge opérationnelle","Des ventes au bénéfice d’exploitation"],
+    en: ["Net sales","Cost of sales","Other operating expenses","Net sales","Operating profit","Operating margin","From revenue to operating profit"],
+    es: ["Ventas netas","Coste de ventas","Otros gastos de explotación","Ventas netas","Resultado operativo","Margen operativo","De las ventas al resultado operativo"],
+  },
+  analytic: {
+    defaults: [60000,41000,16000], limits: [[0,200000,500],[0,150000,500],[0,150000,500]], inputs: "€€€",
+    fr: ["Charges à affecter","Production","Ventes","Total comptable","Total affecté","Écart à justifier","Contrôle des centres de coûts"],
+    en: ["Costs to allocate","Production","Sales","Ledger total","Allocated costs","Unreconciled balance","Cost centre reconciliation"],
+    es: ["Gastos a imputar","Producción","Ventas","Total contable","Total imputado","Diferencia pendiente","Control de centros de coste"],
+  },
+  standard: {
+    defaults: [1000,12,13], limits: [[100,10000,100],[1,100,1],[1,100,1]], inputs: "n€€",
+    fr: ["Unités produites","Coût standard par unité","Coût réel par unité","Coût standard du lot","Coût réel du lot","Écart de coût","Coûts à volume identique"],
+    en: ["Units produced","Standard cost per unit","Actual cost per unit","Standard batch cost","Actual batch cost","Cost variance","Costs at actual output"],
+    es: ["Unidades fabricadas","Coste estándar unitario","Coste real unitario","Coste estándar del lote","Coste real del lote","Desviación de coste","Costes para el mismo volumen"],
+  },
+  deposit: {
+    defaults: [30000,30,14000], limits: [[1000,200000,1000],[0,100,1],[0,150000,500]], inputs: "€%€",
+    fr: ["Prix de la commande hors taxes","Acompte demandé","Dépenses avant le solde","Acompte encaissé","Décaissements initiaux","Excédent ou manque","Trésorerie avant livraison"],
+    en: ["Order value before tax","Deposit requested","Costs paid before final payment","Deposit received","Upfront payments","Surplus or shortfall","Cash before delivery"],
+    es: ["Pedido sin impuestos","Anticipo solicitado","Pagos previos al cobro final","Anticipo cobrado","Pagos iniciales","Superávit o déficit","Caja antes de la entrega"],
+  },
+  dilution: {
+    defaults: [60,20,25], limits: [[1,100,1],[0,80,1],[0,80,1]], inputs: "%%%",
+    fr: ["Part initiale","Part des nouveaux investisseurs au tour 1","Part des nouveaux investisseurs au tour 2","Avant les deux tours","Après les deux tours","Perte en points","Part du fondateur"],
+    en: ["Initial ownership","New investors’ share in round one","New investors’ share in round two","Before both rounds","After both rounds","Percentage points lost","Founder ownership"],
+    es: ["Participación inicial","Porcentaje de los nuevos socios en la primera ronda","Porcentaje de los nuevos socios en la segunda","Antes de las dos rondas","Después de ambas rondas","Puntos perdidos","Participación del fundador"],
+  },
+  safe: {
+    defaults: [200000,5000000,20], limits: [[10000,500000,10000],[1000000,20000000,100000],[0,80,1]], inputs: "€€%",
+    fr: ["Montant investi","Plafond post-money","Part du nouveau tour","Part estimée avant le tour","Part après le tour","Perte en points","Participation du porteur du SAFE"],
+    en: ["Investment","Post-money valuation cap","New investors’ ownership","Estimated pre-round stake","Post-round stake","Percentage points lost","SAFE holder ownership"],
+    es: ["Inversión","Límite de valoración post-money","Porcentaje de la nueva ronda","Participación previa estimada","Participación posterior","Puntos perdidos","Participación del titular del SAFE"],
+  },
+  payback: {
+    defaults: [900,150,75], limits: [[50,5000,50],[10,2000,5],[5,100,1]], inputs: "€€%",
+    fr: ["Coût d’acquisition par client","Revenu mensuel par client","Taux de marge brute","CAC","Marge brute mensuelle","Délai de récupération","Acquisition d’un client payant"],
+    en: ["Acquisition cost per customer","Monthly revenue per customer","Gross margin","CAC","Monthly gross profit","Payback period","Acquiring a paying customer"],
+    es: ["Coste de adquisición por cliente","Ingreso mensual por cliente","Margen bruto porcentual","CAC","Margen bruto mensual","Plazo de recuperación","Captación de un cliente de pago"],
+  },
+  closing: {
+    defaults: [3,2,4,2], limits: [[1,15,1],[1,15,1],[1,15,1],[1,8,1]], inputs: "nnnn",
+    fr: ["Banque (jours ouvrés)","Paie (jours ouvrés)","Fournisseurs (jours ouvrés)","Revue finale (jours ouvrés)","Travaux en parallèle","Revue finale","Délai total","Jours ouvrés après la fin du mois"],
+    en: ["Banking (working days)","Payroll (working days)","Payables (working days)","Final review (working days)","Parallel work","Final review","Time to close","Working days after month end"],
+    es: ["Bancos (días hábiles)","Nóminas (días hábiles)","Proveedores (días hábiles)","Revisión final (días hábiles)","Tareas en paralelo","Revisión final","Plazo total","Días hábiles tras el fin de mes"],
+  },
+  matching: {
+    defaults: [100,92,100,50], limits: [[1,500,1],[0,500,1],[1,500,1],[1,500,1]], inputs: "nnn€",
+    fr: ["Quantité commandée","Quantité reçue et acceptée","Quantité facturée","Prix unitaire HT convenu","Facture HT","Montant rapproché","Montant à vérifier","Contrôle d’une ligne de facture"],
+    en: ["Units ordered","Units received and accepted","Units invoiced","Agreed unit price before tax","Invoice before tax","Matched amount","Amount to investigate","Single invoice line"],
+    es: ["Unidades pedidas","Unidades recibidas y aceptadas","Unidades facturadas","Precio unitario acordado sin IVA","Factura sin IVA","Importe cotejado","Importe por revisar","Control de una línea de factura"],
+  },
   creditline: {
     defaults: [300000,180000,95000], limits: [[10000,1000000,5000],[0,800000,5000],[0,500000,5000]], inputs: "€€€",
     fr: ["Plafond contractuel","Encours tiré","Nouveau tirage demandé","Plafond","Encours après demande","Solde disponible ou manque","Utilisation de la ligne"],
@@ -371,6 +431,16 @@ export const models = {
 // The three output rows are the two plotted measures and the labelled result.
 export function comparison(id: Metric, [a,b,c,d]: number[]) {
   switch (id) {
+    case "quick": return [a+b,c,(a+b)/c];
+    case "opmargin": return [a,a-b-c,100*(a-b-c)/a];
+    case "analytic": return [a,b+c,a-b-c];
+    case "standard": return [a*b,a*c,a*(c-b)];
+    case "deposit": return [a*b/100,c,a*b/100-c];
+    case "dilution": return [a,a*(100-b)*(100-c)/10000,a-a*(100-b)*(100-c)/10000];
+    case "safe": return [100*a/b,a*(100-c)/b,a*c/b];
+    case "payback": return [a,b*c/100,100*a/(b*c)];
+    case "closing": return [Math.max(a,b,c),d,Math.max(a,b,c)+d];
+    case "matching": return [c*d,Math.min(a,b,c)*d,(c-Math.min(a,b,c))*d];
     case "creditline": return [a,b+c,a-b-c];
     case "absorption": return [a,b*d/c,a+b*d/c];
     case "flex": return [a+b*c,d,d-a-b*c];
@@ -452,6 +522,16 @@ export function comparison(id: Metric, [a,b,c,d]: number[]) {
 }
 
 export function resultText(id:Metric, locale:Locale, value:number, row:number) {
+  if (id==="closing") return value+(locale==="fr" ? " j" : " d");
+  if (id==="payback") {
+    if (row<2) return value.toLocaleString(INTL_LOCALE[locale],{style:"currency",currency:"EUR"});
+    const unit = locale==="fr" ? "mois" : locale==="en" ? (value===1 ? "month" : "months") : (value===1 ? "mes" : "meses");
+    return value.toLocaleString(INTL_LOCALE[locale],{maximumFractionDigits:3})+" "+unit;
+  }
+  if (id==="safe" || id==="dilution" || (id==="opmargin" && row===2)) {
+    const unit = row===2 && id!=="opmargin" ? " pts" : locale==="en" ? "%" : " %";
+    return value.toLocaleString(INTL_LOCALE[locale],{maximumFractionDigits:3})+unit;
+  }
   if (id==="cohort" || id==="trail") {
     if (row<2) return value.toLocaleString(INTL_LOCALE[locale]);
     return value.toLocaleString(INTL_LOCALE[locale],{maximumFractionDigits:1})+(locale==="en" ? "%" : " %");
@@ -460,7 +540,7 @@ export function resultText(id:Metric, locale:Locale, value:number, row:number) {
   if (id==="forty") return value.toLocaleString(INTL_LOCALE[locale],{maximumFractionDigits:1})+(row===2 ? " pts" : locale==="en" ? "%" : " %");
   if (id==="convert" || (id==="cap-table" && row<2) || id==="vesting" || id==="fte" || (id==="arpu" && row<2)) return value.toLocaleString(INTL_LOCALE[locale]);
   if (id==="absorption" || id==="day" || id==="unit" || id==="marginal" || id==="arpu") return value.toLocaleString(INTL_LOCALE[locale],{style:"currency",currency:"EUR"});
-  if ((id==="interest" || id==="stock" || id==="dscr" || id==="current") && row===2) return value.toLocaleString(INTL_LOCALE[locale],{maximumFractionDigits:3})+" ×";
+  if ((id==="interest" || id==="stock" || id==="dscr" || id==="quick" || id==="current") && row===2) return value.toLocaleString(INTL_LOCALE[locale],{maximumFractionDigits:3})+" ×";
   if ((id==="markup" && row<2) || ((id==="cap-table" || id==="safety" || id==="gross" || id==="roic") && row===2))
     return value.toLocaleString(INTL_LOCALE[locale],{maximumFractionDigits:1})+(locale==="en"?"%":" %");
   if (id==="cycle") return value + {fr:" j",en:" d",es:" d"}[locale];

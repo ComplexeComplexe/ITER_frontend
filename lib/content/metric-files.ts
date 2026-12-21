@@ -7,6 +7,16 @@ import { metricPaths, revision, type Metric } from "./metric-routes";
 
 const site = "https://www.iteradvisors.com";
 export const sources = {
+  quick: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/accounting/quick-ratio-definition/"],
+  opmargin: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/accounting/operating-profit-margin/"],
+  analytic: ["Microsoft Learn","https://learn.microsoft.com/en-us/dynamics365/business-central/finance-about-cost-accounting"],
+  standard: ["OpenStax","https://openstax.org/books/principles-managerial-accounting/pages/8-2-compute-and-evaluate-materials-variances"],
+  deposit: ["IFRS Foundation","https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/"],
+  dilution: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/equities/dilution/"],
+  safe: ["Y Combinator","https://www.ycombinator.com/safe"],
+  payback: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/valuation/cac-payback-period/"],
+  closing: ["Oracle","https://docs.oracle.com/en/applications/jd-edwards/financials/9.2/eoaga/understanding-period-end-close-tasks.html"],
+  matching: ["Microsoft Learn","https://learn.microsoft.com/en-us/dynamics365/finance/accounts-payable/accounts-payable-invoice-matching"],
   creditline: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/commercial-lending/revolving-credit-facility/"],
   absorption: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/accounting/absorption-costing-guide/"],
   flex: ["ACCA","https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f5/technical-articles/budgeting1.html"],
