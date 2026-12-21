@@ -1,5 +1,11 @@
 /** Substantive page changes. Shared navigation changes do not refresh every URL. */
 export const PAGE_REVISIONS: Record<string, string> = {
+  "/es/recursos/casos-de-exito": "2026-12-21",
+  "/en/resources/case-studies": "2026-12-21",
+  "/ressources/cas-clients": "2026-12-21",
+  "/es/recursos/glosario": "2026-12-21",
+  "/en/resources/glossary": "2026-12-21",
+  "/ressources/glossaire": "2026-12-21",
   "/ressources/blog/migration-erp-finance": "2026-12-16",
   "/en/resources/blog/erp-migration-finance": "2026-12-16",
   "/es/recursos/blog/migracion-erp-finanzas": "2026-12-16",
@@ -278,9 +284,6 @@ export const PAGE_REVISIONS: Record<string, string> = {
   "/en/services/ma-due-diligence": "2026-11-08",
   "/services/ma-due-diligence": "2026-11-08",
   "/ressources/blog/organiser-sa-direction-financiere": "2026-09-30",
-  "/es/recursos/casos-de-exito": "2026-11-09",
-  "/en/resources/case-studies": "2026-11-09",
-  "/ressources/cas-clients": "2026-11-09",
   "/ressources/glossaire/arr-mrr": "2026-10-09",
   "/ressources/glossaire/cash-burn-runway": "2026-09-30",
   "/ressources/blog/filiale-espagnole-pilotage-financier": "2026-09-30",
