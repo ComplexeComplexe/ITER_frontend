@@ -20,7 +20,7 @@ export default function MetricSimulator({ id, locale }: { id: Metric; locale: Lo
   const scale = Math.max(1,totals[0],totals[1]);
   const money = euros(locale);
   const display = (i: number) => id==="dso" && i>0 ? String(values[i])
-    : id==="breakeven" && i===1 ? values[i]+" %" : money.format(values[i]);
+    : id==="breakeven" && i===1 ? values[i]+(locale==="en" ? "%" : " %") : money.format(values[i]);
 
   return <section id="simulation" className="my-8 rounded-2xl bg-muted/50 border border-border p-4 sm:p-7 scroll-mt-24">
     <h2 className="font-heading font-bold text-2xl">{heading}</h2>

@@ -26,6 +26,9 @@ describe.each(["fr","en","es"] as const)("Metric cards in %s",locale=>{
     expect(md).toContain(file.detail);
     expect(md).toContain(route[locale]);
     const {container}=render(<MetricSimulator id={id} locale={locale}/>);
+    if (id === "breakeven") {
+      expect(screen.getAllByRole("slider")[1].getAttribute("aria-valuetext")).toBe(locale === "en" ? "40%" : "40 %");
+    }
     const initial = comparison(id,models[id].defaults).map(n=>euros(locale).format(n));
     expect([...container.querySelectorAll("td")].map(cell=>cell.textContent?.replace(/^\+/,""))).toEqual(initial);
     initial.forEach(amount=>expect(md).toContain(amount));
