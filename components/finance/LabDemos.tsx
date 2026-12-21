@@ -16,7 +16,7 @@ function download(rows: Row[], name: string) {
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }
 
-type Props = { locale: Locale; t: typeof demoCopy.fr; links: string[] };
+type Props = { locale: Locale; t: typeof demoCopy.fr; links: string[]; nextSteps?: {href:string; label:string}[] };
 
 export default function LabDemos(props: Props) {
   const [mode, setMode] = useState(0);
@@ -48,7 +48,8 @@ export default function LabDemos(props: Props) {
   </div>;
 }
 
-function Exercise({ locale, mode, t, links }: Props & { mode: number }) {
+function Exercise({ locale, mode, t, links, nextSteps }: Props & { mode: number }) {
+  const next = nextSteps?.[mode];
   const [quote, setQuote] = useState(9000);
   const [fixed, setFixed] = useState(false);
   const [duplicate, setDuplicate] = useState(true);
@@ -117,6 +118,7 @@ function Exercise({ locale, mode, t, links }: Props & { mode: number }) {
         </div>
         <p className="my-4 text-white/85">{t.review[mode]}</p>
         <Link className="font-semibold text-iter-chartreuse underline underline-offset-4" href={links[mode]}>{t.read[mode]}</Link>
+        {next && <Link className="mt-3 block text-white underline underline-offset-4" href={next.href}>{next.label}</Link>}
       </div>
     </div>
     <div className="mt-3 flex flex-wrap items-center justify-between gap-x-6 text-sm">

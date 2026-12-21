@@ -25,6 +25,12 @@ export default async function IaFinanceHub({ locale = "fr" }: { locale?: Locale 
   const cmsNavigation = await getCmsNavigation(locale);
   const c = labHub[locale];
   const modified = LAB_DATE;
+  const nextSteps = [
+    ['/services/controle-de-gestion-externalise', 'Mettre en place un suivi budgétaire', 'Set up budget monitoring', 'Implantar el control presupuestario'],
+    ['/ressources/cas-clients/opti-digital-structuration-financement', 'Voir la migration ERP chez Opti Digital', 'See how Opti Digital migrated its ERP', 'Ver la migración de ERP de Opti Digital'],
+    ['/ressources/cas-clients/seasonly-marge-par-canal-bfr', 'Voir le suivi des marges chez Seasonly', 'See how Seasonly tracks margins', 'Ver cómo controla los márgenes Seasonly'],
+    ['/services/previsionnel-tresorerie', 'Intégrer les encaissements aux prévisions de trésorerie', 'Include receipts in your cash forecast', 'Incorporar los cobros a la previsión de tesorería'],
+  ].map(([path,fr,en,es]) => ({href:parityHref(path, locale),label:{fr,en,es}[locale]}));
   const demos = [labArticles.budget.paths[locale], labArticles.erp.paths[locale], ...paths.slice(0, 2).map(slug => iaGuideHref(slug, locale))];
   const cases = [
     { name: "Opti Digital", path: "/ressources/cas-clients/opti-digital-structuration-financement", text: c.opti },
@@ -40,7 +46,7 @@ export default async function IaFinanceHub({ locale = "fr" }: { locale?: Locale 
         <h1 className="mt-5 mb-4 max-w-4xl">{c.title}</h1>
         <p className="max-w-3xl text-lg leading-relaxed text-muted-foreground">{c.intro}</p>
       </section>
-      <LabDemos locale={locale} t={demoCopy[locale]} links={demos} />
+      <LabDemos locale={locale} t={demoCopy[locale]} links={demos} nextSteps={nextSteps} />
       <section data-block-key="articles">
         <h2 className="mb-5">{c.articles}</h2>
         <div className="grid gap-5 md:grid-cols-2">{Object.values(labArticles).map(a =>

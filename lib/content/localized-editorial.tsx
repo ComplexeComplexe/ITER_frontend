@@ -1,3 +1,5 @@
+import CaseDirectory from "@/components/finance/CaseDirectory";
+import GlossairePage from "@/components/pages/GlossairePage";
 import HappyScribeLink from "@/components/finance/HappyScribeLink";
 import { ToolExercise, LabDirectoryLink } from '@/components/finance/LabToolLinks';
 import InsightLinks from '@/components/blog/InsightLinks';
@@ -82,6 +84,8 @@ async function localizedTree(node: ReactNode, locale: TargetLocale): Promise<Rea
   if (element.type === InsightLinks) return <InsightLinks locale={locale} path={original.path as string} />;
   if (element.type === ToolExercise) return <ToolExercise slug={original.slug as string} locale={locale} />;
   if (element.type === LabDirectoryLink) return <LabDirectoryLink locale={locale} />;
+  if (element.type === GlossairePage) return <GlossairePage locale={locale} />;
+  if (element.type === CaseDirectory) return <CaseDirectory locale={locale} />;
   if (element.type === HappyScribeLink) return <HappyScribeLink locale={locale} />;
   if (element.type === ToolFeatureEvidence) return <ToolFeatureEvidence slug={original.slug as string} locale={locale} />;
   if (element.type === CategoryEditorial) return <CategoryEditorial slug={original.slug as string} locale={locale} />;

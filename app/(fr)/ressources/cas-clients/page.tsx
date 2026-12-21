@@ -1,10 +1,8 @@
-import HappyScribeLink from "@/components/finance/HappyScribeLink";
+import CaseDirectory from "@/components/finance/CaseDirectory";
 import { Metadata } from "next";
 import { TRUSTFOLIO_REVIEW_COUNT, trustfolioScore } from "@/lib/content/facts";
 import { Locale } from "@/lib/i18n";
-import type { CmsNavItem } from "@/lib/static-content";
 import { buildMetadata } from "@/lib/metadata";
-import { getCmsNavigation } from "@/lib/static-content";
 import PageLayout from "@/components/PageLayout";
 import Breadcrumb from "@/components/Breadcrumb";
 import Link from "next/link";
@@ -50,7 +48,7 @@ function CasClientsPageContent({ locale }: { locale: Locale }) {
   return (
     <PageLayout locale={locale}>
       {/* Hero Section */}
-      <section className="site-hero bg-background pt-32 pb-16">
+      <section className="site-hero bg-background pt-32 pb-4">
         <div className="container">
           <Breadcrumb
             locale={locale}
@@ -60,21 +58,7 @@ function CasClientsPageContent({ locale }: { locale: Locale }) {
             ]}
           />
           <div className="max-w-3xl">
-            <h1 className="text-4xl lg:text-5xl font-bold font-heading text-foreground mb-6">
-              {locale === "fr"
-                ? "Nos cas clients"
-                : locale === "en"
-                ? "Our case studies"
-                : "Nuestros casos de estudio"}
-            </h1>
-            <p className="text-lg text-muted-foreground leading-relaxed">
-              {locale === "fr"
-                ? "Découvrez comment nous avons accompagné PME, startups et scale-ups dans leur croissance financière."
-                : locale === "en"
-                ? "Discover how we have supported SMEs, startups and scale-ups in their financial growth."
-                : "Descubra cómo hemos apoyado a PYMEs, startups y scale-ups en su crecimiento financiero."}
-            </p>
-            <div className="mt-4"><HappyScribeLink locale={locale} /></div>
+            <CaseDirectory locale={locale} />
           </div>
         </div>
       </section>
@@ -138,6 +122,5 @@ function CasClientsPageContent({ locale }: { locale: Locale }) {
 }
 
 export default async function Page() {
-  const cmsNavigation = await getCmsNavigation("fr");
   return <CasClientsPageContent locale="fr" />;
 }

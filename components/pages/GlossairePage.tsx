@@ -1,148 +1,70 @@
 import Link from "next/link";
 import { getGlossaryPages } from "@/lib/content/glossary-entries";
-import { glossaryHref } from "@/lib/path-localization";
-import { Locale } from "@/lib/i18n";
+import { getGlossaryContent } from "@/lib/content/glossary";
+import { editorialText } from "@/lib/content/editorial-text";
+import { parityHref } from "@/lib/locale-route-map";
+import type { Locale } from "@/lib/i18n";
 import PageLayout from "@/components/PageLayout";
 import Breadcrumb from "@/components/Breadcrumb";
 import CTASection from "@/components/CTASection";
 import GlossaryLetterIndex from "@/components/GlossaryLetterIndex";
-import type { StrapiGlossaryTerm, CmsNavItem } from "@/lib/static-content";
+import type { CmsNavItem, StrapiGlossaryTerm } from "@/lib/static-content";
 
-const content: Record<
-  Locale,
-  {
-    resourcesLabel: string;
-    resourcesHref: string;
-    breadcrumbLabel: string;
-    h1: string;
-    intro: string;
-    comingSoon: string;
-  }
-> = {
-  fr: {
-    resourcesLabel: "Ressources",
-    resourcesHref: "/ressources",
-    breadcrumbLabel: "Glossaire",
-    h1: "Glossaire financier",
-    intro:
-      "Retrouvez les définitions des termes clés de la finance d'entreprise, du pilotage financier et de la gestion de trésorerie.",
-    comingSoon:
-      "Notre glossaire est en cours de construction. Revenez bientôt pour découvrir nos définitions financières.",
-  },
-  en: {
-    resourcesLabel: "Resources",
-    resourcesHref: "/en/resources",
-    breadcrumbLabel: "Glossary",
-    h1: "Financial glossary",
-    intro:
-      "Find definitions of key terms in corporate finance, financial management and cash management. Our glossary covers the essential vocabulary used by CFOs, founders, and investors — from EBITDA, cash burn, and working capital to cap table, runway, SaaS metrics like MRR and ARR, and fundraising instruments such as BSPCE and SAFE notes. Each definition is written by a practising CFO and contextualised for startups and growth-stage companies.",
-    comingSoon:
-      "Our glossary is under construction. Come back soon to discover our financial definitions.",
-  },
-  es: {
-    resourcesLabel: "Recursos",
-    resourcesHref: "/es/recursos",
-    breadcrumbLabel: "Glosario",
-    h1: "Glosario financiero",
-    intro:
-      "Encuentre las definiciones de los términos clave de las finanzas corporativas, la gestión financiera y la gestión de tesorería.",
-    comingSoon:
-      "Nuestro glosario está en construcción. Vuelva pronto para descubrir nuestras definiciones financieras.",
-  },
+const copy = {
+  fr: ["Ressources", "Glossaire", "Glossaire financier", "Combien de mois de trésorerie vous reste-t-il ? Combien coûte un nouveau client ? Retrouvez les définitions et vérifiez les calculs sur des exemples fictifs."],
+  en: ["Resources", "Glossary", "Financial glossary", "How long will your cash last? What does it cost to acquire a customer? Look up the terms and check the maths with illustrative examples."],
+  es: ["Recursos", "Glosario", "Glosario financiero", "¿Cuántos meses de caja le quedan? ¿Cuánto cuesta captar a un cliente? Consulte las definiciones y compruebe los cálculos con ejemplos ficticios."],
 };
 
-export default function GlossairePage({
-  locale,
-  terms = [],
-  cmsNavigation,
-}: {
+export default function GlossairePage({ locale, cmsNavigation, terms }: {
   locale: Locale;
-  terms?: StrapiGlossaryTerm[];
   cmsNavigation?: CmsNavItem[];
+  terms?: StrapiGlossaryTerm[];
 }) {
-  const t = content[locale];
-  // Les fiches détaillées n'existent qu'en français et, depuis TRAFIC-01, en
-  // anglais pour trois d'entre elles. L'espagnol n'en a aucune.
-  const fichesDetaillees = locale === "es" ? [] : [
-    ...getGlossaryPages(locale),
-    ...(locale === "fr" ? [{ slug: "daf", title: "DAF : définition, rôle et missions" }] : []),
-  ];
-  const hasTerms = terms && terms.length > 0;
-
-  return (
-    <PageLayout locale={locale} cmsNavigation={cmsNavigation}>
-      {/* Hero */}
-      <section className="site-hero bg-background pt-32 pb-16">
-        <div className="container">
-          <Breadcrumb
-            locale={locale}
-            items={[
-              { label: t.resourcesLabel, href: t.resourcesHref },
-              { label: t.breadcrumbLabel },
-            ]}
-          />
-          <h1 className="text-4xl lg:text-5xl font-bold font-heading text-foreground max-w-2xl mb-6">
-            {t.h1}
-          </h1>
-          <p className="text-lg text-muted-foreground max-w-2xl leading-relaxed">
-            {t.intro}
-          </p>
-        </div>
+  const [resources, label, title, intro] = copy[locale];
+  const href = (path: string) => parityHref(path, locale);
+  const url = "https://www.iteradvisors.com" + href("/ressources/glossaire");
+  const content = getGlossaryContent(locale);
+  const items = (terms ?? content.terms).map(({slug, title, definition}) => {
+    const guide = content.terms.find(t => t.slug === slug)?.guide;
+    return {slug, title, definition: definition ?? "", guide: guide && href("/ressources/glossaire/" + guide)};
+  }).sort((a,b) => a.title.localeCompare(b.title, locale));
+  const guides = getGlossaryPages("fr").map(page => ({
+    title: (locale === "fr" ? page.title : editorialText(page.title, locale)).replaceAll(" — ", " · "),
+    href: href("/ressources/glossaire/" + page.slug),
+  }));
+  guides.push({ title: {fr:"Quel est le rôle du DAF ?", en:"What does a CFO do?", es:"¿Qué hace un director financiero?"}[locale], href: href("/daf-externalise/metier") });
+  const practice = {
+    fr: ["Avant de signer un devis", "Une commande en attente de facture peut déjà engager le budget. Vérifiez le montant disponible et qui peut autoriser la dépense.", "Tester un devis dans le LAB IA", "Comment un DAF externalisé organise le suivi mensuel"],
+    en: ["Before you approve a quote", "An open order may already tie up part of your budget. Check what is available and who can approve the purchase.", "Test a quote in the AI LAB", "How a fractional CFO manages monthly reporting"],
+    es: ["Antes de aceptar un presupuesto", "Un pedido pendiente de facturar puede comprometer parte del presupuesto. Compruebe cuánto queda y quién puede autorizar la compra.", "Simular una compra en el LAB IA", "Cómo organiza un CFO externo el seguimiento mensual"],
+  }[locale];
+  const schema = {
+    "@context": "https://schema.org", "@type":"DefinedTermSet", "@id": url + "#glossary",
+    url, name:title, inLanguage:locale, publisher:{"@id":"https://www.iteradvisors.com/#organization"},
+    hasDefinedTerm: items.map(t => ({
+      "@type":"DefinedTerm", name:t.title, description:t.definition,
+      url: url + "#term-" + t.slug, inDefinedTermSet:{"@id":url + "#glossary"},
+    })),
+  };
+  return <PageLayout locale={locale} cmsNavigation={cmsNavigation}>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(schema).replace(/</g,"\\u003c")}} />
+    <section className="site-hero bg-background pt-32 pb-8">
+      <div className="container max-w-3xl">
+        <Breadcrumb locale={locale} items={[{label:resources, href:href("/ressources")}, {label}]} />
+        <h1 className="text-4xl lg:text-5xl font-bold font-heading mb-5">{title}</h1>
+        <p className="text-lg text-muted-foreground leading-relaxed">{intro}</p>
+      </div>
+    </section>
+    <div className="container max-w-3xl pt-7 pb-16">
+      <GlossaryLetterIndex locale={locale} terms={items} guides={guides} />
+      <section className="mt-10 border-t border-border pt-7">
+        <h2 className="font-heading text-2xl font-bold mb-3">{practice[0]}</h2>
+        <p className="leading-relaxed text-muted-foreground mb-3">{practice[1]}</p>
+        <Link className="flex items-center min-h-11 text-iter-violet underline underline-offset-4" href={href("/ressources/ia-finance#budget")}>{practice[2]}</Link>
+        <Link className="flex items-center min-h-11 text-iter-violet underline underline-offset-4" href={href("/daf-externalise")}>{practice[3]}</Link>
       </section>
-
-      {hasTerms ? (
-        <section className="site-section bg-background py-12 lg:py-24">
-          <div className="container max-w-3xl">
-            <GlossaryLetterIndex terms={terms} locale={locale} />
-          </div>
-        </section>
-      ) : (
-        <section className="site-section bg-background py-24 lg:py-16">
-          <div className="container max-w-3xl text-center">
-            <div className="site-card border border-border/50 rounded-2xl p-12">
-              <p className="text-muted-foreground leading-relaxed">
-                {t.comingSoon}
-              </p>
-            </div>
-          </div>
-        </section>
-      )}
-
-      {/* SEO-AUD-0824 §3 (2026-08-24) — cinq fiches détaillées du glossaire
-          n'avaient aucun lien entrant sur tout le site : le hub affichait ses
-          termes avec leur définition, sans jamais mener aux fiches.
-
-          TRAFIC-01 (2026-08-31) — trois fiches ont désormais une version
-          anglaise servie ; le hub anglais les liste à son tour. L'espagnol
-          n'en a toujours aucune. */}
-      {fichesDetaillees.length > 0 && (
-        <section className="site-section bg-muted/20 py-12 lg:py-16">
-          <div className="container max-w-3xl">
-            <h2 className="text-2xl lg:text-3xl font-bold font-heading text-foreground mb-3">
-              {locale === "fr" ? "Fiches détaillées" : "In-depth entries"}
-            </h2>
-            <p className="text-muted-foreground leading-relaxed mb-8">
-              {locale === "fr"
-                ? "Certaines notions méritent plus qu'une définition : mode de calcul, seuils d'alerte et leviers d'action."
-                : "Some terms deserve more than a definition: how they are calculated, when they signal trouble, and what to do about them."}
-            </p>
-            <ul className="grid sm:grid-cols-2 gap-3 list-none pl-0">
-              {fichesDetaillees.map((page) => (
-                <li key={page.slug}>
-                  <Link
-                    href={glossaryHref(locale, page.slug)}
-                    className="block rounded-xl border border-border/50 bg-background px-4 py-3 text-sm font-medium text-foreground hover:border-iter-violet/40 hover:text-iter-violet transition-colors"
-                  >
-                    {page.title}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
-      )}
-
-      <CTASection locale={locale} />
-    </PageLayout>
-  );
+    </div>
+    <CTASection locale={locale} />
+  </PageLayout>;
 }
