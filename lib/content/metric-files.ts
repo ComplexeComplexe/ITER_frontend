@@ -17,6 +17,16 @@ export const sources = {
   committed: ["Oracle","https://docs.oracle.com/cd/E41948_01/fscm92pbh1/eng/fscm/fscc/task_CreatingandReviewingBudgetOverviewInquiries-9f22c4.html"],
   nrr: ["Stripe","https://stripe.com/fr/resources/more/net-revenue-retention"],
   debt: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/valuation/net-debt/"],
+  factoring: ["Bpifrance Création","https://bpifrance-creation.fr/encyclopedie/financements/credits-a-court-terme/laffacturage-renforcer-tresorerie-lentreprise"],
+  capex: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/career/most-confusing-corporate-finance-terms/"],
+  unit: ["Bpifrance Création","https://bpifrance-creation.fr/encyclopedie/letude-marche/determiner-sa-strategie/comment-fixer-ses-prix-projet-creation"],
+  vesting: ["Stripe","https://stripe.com/fr/resources/more/founder-vesting"],
+  fund: ["Bpifrance Création","https://bpifrance-creation.fr/fonds-roulement"],
+  markup: ["Bpifrance Création","https://bpifrance-creation.fr/taux-marque"],
+  gross: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/accounting/gross-profit/"],
+  dscr: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/commercial-lending/debt-service-coverage-ratio/"],
+  recon: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/accounting/bank-reconciliation/"],
+  fcf: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/valuation/fcf-formula-free-cash-flow/"],
 };
 
 export function metricFile(id: Metric, locale: Locale) {

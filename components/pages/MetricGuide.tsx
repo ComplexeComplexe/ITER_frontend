@@ -11,6 +11,15 @@ import Breadcrumb from "@/components/Breadcrumb";
 import MetricSimulator from "@/components/finance/MetricSimulator";
 
 const links = {
+  factoring: [metricPaths.factoring.fr,"Simuler une avance d’affacturage","Estimate a factoring advance","Simular un anticipo de factoring"],
+  fund: [metricPaths.fund.fr,"Calculer le fonds de roulement","Calculate net working capital","Calcular el fondo de maniobra"],
+  debt: [metricPaths.debt.fr,"Calculer la dette nette","Calculate net debt","Calcular la deuda neta"],
+  capex: [metricPaths.capex.fr,"Comparer achat et location","Compare buying and renting","Comparar compra y alquiler"],
+  fcf: [metricPaths.fcf.fr,"Calculer le free cash flow","Calculate free cash flow","Calcular el flujo de caja libre"],
+  dscr: [metricPaths.dscr.fr,"Tester la couverture de la dette","Check debt coverage","Simular la cobertura de la deuda"],
+  cost: [metricPaths.unit.fr,"Chiffrer le coût de revient","Work out unit cost","Calcular el coste unitario"],
+  price: [metricPaths.markup.fr,"Distinguer marge et marque","Compare margin and markup","Comparar márgenes sobre ventas y coste"],
+  gross: [metricPaths.gross.fr,"Calculer la marge brute","Calculate gross margin","Calcular el margen bruto"],
   cash: ["/ressources/blog/reduire-bfr-7-leviers-actionnables","Réduire son BFR","Reduce working capital needs","Reducir las necesidades de circulante"],
   budget: ["/ressources/blog/suivi-budgetaire-mensuel","Suivre le budget chaque mois","Track your monthly budget","Controlar el presupuesto mensual"],
   treasury: ["/services/previsionnel-tresorerie","Prévoir ses encaissements","Forecast cash receipts","Prever los cobros"],
@@ -27,10 +36,14 @@ const links = {
   committed: [metricPaths.committed.fr,"Vérifier le budget engagé","Review committed costs","Revisar el gasto comprometido"],
 };
 const nextLinks: Record<Metric, (keyof typeof links)[]> = {
-  dso:["cash","treasury"], breakeven:["budget","control"],
+  factoring:["client","treasury","fund"], capex:["fcf","budget"], unit:["price","threshold","control"],
+  vesting:["startup","audit"], fund:["cash","cycle","treasury"], markup:["cost","gross"],
+  gross:["price","control"], dscr:["debt","fcf","treasury"], recon:["treasury","budget"],
+  fcf:["capex","dscr","treasury"],
+  dso:["factoring","cash","treasury"], breakeven:["budget","control"],
   dpo:["cycle","treasury"], ageing:["client","cash"], cycle:["client","supplier","treasury"],
   contribution:["threshold","control"], variance:["committed","budget","control"],
-  committed:["lab","budget"], nrr:["recurring","startup"], debt:["earnings","audit"],
+  committed:["lab","budget"], nrr:["recurring","startup"], debt:["dscr","earnings","audit"],
 };
 const copy = {
   fr: ["Ressources","Glossaire","Exemple fictif","Télécharger la fiche Markdown"],
