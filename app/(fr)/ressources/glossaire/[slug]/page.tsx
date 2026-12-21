@@ -1,3 +1,5 @@
+import { findMetric, metrics, metricSlug } from "@/lib/content/metric-routes";
+import MetricGuide, { metricMetadata } from "@/components/pages/MetricGuide";
 import { notFound } from "next/navigation";
 import { Metadata } from "next";
 import GlossaryEntryPage from "@/components/pages/GlossaryEntryPage";
@@ -31,6 +33,8 @@ const validSlugs = getGlossaryPages("fr").map(entry => entry.slug);
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
+  const id = findMetric(slug, "fr");
+  if (id) return metricMetadata(id, "fr");
   const content = getGlossaryEntryContent("fr", slug);
   if (!content) {
     return {
@@ -64,11 +68,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 }
 
 export async function generateStaticParams() {
-  return validSlugs.map((slug) => ({ slug }));
+  return [...validSlugs, ...metrics.map(id => metricSlug(id, "fr"))].map((slug) => ({ slug }));
 }
 
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
+  const id = findMetric(slug, "fr");
+  if (id) return <MetricGuide id={id} locale="fr"/>;
   const content = getGlossaryEntryContent("fr", slug);
   if (!content) {
     notFound();

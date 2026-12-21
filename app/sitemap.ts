@@ -1,3 +1,4 @@
+import { metricPaths, revision as metricRevision } from "@/lib/content/metric-routes";
 import { finalPublicPath } from "@/lib/url-migration";
 import localeAliases from "@/lib/content/editorial-locales/aliases.json";
 import registry from "@/lib/content/editorial-locales/registry.json";
@@ -545,6 +546,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   };
   for (const locale of ["en", "es"]) {
     entries.push({ url: `${BASE}/${locale}/services/ley-beckham`, lastModified: "2026-09-05", alternates: beckhamAlternates });
+  }
+
+  for (const paths of Object.values(metricPaths)) {
+    const languages = {"fr-FR": BASE+paths.fr,"en-GB": BASE+paths.en,"es-ES": BASE+paths.es,"x-default": BASE+paths.fr};
+    for (const path of Object.values(paths)) {
+      entries.push({url: BASE+path, lastModified: metricRevision, alternates:{languages}});
+    }
   }
 
   // ── Author pages ──────────────────────────────────────────────────────────
