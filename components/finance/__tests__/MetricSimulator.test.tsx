@@ -49,6 +49,16 @@ describe.each(["fr","en","es"] as const)("Metric cards in %s",locale=>{
 
 it("ties the worked examples to the displayed totals",()=>{
   const examples = {
+    netcash:[110000,38000,72000],
+    leverage:[50000,35000,-15000],
+    interest:[180000,60000,3],
+    cutoff:[240000,229000,-11000],
+    covenant:[1200000,1050000,150000],
+    rolling:[1200000,1230000,30000],
+    receivables:[135000,55000,80000],
+    allocation:[14400,6000,-8400],
+    discount:[1000,490,510],
+    forty:[25,12,37],
     day:[800,600,75], convert:[50000,52000,2000], prepaid:[12000,3000,9000],
     accrued:[8000,8400,400], "cap-table":[100000,125000,64], fixed:[500,1000,1500],
     safety:[125000,100000,20], stock:[90000,150000,6], sensitivity:[20000,12000,8000],

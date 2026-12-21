@@ -2,6 +2,66 @@ import { INTL_LOCALE, type Locale } from "./i18n";
 import type { Metric } from "./content/metric-routes";
 
 export const models = {
+  netcash: {
+    defaults: [95000,15000,38000], limits: [[0,300000,1000],[0,200000,1000],[0,250000,1000]], inputs: "€€€",
+    fr: ["Compte principal créditeur","Autres soldes positifs","Découverts utilisés","Disponibilités","Découverts","Trésorerie nette","Soldes bancaires à la clôture"],
+    en: ["Main account in credit","Other positive balances","Overdrafts drawn","Cash balances","Overdrafts","Net cash position","Bank balances at close of business"],
+    es: ["Cuenta principal con saldo positivo","Otros saldos positivos","Descubiertos utilizados","Saldos disponibles","Descubiertos","Posición neta","Saldos bancarios al cierre"],
+  },
+  leverage: {
+    defaults: [150000,100000,-10], limits: [[10000,500000,5000],[0,400000,5000],[-50,50,1]], inputs: "€€n",
+    fr: ["Marge sur coûts variables","Charges fixes","Variation du volume (%)","Résultat initial","Résultat simulé","Écart de résultat","Effet du volume à prix constant"],
+    en: ["Contribution margin","Fixed costs","Volume change (%)","Original profit","Revised profit","Profit change","Volume effect at constant prices"],
+    es: ["Margen de contribución","Costes fijos","Variación del volumen (%)","Resultado inicial","Resultado simulado","Variación del resultado","Efecto del volumen a precios constantes"],
+  },
+  interest: {
+    defaults: [180000,45000,15000], limits: [[-100000,500000,5000],[1000,100000,1000],[0,100000,1000]], inputs: "€€€",
+    fr: ["Résultat d’exploitation annuel","Intérêts existants","Intérêts supplémentaires","EBIT","Intérêts après emprunt","Couverture","Couverture annuelle des intérêts"],
+    en: ["Annual operating profit","Existing interest","Additional interest","EBIT","Interest after borrowing","Interest cover","Annual interest coverage"],
+    es: ["Resultado de explotación anual","Intereses actuales","Intereses adicionales","EBIT","Intereses tras el préstamo","Cobertura","Cobertura anual de intereses"],
+  },
+  cutoff: {
+    defaults: [240000,18000,7000], limits: [[50000,500000,5000],[0,50000,1000],[0,50000,1000]], inputs: "€€€",
+    fr: ["Ventes enregistrées HT","Prestations du mois suivant","Prestations du mois omises","Avant contrôle","Après contrôle","Correction de chiffre d’affaires","Ventes rattachées au mois"],
+    en: ["Recorded sales excl. VAT","Next month’s work included","This month’s work omitted","Before review","After review","Revenue adjustment","Sales for the closing month"],
+    es: ["Ventas registradas sin IVA","Trabajos del mes siguiente incluidos","Trabajos del mes omitidos","Antes de la revisión","Tras la revisión","Ajuste de ventas","Ventas del mes de cierre"],
+  },
+  covenant: {
+    defaults: [400000,3,1050000], limits: [[50000,1500000,10000],[1,6,1],[0,5000000,10000]], inputs: "€n€",
+    fr: ["EBITDA contractuel","Multiple maximal (×)","Dette nette contractuelle","Plafond de dette nette","Dette nette observée","Marge sous le plafond","Test à la date du contrat"],
+    en: ["Covenant EBITDA","Maximum multiple (×)","Covenant net debt","Net debt ceiling","Actual net debt","Headroom","Test at the measurement date"],
+    es: ["EBITDA según contrato","Múltiplo máximo (×)","Deuda neta según contrato","Límite de deuda neta","Deuda neta real","Margen disponible","Prueba en la fecha pactada"],
+  },
+  rolling: {
+    defaults: [1200000,80000,130000,-20000], limits: [[500000,4000000,10000],[0,400000,5000],[0,400000,5000],[-100000,100000,5000]], inputs: "€€€€",
+    fr: ["Prévision initiale sur 12 mois","Mois sortant prévu","Nouveau mois ajouté","Révision des 11 mois communs","Ancien horizon","Nouvel horizon","Variation totale","Encaissements prévus sur douze mois"],
+    en: ["Previous 12-month forecast","Outgoing month forecast","New month added","Revision to shared 11 months","Previous horizon","New horizon","Total change","Forecast receipts over twelve months"],
+    es: ["Previsión inicial de 12 meses","Mes saliente previsto","Mes nuevo","Revisión de los 11 meses comunes","Horizonte anterior","Nuevo horizonte","Variación total","Cobros previstos en doce meses"],
+  },
+  receivables: {
+    defaults: [75000,60000,52000,3000], limits: [[0,200000,1000],[0,200000,1000],[0,200000,1000],[0,30000,500]], inputs: "€€€€",
+    fr: ["Encours initial","Factures à crédit TTC","Encaissements imputés","Avoirs imputés","Solde avant déductions","Paiements et avoirs","Encours final","Mouvements du compte clients"],
+    en: ["Opening balance","Credit invoices incl. VAT","Receipts allocated","Credit notes applied","Before deductions","Receipts and credits","Closing receivables","Trade receivables reconciliation"],
+    es: ["Saldo inicial","Facturas a crédito con IVA","Cobros aplicados","Abonos aplicados","Antes de deducciones","Cobros y abonos","Saldo final","Movimientos de clientes"],
+  },
+  allocation: {
+    defaults: [24000,60,25], limits: [[1000,100000,500],[0,100,1],[0,100,1]], inputs: "€%%",
+    fr: ["Coût du support","Part des ventes du canal","Part des tickets du canal","Répartition selon les ventes","Répartition selon les tickets","Écart de coût affecté","Support imputé au canal revendeurs"],
+    en: ["Support cost","Channel share of sales","Channel share of tickets","Allocated by sales","Allocated by tickets","Change in allocated cost","Support charged to resellers"],
+    es: ["Coste del soporte","Peso del canal en ventas","Peso del canal en consultas","Reparto por ventas","Reparto por consultas","Variación del coste asignado","Soporte imputado a distribuidores"],
+  },
+  discount: {
+    defaults: [50000,2,30,12], limits: [[1000,200000,1000],[1,10,1],[1,120,1],[0,30,1]], inputs: "€%n%",
+    fr: ["Facture avant escompte","Escompte proposé","Jours d’avance","Taux annuel du crédit","Escompte obtenu","Intérêts du crédit","Gain net estimé","Paiement anticipé sur une base de 360 jours"],
+    en: ["Invoice before discount","Discount offered","Days paid early","Annual borrowing rate","Discount earned","Borrowing cost","Estimated net saving","Early payment on a 360-day basis"],
+    es: ["Factura antes del descuento","Descuento ofrecido","Días de anticipo","Tipo anual del crédito","Descuento obtenido","Intereses del crédito","Ahorro neto estimado","Pago anticipado con base de 360 días"],
+  },
+  forty: {
+    defaults: [2000000,2500000,300000], limits: [[500000,10000000,50000],[500000,10000000,50000],[-1000000,2000000,10000]], inputs: "€€€",
+    fr: ["Chiffre d’affaires précédent","Chiffre d’affaires actuel","Free cash flow actuel","Croissance annuelle","Marge de free cash flow","Score combiné","Croissance et marge du même exercice"],
+    en: ["Prior-year revenue","Current revenue","Current free cash flow","Annual growth","Free cash flow margin","Combined score","Growth and margin for the same year"],
+    es: ["Ingresos del año anterior","Ingresos actuales","Flujo de caja libre actual","Crecimiento anual","Margen de flujo de caja libre","Puntuación conjunta","Crecimiento y margen del mismo ejercicio"],
+  },
   dso: {
     inputs: "€nn",
     defaults: [3600000, 55, 45],
@@ -251,6 +311,20 @@ export const models = {
 // The three output rows are the two plotted measures and the labelled result.
 export function comparison(id: Metric, [a,b,c,d]: number[]) {
   switch (id) {
+    case "netcash": return [a+b,c,a+b-c];
+    case "leverage": return [a-b,a*(100+c)/100-b,a*c/100];
+    case "interest": return [a,b+c,a/(b+c)];
+    case "cutoff": return [a,a-b+c,c-b];
+    case "covenant": return [a*b,c,a*b-c];
+    case "rolling": return [a,a-b+c+d,c-b+d];
+    case "receivables": return [a+b,c+d,a+b-c-d];
+    case "allocation": return [a*b/100,a*c/100,a*(c-b)/100];
+    case "discount": {
+      const saving = a*b/100;
+      const cost = (a-saving)*d*c/36000;
+      return [saving,cost,saving-cost];
+    }
+    case "forty": return [100*(b-a)/a,100*c/b,100*(b-a)/a+100*c/b];
     case "factoring": {
       const advance = a*(100-b)/100;
       return [a,advance,advance-c];
@@ -308,9 +382,10 @@ export function comparison(id: Metric, [a,b,c,d]: number[]) {
 }
 
 export function resultText(id:Metric, locale:Locale, value:number, row:number) {
+  if (id==="forty") return value.toLocaleString(INTL_LOCALE[locale],{maximumFractionDigits:1})+(row===2 ? " pts" : locale==="en" ? "%" : " %");
   if (id==="convert" || (id==="cap-table" && row<2) || id==="vesting" || id==="fte" || (id==="arpu" && row<2)) return value.toLocaleString(INTL_LOCALE[locale]);
   if (id==="day" || id==="unit" || id==="marginal" || id==="arpu") return value.toLocaleString(INTL_LOCALE[locale],{style:"currency",currency:"EUR"});
-  if ((id==="stock" || id==="dscr" || id==="current") && row===2) return value.toLocaleString(INTL_LOCALE[locale],{maximumFractionDigits:3})+" ×";
+  if ((id==="interest" || id==="stock" || id==="dscr" || id==="current") && row===2) return value.toLocaleString(INTL_LOCALE[locale],{maximumFractionDigits:3})+" ×";
   if ((id==="markup" && row<2) || ((id==="cap-table" || id==="safety" || id==="gross" || id==="roic") && row===2))
     return value.toLocaleString(INTL_LOCALE[locale],{maximumFractionDigits:1})+(locale==="en"?"%":" %");
   if (id==="cycle") return value + {fr:" j",en:" d",es:" d"}[locale];

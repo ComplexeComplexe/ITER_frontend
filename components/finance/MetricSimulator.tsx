@@ -20,7 +20,7 @@ export default function MetricSimulator({ id, locale }: { id: Metric; locale: Lo
   const offset = values.length;
   const min = Math.min(0,totals[0],totals[1]);
   const scale = Math.max(1, Math.max(0,totals[0],totals[1])-min);
-  const signed = ["dso","dpo","contribution","variance"].includes(id);
+  const signed = ["dso","dpo","contribution","variance","leverage","rolling","cutoff","allocation"].includes(id);
   const money = euros(locale);
   const display = (i: number) => model.inputs[i]==="n" ? String(values[i])
     : model.inputs[i]==="%" ? values[i]+(locale==="en" ? "%" : " %") : money.format(values[i]);

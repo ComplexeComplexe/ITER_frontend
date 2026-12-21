@@ -26,7 +26,7 @@ describe("Contextual glossary links", () => {
         }
       }
       expect(new Set(targets).size).toBe(targets.length);
-      expect(targets.length).toBeGreaterThanOrEqual(42);
+      expect(targets.length).toBeGreaterThanOrEqual(52);
     }
   });
 });
