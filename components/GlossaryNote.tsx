@@ -28,7 +28,7 @@ export const glossaryNotes: Record<string, Record<Locale, string>> = {
   "/ressources/outils/sage": {
     fr: "Dans Sage, vérifiez les heures machine affectées au [coût complet](/ressources/glossaire/cout-complet) du lot. Divisez ce total par les pièces conformes pour obtenir le [coût de revient unitaire](/ressources/glossaire/cout-revient). Pour une commande supplémentaire, quels frais entrent dans le [coût marginal](/ressources/glossaire/cout-marginal) ?",
     en: "In Sage, check the machine hours used for [absorption costing](/ressources/glossaire/cout-complet). Divide the batch cost by the number of saleable items to find the [unit cost](/ressources/glossaire/cout-revient). For a rush order, which extra costs would you include in [marginal cost](/ressources/glossaire/cout-marginal)?",
-    es: "En Sage, compruebe las horas de máquina imputadas al [coste completo](/ressources/glossaire/cout-complet) del lote. Divida el total entre las piezas aptas para la venta para hallar el [coste unitario](/ressources/glossaire/cout-revient). ¿Qué gastos adicionales entrarían en el [coste marginal](/ressources/glossaire/cout-marginal) de un pedido urgente?",
+    es: "En Sage, compruebe las horas de máquina imputadas al [coste completo](/ressources/glossaire/cout-complet) del lote. Divida el total entre las unidades aptas para la venta para hallar el [coste unitario](/ressources/glossaire/cout-revient). ¿Qué gastos adicionales entrarían en el [coste marginal](/ressources/glossaire/cout-marginal) de un pedido urgente?",
   },
   "/ressources/outils/pleo": {
     fr: "Avant d’interpréter un dépassement dans Pleo, comparez les frais au [budget flexible](/ressources/glossaire/budget-flexible) calculé sur le nombre réel d’expéditions.",
