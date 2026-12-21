@@ -1,7 +1,7 @@
 ---
 name: "Fixed and variable costs"
-title: "Fixed costs and variable costs explained | Iter Advisors"
-headline: "How do you split fixed and variable costs on one invoice?"
+title: "Fixed and variable costs in business | Iter Advisors"
+headline: "How do fixed and variable costs differ in business?"
 summary: "Separate the monthly fee from usage charges. Find the volume at which a higher fixed fee pays for itself through a lower unit price."
 ---
 Fixed costs stay the same over a given range of activity. Variable costs move with usage. One supplier bill can contain both.

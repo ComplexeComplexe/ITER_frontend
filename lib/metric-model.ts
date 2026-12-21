@@ -2,6 +2,66 @@ import { INTL_LOCALE, type Locale } from "./i18n";
 import type { Metric } from "./content/metric-routes";
 
 export const models = {
+  creditline: {
+    defaults: [300000,180000,95000], limits: [[10000,1000000,5000],[0,800000,5000],[0,500000,5000]], inputs: "€€€",
+    fr: ["Plafond contractuel","Encours tiré","Nouveau tirage demandé","Plafond","Encours après demande","Solde disponible ou manque","Utilisation de la ligne"],
+    en: ["Facility limit","Already drawn","Requested drawdown","Limit","Balance after drawdown","Headroom or shortfall","Use of the facility"],
+    es: ["Límite contratado","Saldo dispuesto","Nueva disposición","Límite","Saldo tras la disposición","Disponible o déficit","Uso de la póliza"],
+  },
+  absorption: {
+    defaults: [36,48000,2400,2], limits: [[1,250,1],[0,200000,1000],[100,10000,100],[1,10,1]], inputs: "€€nn",
+    fr: ["Coût direct et variable par pièce","Frais fixes de production","Heures machine de référence","Heures par pièce","Coût avant frais fixes","Frais fixes par pièce","Coût complet de production","Coûts unitaires"],
+    en: ["Direct and variable cost per unit","Fixed production overhead","Budgeted machine hours","Hours per unit","Cost before fixed overhead","Overhead per unit","Full production cost","Cost per unit"],
+    es: ["Coste directo y variable por unidad","Costes fijos de producción","Horas máquina previstas","Horas por pieza","Coste antes de fijos","Fijos por pieza","Coste completo de producción","Costes unitarios"],
+  },
+  flex: {
+    defaults: [8000,4,3200,21600], limits: [[0,50000,500],[1,30,1],[100,10000,100],[0,100000,100]], inputs: "€€n€",
+    fr: ["Frais fixes mensuels","Coût variable prévu par envoi","Envois réels","Dépense réelle","Budget au volume réel","Dépense constatée","Écart après ajustement","Coût mensuel des expéditions"],
+    en: ["Monthly fixed costs","Budgeted cost per shipment","Actual shipments","Actual spend","Flexed budget","Actual cost","Spending variance","Monthly dispatch costs"],
+    es: ["Costes fijos mensuales","Coste previsto por envío","Envíos reales","Gasto real","Presupuesto ajustado","Coste real","Desviación tras el ajuste","Coste mensual de envíos"],
+  },
+  yearend: {
+    defaults: [1200000,870000,380000], limits: [[100000,5000000,10000],[0,5000000,10000],[0,2000000,10000]], inputs: "€€€",
+    fr: ["Budget annuel de dépenses","Réalisé cumulé","Dépenses restant à prévoir","Budget initial","Atterrissage estimé","Écart au budget","Dépenses à fin décembre"],
+    en: ["Annual cost budget","Actuals to date","Forecast remaining costs","Original budget","Year-end forecast","Variance to budget","Expenses to December"],
+    es: ["Presupuesto anual de gastos","Gasto real acumulado","Gasto pendiente previsto","Presupuesto inicial","Previsión de cierre","Desviación prevista","Gastos hasta diciembre"],
+  },
+  cohort: {
+    defaults: [120,15,45], limits: [[1,500,1],[0,300,1],[0,500,1]], inputs: "nnn",
+    fr: ["Actifs sans interruption","Revenus après une pause","Absents au mois 3","Clients au départ","Actifs au mois 3","Rétention au mois 3","Clients de la cohorte de janvier"],
+    en: ["Continuously active","Reactivated after a break","Inactive in month 3","Starting customers","Active in month 3","Month 3 retention","January customer cohort"],
+    es: ["Activos sin interrupción","Reactivados tras una pausa","Inactivos en el mes 3","Clientes iniciales","Activos en el mes 3","Retención en el mes 3","Cohorte de enero"],
+  },
+  equity: {
+    defaults: [5000000,1200000,300000], limits: [[500000,20000000,100000],[0,5000000,50000],[0,5000000,50000]], inputs: "€€€",
+    fr: ["Valeur d’entreprise","Dette retenue","Trésorerie retenue","Valeur d’entreprise","Dette nette","Valeur des titres","Passage à la valeur de 100 % des titres"],
+    en: ["Enterprise value","Agreed debt","Eligible cash","Enterprise value","Net debt","Equity value","Bridge to 100% of equity"],
+    es: ["Valor de empresa","Deuda acordada","Caja incluida","Valor de empresa","Deuda neta","Valor de las acciones","Valor del 100 % del capital"],
+  },
+  adjusted: {
+    defaults: [480000,60000,25000], limits: [[-500000,3000000,5000],[0,400000,5000],[0,400000,5000]], inputs: "€€€",
+    fr: ["EBITDA de départ","Charges à réintégrer","Produits à retirer","EBITDA initial","Ajustement net","EBITDA retraité","Rapprochement des retraitements"],
+    en: ["Starting EBITDA","Expenses added back","Income removed","Original EBITDA","Net adjustment","Adjusted EBITDA","EBITDA reconciliation"],
+    es: ["EBITDA de partida","Gastos que se suman","Ingresos que se restan","EBITDA inicial","Ajuste neto","EBITDA ajustado","Conciliación de ajustes"],
+  },
+  targetwc: {
+    defaults: [3600000,45,390000], limits: [[360000,18000000,36000],[-60,180,1],[-300000,2500000,5000]], inputs: "€n€",
+    fr: ["Chiffre d’affaires annuel HT","Besoin cible en jours de ventes","BFR observé","BFR normatif","BFR constaté","Écart au niveau cible","BFR sur une base de 360 jours"],
+    en: ["Annual sales excluding VAT","Target days of sales","Actual operating working capital","Normalised target","Actual balance","Actual less target","Working capital on a 360-day basis"],
+    es: ["Ventas anuales sin IVA","Objetivo en días de ventas","Circulante operativo real","Objetivo normalizado","Saldo observado","Saldo menos objetivo","Circulante con base de 360 días"],
+  },
+  sod: {
+    defaults: [9,4,2], limits: [[1,200,1],[0,200,1],[0,100,1]], inputs: "nnn",
+    fr: ["Création fournisseur seule","Validation de paiement seule","Personnes avec les deux droits","Peuvent créer","Peuvent valider","Cumuls à examiner","Habilitations effectives par personne"],
+    en: ["Supplier creation only","Payment approval only","People with both rights","Can create","Can approve","Overlaps to review","Effective permissions per person"],
+    es: ["Solo alta de proveedores","Solo aprobación de pagos","Personas con ambos permisos","Pueden dar de alta","Pueden aprobar","Coincidencias que revisar","Permisos efectivos por persona"],
+  },
+  trail: {
+    defaults: [92,5,3], limits: [[1,500,1],[0,100,1],[0,100,1]], inputs: "nnn",
+    fr: ["Dossiers complets","Sans justificatif source","Avec justificatif mais sans décision","Dossiers testés","Dossiers incomplets","Taux de dossiers complets","Traçabilité des factures"],
+    en: ["Complete records","Missing source document","Source present but decision missing","Records tested","Incomplete records","Complete record rate","Invoice traceability"],
+    es: ["Expedientes completos","Sin documento original","Con documento pero sin decisión","Expedientes revisados","Expedientes incompletos","Porcentaje completo","Trazabilidad de las facturas"],
+  },
   netcash: {
     defaults: [95000,15000,38000], limits: [[0,300000,1000],[0,200000,1000],[0,250000,1000]], inputs: "€€€",
     fr: ["Compte principal créditeur","Autres soldes positifs","Découverts utilisés","Disponibilités","Découverts","Trésorerie nette","Soldes bancaires à la clôture"],
@@ -311,6 +371,16 @@ export const models = {
 // The three output rows are the two plotted measures and the labelled result.
 export function comparison(id: Metric, [a,b,c,d]: number[]) {
   switch (id) {
+    case "creditline": return [a,b+c,a-b-c];
+    case "absorption": return [a,b*d/c,a+b*d/c];
+    case "flex": return [a+b*c,d,d-a-b*c];
+    case "yearend": return [a,b+c,b+c-a];
+    case "cohort": return [a+b+c,a+b,100*(a+b)/(a+b+c)];
+    case "equity": return [a,b-c,a-b+c];
+    case "adjusted": return [a,b-c,a+b-c];
+    case "targetwc": return [a*b/360,c,c-a*b/360];
+    case "sod": return [a+c,b+c,c];
+    case "trail": return [a+b+c,b+c,100*a/(a+b+c)];
     case "netcash": return [a+b,c,a+b-c];
     case "leverage": return [a-b,a*(100+c)/100-b,a*c/100];
     case "interest": return [a,b+c,a/(b+c)];
@@ -382,9 +452,14 @@ export function comparison(id: Metric, [a,b,c,d]: number[]) {
 }
 
 export function resultText(id:Metric, locale:Locale, value:number, row:number) {
+  if (id==="cohort" || id==="trail") {
+    if (row<2) return value.toLocaleString(INTL_LOCALE[locale]);
+    return value.toLocaleString(INTL_LOCALE[locale],{maximumFractionDigits:1})+(locale==="en" ? "%" : " %");
+  }
+  if (id==="sod") return value.toLocaleString(INTL_LOCALE[locale]);
   if (id==="forty") return value.toLocaleString(INTL_LOCALE[locale],{maximumFractionDigits:1})+(row===2 ? " pts" : locale==="en" ? "%" : " %");
   if (id==="convert" || (id==="cap-table" && row<2) || id==="vesting" || id==="fte" || (id==="arpu" && row<2)) return value.toLocaleString(INTL_LOCALE[locale]);
-  if (id==="day" || id==="unit" || id==="marginal" || id==="arpu") return value.toLocaleString(INTL_LOCALE[locale],{style:"currency",currency:"EUR"});
+  if (id==="absorption" || id==="day" || id==="unit" || id==="marginal" || id==="arpu") return value.toLocaleString(INTL_LOCALE[locale],{style:"currency",currency:"EUR"});
   if ((id==="interest" || id==="stock" || id==="dscr" || id==="current") && row===2) return value.toLocaleString(INTL_LOCALE[locale],{maximumFractionDigits:3})+" ×";
   if ((id==="markup" && row<2) || ((id==="cap-table" || id==="safety" || id==="gross" || id==="roic") && row===2))
     return value.toLocaleString(INTL_LOCALE[locale],{maximumFractionDigits:1})+(locale==="en"?"%":" %");

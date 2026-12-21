@@ -15,3 +15,7 @@ L’entreprise rembourse aussi 80 000 € de capital et verse 25 000 € de divi
 ## Peut-on comparer deux exercices directement ?
 
 Vérifiez le classement des intérêts et le périmètre des investissements. Un report du paiement de la machine en janvier améliorerait le FCF de décembre de 45 000 € sans changer le coût du projet. Comparez les dates de règlement avec les engagements déjà signés.
+
+## Comment repérer un double comptage du BFR ?
+
+Si les clients doivent 15 000 € de plus à la clôture, le tableau des flux tient déjà compte de ce décalage dans les 180 000 €. Le retirer une seconde fois ramènerait à tort le FCF à 100 000 €. Pour estimer le [cash burn](/ressources/glossaire/cash-burn-runway), reprenez ensuite les encaissements et décaissements mois par mois.

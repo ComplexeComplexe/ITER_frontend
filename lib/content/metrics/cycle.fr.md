@@ -1,7 +1,7 @@
 ---
 name: "Cash conversion cycle (CCC)"
 title: "Cash conversion cycle et calcul | Iter Advisors"
-headline: "Combien de jours faut-il financer une commande ?"
+headline: "Comment calculer le cycle de trésorerie (cash conversion cycle) ?"
 summary: "Le cycle de conversion de trésorerie mesure le délai entre paiement des fournisseurs et encaissement des ventes. Simulez les jours à financer."
 ---
 Un grossiste garde ses produits 50 jours en stock. Ses clients paient 45 jours après la vente et ses fournisseurs lui accordent 30 jours à partir de la livraison.

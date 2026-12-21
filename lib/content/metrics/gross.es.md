@@ -15,3 +15,7 @@ Si el recuento confirma solo 30.000 € de existencias finales, el margen baja a
 ## ¿Cómo explicar la caída al equipo comercial?
 
 Compara dos meses por producto. Separa el precio neto tras descuentos, el coste de compra y el peso de cada referencia. Vender una mayor proporción de artículos con poco margen puede reducir el porcentaje global sin cambiar los precios.
+
+## ¿Qué precio mantiene un margen bruto del 45 % si suben los costes?
+
+Si el coste de las mismas ventas pasa a 121.000 €, hay que facturar **220.000 €** para mantener el 45 % de margen (121.000 ÷ 0,55). Antes de cambiar la tarifa, distinga entre [margen sobre ventas y sobre coste](/es/recursos/glosario/margen-sobre-ventas-y-coste). Sumar el 45 % al coste daría solo 175.450 €.

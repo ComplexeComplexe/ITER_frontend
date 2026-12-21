@@ -15,3 +15,7 @@ Dans ce plan, aucune option n’est acquise au mois 11. Au premier anniversaire,
 ## Ces options sont-elles déjà des actions ?
 
 L’acquisition donne ici le droit d’exercer les options. Vérifiez le prix d’exercice, le délai après départ et les clauses d’accélération avant de mettre à jour le tableau de capitalisation. Le simulateur suppose une présence continue et aucune accélération.
+
+## Combien faut-il verser pour exercer les 1 800 options ?
+
+À 2 € par action et à raison d’une action par option, exercer les 1 800 options exige **3 600 €**, hors frais et fiscalité. Avec 1 000 € disponibles, un exercice partiel autorisé porterait sur 500 actions. Pour des [BSPCE ou des BSA](/ressources/glossaire/bspce-bsa), vérifiez la parité prévue au contrat.

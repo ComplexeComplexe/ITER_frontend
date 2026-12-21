@@ -15,3 +15,7 @@ Dans cet exemple, le client règle la totalité et le factor libère les 10 000 
 ## Que demander avant de signer ?
 
 Faites chiffrer le même lot pour un paiement à 30 puis à 60 jours. Vérifiez le plafond d’avance, les factures exclues, les intérêts supplémentaires et qui supporte un impayé. Confirmez surtout le jour où les fonds seront disponibles.
+
+## Combien de factures faut-il céder pour couvrir la paie ?
+
+En supposant les frais fixes à 1 000 € et la retenue à 10 %, il faut céder au moins (92 000 + 1 000) ÷ 0,90, soit **103 334 €** arrondis à l’euro supérieur. Confirmez le montant éligible. Si la cession réduit les créances au bilan, le [DSO](/ressources/glossaire/dso-delai-paiement-client) peut baisser sans que les clients paient plus tôt.

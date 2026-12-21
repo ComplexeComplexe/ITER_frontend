@@ -15,3 +15,7 @@ Sin las existencias, el resto del activo corriente cubre el 90 % del pasivo corr
 ## ¿Qué conviene comprobar antes de pedir financiación?
 
 Ordena los cobros y pagos por fecha y localiza el saldo mínimo de cada semana. La [calculadora de liquidez de BDC](https://www.bdc.ca/en/articles-tools/entrepreneur-toolkit/financial-tools/current-ratio) permite verificar el ratio del balance. El calendario indica cuánto tiempo durará el déficit.
+
+## ¿Qué pasa si un cliente reclama una factura de 20.000 €?
+
+Localiza la factura en el [informe de antigüedad de saldos](/es/recursos/glosario/aging-de-clientes). Si el viernes cobras los otros 30.000 €, tendrás 70.000 € contando los 40.000 € del banco. Un pago de 70.000 € esa tarde agota la caja disponible.

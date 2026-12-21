@@ -126,17 +126,14 @@ export const glossaryEntries: Record<Locale, Partial<Record<GlossaryEntrySlug, G
       sections: [
         {
           content: [
-            "L'**EBITDA** (Earnings Before Interest, Taxes, Depreciation and Amortization) est l'un des indicateurs financiers les plus utilisés dans le monde des affaires, notamment par les investisseurs, les banquiers et les analystes financiers. En français, il correspond approximativement à l'**EBE** (Excédent Brut d'Exploitation), bien que les deux indicateurs ne soient pas strictement identiques.",
+            "L’EBITDA mesure le résultat avant intérêts, impôts sur les bénéfices et amortissements corporels et incorporels. Il aide à comparer les activités. Le calcul du cash disponible demande d’autres étapes.",
           ],
         },
         {
           heading: "Définition de l'EBITDA",
           content: [
-            "L'EBITDA mesure la performance opérationnelle d'une entreprise avant la prise en compte des éléments financiers (intérêts), fiscaux (impôts), et non monétaires (amortissements et dépréciations). Il représente ce que l'entreprise génère comme richesse à partir de son activité courante, indépendamment de sa structure financière et de ses choix comptables.",
-            "**Formule de calcul :**",
-            "EBITDA = Résultat net + Impôts + Charges financières nettes + Dotations aux amortissements et dépréciations",
-            "Ou de manière équivalente :",
-            "EBITDA = Chiffre d'affaires - Charges d'exploitation (hors amortissements)",
+            "Partez du résultat d’exploitation et vérifiez les lignes déduites. N’ajoutez chaque amortissement qu’une seule fois.",
+            "Dans le périmètre de l’exemple, EBITDA = résultat d’exploitation + amortissements corporels et incorporels.",
           ],
         },
         {
@@ -144,14 +141,14 @@ export const glossaryEntries: Record<Locale, Partial<Record<GlossaryEntrySlug, G
           content: [
             "L'EBITDA est apprécié des investisseurs et des analystes pour plusieurs raisons.",
             "**Il est comparable entre entreprises :** En neutralisant les effets de la structure financière (endettement) et des politiques d'amortissement (qui varient selon les choix comptables), l'EBITDA permet de comparer la performance opérationnelle de deux entreprises indépendamment de leur structure de capital.",
-            "**Il est un proxy de la génération de cash :** L'EBITDA est souvent utilisé comme approximation de la capacité d'une entreprise à générer du cash. C'est pourquoi les multiples de valorisation sont souvent exprimés en multiple d'EBITDA (ex: 'l'entreprise est valorisée 8x l'EBITDA').",
-            "**Il est utilisé dans les covenants bancaires :** Les banques incluent souvent des clauses (covenants) dans leurs contrats de prêt qui imposent un ratio minimum de dette nette / EBITDA.",
+            "Pour passer de l’EBITDA au cash, examinez les variations de stocks, les délais de paiement et les investissements.",
+            "Pour un emprunt, relisez la définition du ratio dette nette sur EBITDA et le plafond fixé par le contrat avant de calculer la marge disponible.",
           ],
         },
         {
           heading: "EBITDA vs EBE : Quelle Différence ?",
           content: [
-            "L'**EBE** (Excédent Brut d'Exploitation) est l'équivalent français de l'EBITDA, mais il existe des différences de calcul selon les normes comptables utilisées (normes françaises vs IFRS). Dans la pratique, les deux termes sont souvent utilisés de manière interchangeable, mais il est important de préciser quelle définition est utilisée lors de comparaisons.",
+            "L’excédent brut d’exploitation (EBE) suit les soldes intermédiaires de gestion français. Pour le rapprocher de l’EBITDA, documentez les produits et charges retenus dans les deux calculs.",
           ],
         },
         {
@@ -182,7 +179,7 @@ export const glossaryEntries: Record<Locale, Partial<Record<GlossaryEntrySlug, G
       "sections": [
             {
                   "content": [
-                        "Le **CFO**, pour Chief Financial Officer, est le responsable de la direction financière. Il coordonne le pilotage des résultats, de la trésorerie et des risques financiers, selon les responsabilités confiées par l’entreprise."
+                        "Le CFO (Chief Financial Officer) dirige la fonction finance. Il prépare les décisions d’investissement et de financement à partir des résultats, des risques et de la trésorerie disponible."
                   ]
             },
             {
@@ -229,8 +226,8 @@ export const glossaryEntries: Record<Locale, Partial<Record<GlossaryEntrySlug, G
       sections: [
         {
           content: [
+            "Le besoin en fonds de roulement (BFR) mesure ce que le cycle d’exploitation mobilise à une date donnée. Il correspond aux actifs circulants d’exploitation diminués des dettes d’exploitation.",
             "Dans une activité de production, le [DAF externalisé industriel](/daf-externalise/industrie) rapproche stocks, encours et échéances clients pour préparer les décisions de financement.",
-            "Le **Besoin en Fonds de Roulement (BFR)** est l'un des indicateurs financiers les plus critiques pour les entreprises en croissance — et pourtant l'un des moins compris. Il mesure le montant de trésorerie que vous devez financer pour couvrir le décalage temporel entre vos décaissements (paiement fournisseurs, salaires) et vos encaissements (paiement clients). Un BFR mal maîtrisé peut asphyxier une entreprise rentable et tuer une startup en pleine croissance.",
           ],
         },
         {
@@ -254,7 +251,7 @@ export const glossaryEntries: Record<Locale, Partial<Record<GlossaryEntrySlug, G
           heading: "Pourquoi le BFR est important",
           content: [
             "**Prédicteur de santé financière.** Une entreprise avec un BFR négatif (modèle abonnement, Amazon) est en position de force. Un BFR positif trop élevé asphyxie la croissance.",
-            "**Levier de croissance.** Chaque euro de CA supplémentaire nécessite un financement de BFR. Si votre BFR/CA = 20%, 1M€ de croissance = 200K€ de besoin de financement.",
+            "À ratio BFR sur ventes constant de 20 %, un million d’euros de ventes supplémentaires mobilise 200 000 €. Recalculez ce montant si les délais changent.",
             "**Indicateur de performance opérationnelle.** Un BFR qui diminue malgré la croissance du CA signe une optimisation réussie.",
             "**Clé pour les banques.** Les banques analysent le BFR pour dimensionner les lignes de trésorerie et le crédit de caisse.",
           ],
@@ -282,8 +279,8 @@ export const glossaryEntries: Record<Locale, Partial<Record<GlossaryEntrySlug, G
           heading: "FAQ",
           content: [
             "**Comment réduire mon BFR ?** 3 leviers : (1) réduire le DSO, (2) réduire le DIO (stocks), (3) augmenter le DPO (délais fournisseurs). Voir notre [guide des 7 leviers](/ressources/blog/reduire-bfr-7-leviers-actionnables).",
-            "**Un BFR négatif est-il possible ?** Oui, c'est même idéal. Typique des abonnements payés en avance (SaaS) et du e-commerce avec paiement immédiat.",
-            "**Le BFR est-il le même que le besoin de trésorerie ?** Non. Le besoin de trésorerie = BFR + Investissements − Capitaux permanents. Le BFR ne mesure que la partie exploitation.",
+            "**Un BFR négatif est-il possible ?** Oui. Les acomptes clients peuvent financer une partie du cycle. Vérifiez aussi si des factures fournisseurs sont en retard.",
+            "**Le BFR mesure-t-il toute la trésorerie nécessaire ?** Il couvre le cycle d’exploitation. Pour prévoir le solde bancaire, ajoutez les échéances des emprunts et les investissements au calendrier de trésorerie.",
             "**À quelle fréquence calculer le BFR ?** Mensuellement pour les startups en croissance rapide, trimestriellement pour les PME établies.",
           ],
         },
@@ -293,13 +290,13 @@ export const glossaryEntries: Record<Locale, Partial<Record<GlossaryEntrySlug, G
     "cash-burn-runway": {
       meta: {
         title: "Cash Burn & Runway — Calcul et définition | Iter Advisors",
-        description: "Cash burn et runway : les 2 métriques vitales de toute startup. Méthode de calcul, seuils critiques, règles du venture capital.",
+        description: "Calculez le cash burn net et le runway à partir des flux bancaires. Testez le délai disponible si un client décale son paiement.",
       },
       h1: "Cash Burn & Runway — Définition et Calcul pour Startups",
       sections: [
         {
           content: [
-            "Le **cash burn** et le **runway** sont les deux indicateurs vitaux de toute startup. Le cash burn mesure la vitesse à laquelle une entreprise consomme sa trésorerie. Le runway indique combien de temps il lui reste avant de manquer d'argent. Ces deux métriques sont suivies religieusement par les fondateurs, les investisseurs et les board members — car elles déterminent littéralement la survie de l'entreprise.",
+            "Le cash burn net mesure la trésorerie consommée chaque mois hors financements. Le runway estime combien de mois les liquidités disponibles permettent de tenir à ce rythme.",
           ],
         },
         {
@@ -307,52 +304,43 @@ export const glossaryEntries: Record<Locale, Partial<Record<GlossaryEntrySlug, G
           content: [
             "**Cash burn (ou burn rate)** : montant net de trésorerie dépensé par une entreprise sur une période donnée (généralement mensuelle).",
             "**Runway** : nombre de mois pendant lesquels une entreprise peut continuer à opérer avec sa trésorerie actuelle à son taux de burn actuel.",
-            "**Gross burn** : total des dépenses mensuelles (sans tenir compte des revenus).",
-            "**Net burn** : dépenses mensuelles − revenus mensuels = consommation nette de trésorerie.",
+            "Le burn brut regroupe les décaissements retenus sur la période, avant les encaissements.",
           ],
         },
         {
           heading: "Formule de calcul",
           content: [
-            "**Cash burn mensuel net** = Dépenses mensuelles totales − Revenus mensuels",
+            "Consommation mensuelle nette = sorties de trésorerie moins entrées, hors flux de financement.",
             "**Runway (mois)** = Trésorerie disponible / Cash burn mensuel net",
-            "Exemple : revenus 45 000 €, dépenses 140 000 €, trésorerie 760 000 € → burn 95 000 €/mois → runway 8 mois.",
           ],
         },
         {
           heading: "Pourquoi c'est important",
           content: [
-            "**Indicateur de survie.** Un runway < 6 mois est considéré comme critique. < 3 mois = levée quasi impossible.",
-            "**Timing des levées.** Règle d'or du VC : lever quand on a 12-18 mois de runway. < 6 mois = décote de 20-40%.",
-            "**Product-market fit.** Un burn qui diminue naturellement = signe de PMF.",
+            "Repérez la première semaine où le solde prévu ne couvre plus la paie ou un règlement fournisseur.",
             "**Décisions opérationnelles.** Chaque embauche doit être pondérée contre son impact sur le runway.",
           ],
         },
         {
-          heading: "Benchmarks et seuils",
+          heading: "Quand engager une discussion de financement ?",
           content: [
-            "**Runway > 18 mois** : zone verte — focus croissance.",
-            "**12-18 mois** : zone jaune — préparer la prochaine étape.",
-            "**9-12 mois** : zone orange — lancer la levée activement.",
-            "**6-9 mois** : zone rouge — levée urgente + réduction des coûts.",
-            "**< 6 mois** : zone noire — plan d'urgence (bridge round, M&A).",
+            "Partez du premier manque de liquidités prévu. Remontez le calendrier en intégrant le délai de décision, la signature et le versement effectif. Refaites le calcul si le principal client paie un mois plus tard.",
           ],
         },
         {
           heading: "Limites et pièges",
           content: [
             "**Burn lissé vs burn réel.** Un loyer trimestriel ou un pic de recrutement crée des mois à burn très élevé.",
-            "**Revenus ≠ trésorerie.** En comptabilité d'engagement, un CA de 100K€ avec DSO 60 jours ne génère que ~50K€ de cash mensuel.",
+            "Une facture de mars réglée en mai entre dans les encaissements de mai. Utilisez les dates bancaires pour mesurer le burn réalisé.",
             "**Dépenses engageantes.** Un contrat annuel AWS engage la trésorerie future.",
-            "**Le Rule of 40 complémentaire.** Pour une SaaS, taux de croissance + marge EBITDA ≥ 40% est plus complet que le burn seul.",
           ],
         },
         {
           heading: "FAQ",
           content: [
-            "**À quelle fréquence calculer le runway ?** Hebdomadairement pour les startups < 12 mois de runway, mensuellement sinon.",
+            "**Quand recalculer le runway ?** Actualisez-le à chaque clôture et dès qu’une échéance importante se déplace.",
             "**Que faire si mon runway tombe sous 6 mois ?** 3 options : réduire les coûts, accélérer les revenus, lancer un bridge round.",
-            "**Le burn peut-il être positif ?** Oui — c'est l'objectif ! Un « burn négatif » = cash-flow positif.",
+            "**Que signifie un burn négatif ?** Sur la période, les encaissements dépassent les décaissements. Vérifiez si un acompte exceptionnel explique ce solde.",
             "**Comment prédire le burn futur ?** Utilisez un modèle de forecast avec 3 scénarios (pessimiste/base/optimiste).",
           ],
         },
@@ -362,21 +350,20 @@ export const glossaryEntries: Record<Locale, Partial<Record<GlossaryEntrySlug, G
     "cac-ltv": {
       meta: {
         title: "CAC & LTV — Définitions, Formules et Ratio | Iter Advisors",
-        description: "CAC, LTV et ratio LTV/CAC : les métriques fondamentales du business model SaaS. Formules, benchmarks, leviers d'optimisation.",
+        description: "Calculez le CAC et la LTV sur marge brute. Testez comment le taux de départ des clients modifie le ratio LTV/CAC et le délai de récupération.",
       },
       h1: "CAC & LTV — Définitions, Formules et Ratio LTV/CAC",
       sections: [
         {
           content: [
-            "Le **CAC** (Customer Acquisition Cost) et le **LTV** (Lifetime Value) sont les deux métriques fondamentales du business model SaaS et subscription. Elles répondent à deux questions essentielles : « combien coûte un nouveau client ? » et « combien un client nous rapporte-t-il sur toute sa durée de vie ? ». Le ratio LTV/CAC est le baromètre de la santé économique d'un modèle récurrent.",
+            "Le CAC mesure le coût moyen pour gagner un client. La LTV estime ici la marge brute qu’il apporte sur la durée de la relation. Divisez cette marge par le CAC pour comparer deux canaux.",
           ],
         },
         {
           heading: "Définition complète",
           content: [
             "**CAC** : coût total pour acquérir un nouveau client. Il inclut tous les investissements marketing et commerciaux.",
-            "**LTV** : revenu total qu'un client générera sur toute la durée de sa relation avec l'entreprise.",
-            "**Ratio LTV/CAC** : retour sur investissement de l'acquisition client. > 3 est sain. > 5 est excellent. < 1 = modèle non viable.",
+            "Pour la LTV, déduisez les coûts directs du service avant d’estimer la valeur future du client.",
           ],
         },
         {
@@ -384,25 +371,23 @@ export const glossaryEntries: Record<Locale, Partial<Record<GlossaryEntrySlug, G
           content: [
             "**CAC** = (Dépenses marketing + Dépenses commerciales) / Nombre de nouveaux clients",
             "**LTV (formule simplifiée)** = ARPU × Marge brute × Durée de vie moyenne du client",
-            "**LTV (formule précise)** = ARPU × (Marge brute %) / Churn rate mensuel",
-            "**CAC Payback Period** = CAC / (ARPU × Marge brute). < 12 mois = excellent pour une SaaS B2B.",
+            "Avec un taux de départ mensuel stable et positif, divisez la marge brute mensuelle par client par ce taux exprimé en décimal.",
+            "Délai de récupération en mois = CAC ÷ marge brute mensuelle par client, si elle reste positive et constante.",
           ],
         },
         {
           heading: "Pourquoi c'est important",
           content: [
             "**Viabilité du business model.** Si LTV/CAC < 1, chaque client coûte plus cher qu'il ne rapporte.",
-            "**Scalabilité.** LTV/CAC > 5 signifie qu'on peut investir massivement en acquisition avec ROI positif.",
+            "Avant de doubler le budget, mesurez le coût des derniers clients acquis. Il peut dépasser la moyenne historique.",
             "**Base de valorisation.** Les VCs utilisent le LTV/CAC pour évaluer la qualité du business model.",
             "**Optimisation marketing.** Le CAC par canal permet de réallouer le budget vers les canaux efficaces.",
           ],
         },
         {
-          heading: "Benchmarks et seuils",
+          heading: "Combien de mois faut-il pour récupérer 600 € ?",
           content: [
-            "**LTV/CAC** : < 1 critique. 3-5 sain. > 5 excellent.",
-            "**CAC payback** : > 24 mois critique. 12-18 mois sain. < 12 mois excellent.",
-            "**Churn mensuel** : > 5% critique. 2-5% à surveiller. < 2% excellent.",
+            "Avec 60 € de marge par mois, un client qui reste dix mois couvre 600 € de CAC. S’il part au bout de six mois, il manque encore 240 €.",
           ],
         },
         {
@@ -418,10 +403,10 @@ export const glossaryEntries: Record<Locale, Partial<Record<GlossaryEntrySlug, G
         {
           heading: "FAQ",
           content: [
-            "**Quel est le ratio LTV/CAC idéal ?** > 3 minimum. 3-5 sain. > 5 excellent. < 1 = non viable.",
+            "**Quel ratio LTV/CAC viser ?** Comparez les cohortes à ancienneté égale et regardez le délai de récupération que la trésorerie peut financer.",
             "**Comment réduire mon CAC ?** Optimiser les canaux payants, développer SEO/content, parrainage, améliorer la conversion trial→payant.",
             "**Comment augmenter mon LTV ?** Réduire le churn (customer success), augmenter l'ARPU (upsell), augmenter la durée de vie (engagement).",
-            "**Le CAC inclut-il les account managers ?** Non, uniquement les coûts d'acquisition. Les AM et CS sont dans les coûts de rétention.",
+            "**Le CAC inclut-il les responsables de comptes ?** Affectez au CAC le temps consacré à gagner de nouveaux clients. Isolez le travail de fidélisation.",
           ],
         },
       ],
@@ -436,7 +421,7 @@ export const glossaryEntries: Record<Locale, Partial<Record<GlossaryEntrySlug, G
       sections: [
         {
           content: [
-            "L'**ARR** (Annual Recurring Revenue) et le **MRR** (Monthly Recurring Revenue) sont les métriques de référence des entreprises en modèle d'abonnement. Elles mesurent le revenu récurrent — prévisible et régulier — qui constitue la base de valorisation des startups SaaS. Contrairement au chiffre d'affaires traditionnel, l'ARR et le MRR offrent une vision claire de la trajectoire de croissance et de la santé économique du business model récurrent.",
+            "Le MRR mesure le revenu récurrent mensuel des abonnements actifs, remises déduites. Multiplier le MRR par douze donne l’ARR à cette date. Une facture annuelle change le calendrier des encaissements.",
           ],
         },
         {
@@ -477,7 +462,7 @@ export const glossaryEntries: Record<Locale, Partial<Record<GlossaryEntrySlug, G
           heading: "Limites et pièges",
           content: [
             "**ARR ≠ trésorerie.** Les encaissements dépendent du calendrier de facturation, des créances initiales et finales et des paiements reçus. Le DSO seul ne permet pas de calculer le cash annuel.",
-            "**Annual discounts gonflent l'ARR.** Un client qui paie 10K€/an pour un service à 12K€/an contribue 833 €/mois — mais a payé en une fois.",
+            "Un abonnement vendu 10 000 € par an après remise apporte 833,33 € de MRR. Utiliser le tarif catalogue de 12 000 € surestimerait l’ARR de 2 000 €.",
             "**Churn caché.** L'ARR annuel masque le churn mensuel. 5%/mois = 46% annuel.",
             "**Comptabilisation des trials.** Les trials ne doivent pas être comptés en MRR.",
             "**ARR ≠ GAAP revenue.** En compta, un paiement annuel est comptabilisé sur 12 mois (deferred revenue).",
@@ -497,14 +482,14 @@ export const glossaryEntries: Record<Locale, Partial<Record<GlossaryEntrySlug, G
     },
     "churn-rate": {
       meta: {
-        title: "Churn Rate — Définition, Calcul et Seuils | Iter Advisors",
-        description: "Churn rate : la métrique que les VCs scrutent en premier. Calcul, NRR, gross vs net, benchmarks B2B / B2C, leviers de rétention.",
+        title: "Churn rate et rétention client, calcul | Iter Advisors",
+        description: "Calculez le churn mensuel sur votre base de départ. Distinguez les clients perdus des revenus perdus et comparez la rétention par cohorte.",
       },
-      h1: "Churn Rate — Définition, Calcul et Seuils",
+      h1: "Churn rate et rétention client",
       sections: [
         {
           content: [
-            "Le **churn rate** (ou taux de désabonnement) est la métrique que les fondateurs de SaaS détestent regarder — mais que les investisseurs scrutent en premier. Il mesure la proportion de clients ou de revenus perdus sur une période donnée. Un churn élevé est le signe d'un product-market fit insuffisant. Un churn faible et maîtrisé est le garant de la prédictibilité du revenu récurrent.",
+            "Le churn client mesure la part des clients présents en début de période qui partent avant la fin. Le churn en revenu tient compte du montant de leurs abonnements.",
           ],
         },
         {
@@ -513,7 +498,7 @@ export const glossaryEntries: Record<Locale, Partial<Record<GlossaryEntrySlug, G
             "**Churn rate client** : % de clients qui résilient leur abonnement sur une période donnée.",
             "**Churn rate revenu (Revenue Churn)** : % de revenus perdus sur une période — incluant les résiliations et downgrades.",
             "**NRR (Net Revenue Retention)** : % de revenus conservés d'une cohorte, incluant l'expansion (upsell). NRR > 100% = clients existants génèrent plus de revenus malgré le churn.",
-            "**Gross Churn** : revenus perdus par résiliations uniquement.",
+            "La perte brute de revenu inclut ici les résiliations et les baisses de forfait.",
             "**Net Churn** : Gross Churn − Expansion (upsell/cross-sell).",
           ],
         },
@@ -528,19 +513,14 @@ export const glossaryEntries: Record<Locale, Partial<Record<GlossaryEntrySlug, G
         {
           heading: "Pourquoi c'est important",
           content: [
-            "**Indicateur de PMF.** Churn > 5%/mois pour SaaS B2B = problème produit ou ciblage. < 2% = produit sticky.",
+            "Comparez les départs après un essai à ceux qui suivent le premier renouvellement annuel. Les deux groupes appellent des actions différentes.",
             "**Impact exponentiel.** Churn de 5%/mois = 46% annuel. Même avec une acquisition forte, la croissance nette est pénalisée.",
-            "**Coût acquisition vs rétention.** Acquérir un nouveau client coûte 5 à 25x plus cher que d'en retenir un.",
-            "**Valorisation.** Décote significative pour les startups avec churn élevé. NRR > 120% = valorisation premium.",
           ],
         },
         {
-          heading: "Benchmarks et seuils",
+          heading: "Comment comparer deux cohortes ?",
           content: [
-            "**Churn client B2B SaaS** : excellent < 2%/mois. Bon 2-3%. À surveiller 3-5%. Critique > 5%.",
-            "**Churn client B2C** : excellent < 5%/mois. Bon 5-8%. À surveiller 8-12%. Critique > 12%.",
-            "**NRR B2B SaaS** : excellent > 120%. Bon 110-120%. Sain 100-110%. < 100% critique.",
-            "**Net revenue churn B2B** : idéal < 0% (negative churn). 0-2% bon. > 5% critique.",
+            "Mesurez chaque groupe trois mois après la signature. Sur 20 clients, un seul départ représente cinq points de pourcentage. Sur 200, il représente un demi-point. Affichez les effectifs avec les taux.",
           ],
         },
         {
@@ -549,14 +529,14 @@ export const glossaryEntries: Record<Locale, Partial<Record<GlossaryEntrySlug, G
             "**Churn par segment.** Le churn des petits clients peut être 3x plus élevé que celui des grands comptes.",
             "**Churn early adopters ≠ mainstream.** Les premiers clients sont plus tolérants.",
             "**Churn annualisé trompeur.** 2%/mois ≠ 24% annuel. Formule : 1 − (1 − churn mensuel)^12.",
-            "**Voluntary vs Involuntary churn.** Le churn involontaire (carte expirée) = 20-40% du total, récupérable par dunning.",
+            "Séparez les paiements refusés des résiliations demandées. Vérifiez les réactivations après relance avant de conclure à un problème produit.",
             "**Churn masqué par la croissance.** Calculez toujours le churn en parallèle du NRR.",
           ],
         },
         {
           heading: "FAQ",
           content: [
-            "**Quel est un bon taux de churn pour une SaaS B2B ?** < 2% mensuel (22% annuel) = bon. < 1% = excellent. > 5% = critique.",
+            "**Quel taux de churn comparer en B2B ?** Comparez des contrats de même durée, avec des dates de renouvellement et des tailles de clients proches.",
             "**Comment réduire le churn ?** Customer success proactif, onboarding optimisé, features sticky, pricing aligné avec la valeur, NPS régulier.",
             "**Churn client vs churn revenu ?** Le churn revenu inclut les downgrades. Un churn client de 3% peut coexister avec un churn revenu de 5%.",
             "**Qu'est-ce que le « negative churn » ?** Quand l'expansion dépasse le churn — NRR > 100%. État idéal d'une SaaS mature.",
@@ -574,14 +554,14 @@ export const glossaryEntries: Record<Locale, Partial<Record<GlossaryEntrySlug, G
       sections: [
         {
           content: [
-            "Le **run rate** est une métrique de projection qui annualise une performance récente pour estimer le résultat sur une période complète. Très utilisé par les startups et les investisseurs, il permet d'extrapoler le chiffre d'affaires ou les coûts actuels sur 12 mois. C'est un outil rapide mais qui doit être manipulé avec précaution — car il suppose que les conditions actuelles resteront constantes, ce qui est rarement le cas dans une startup en croissance.",
+            "Le run rate extrapole un chiffre observé sur une courte période. Pour exprimer les ventes en rythme annuel, multipliez celles du mois par douze ou celles du trimestre par quatre. Vérifiez d’abord si la période est représentative.",
           ],
         },
         {
           heading: "Définition complète",
           content: [
             "Le run rate annualise une métrique mensuelle ou trimestrielle pour estimer sa valeur sur 12 mois. Il répond à la question : « si notre performance actuelle se maintient, où serons-nous dans 12 mois ? »",
-            "**Run rate ≠ ARR.** Le run rate est une extrapolation basée sur une période récente. L'ARR est la somme des abonnements actifs contractés. Pour une SaaS en croissance rapide, le run rate est généralement supérieur à l'ARR.",
+            "Précisez la base retenue. Annualiser le MRR donne l’ARR à cette date. Annualiser toutes les ventes du mois inclut aussi les prestations ponctuelles.",
           ],
         },
         {
@@ -596,8 +576,6 @@ export const glossaryEntries: Record<Locale, Partial<Record<GlossaryEntrySlug, G
           heading: "Pourquoi c'est important",
           content: [
             "**Projections rapides.** Estimation rapide de l'ARR ou du CA annuel sans modèle complexe.",
-            "**Comparaisons.** « Nous sommes à 2M€ de run rate » est compris par tous les investisseurs.",
-            "**Suivi de la croissance.** Une courbe de run rate qui accélère = croissance exponentielle.",
             "**Budgets et prévisions.** Base pour des prévisions rapides en attendant des modèles plus sophistiqués.",
           ],
         },
@@ -614,7 +592,7 @@ export const glossaryEntries: Record<Locale, Partial<Record<GlossaryEntrySlug, G
           heading: "Limites et pièges",
           content: [
             "**Hypothèse de constance fausse.** Janvier ≠ février ≠ mars. La croissance, la saisonnalité, les aléas rendent cette hypothèse fausse.",
-            "**Sous-estimation en croissance.** Pour une SaaS qui croît 10%/mois, le run rate basé sur le dernier mois sous-estime l'ARR réel.",
+            "En croissance, extrapoler le dernier mois ignore les nouveaux contrats à venir. En période de baisse, cela ignore les départs futurs.",
             "**Sensible aux outliers.** Un mois exceptionnel (gros contrat) fausse le run rate. Utilisez une moyenne 3 mois.",
             "**Ne remplace pas un vrai forecast.** Pour les décisions stratégiques, utilisez un modèle avec plusieurs scénarios.",
             "**Run rate revenus ≠ run rate dépenses.** Les dépenses augmentent plus vite que les revenus.",
@@ -623,7 +601,7 @@ export const glossaryEntries: Record<Locale, Partial<Record<GlossaryEntrySlug, G
         {
           heading: "FAQ",
           content: [
-            "**Run rate vs ARR ?** Le run rate annualise le dernier mois. L'ARR somme les abonnements actuels. Pour une SaaS en croissance, run rate > ARR.",
+            "**Run rate ou ARR ?** Pour suivre les abonnements actifs, annualisez le MRR. Pour mesurer le rythme des ventes, indiquez quelles recettes ponctuelles vous avez incluses.",
             "**Quelle période utiliser ?** Le dernier mois pour une estimation rapide. Une moyenne sur 3 mois pour plus de fiabilité.",
             "**Le run rate est-il fiable pour une levée ?** Non. Les VCs préfèrent l'ARR et les cohortes.",
             "**Puis-je utiliser le run rate pour les coûts ?** Oui, avec prudence. Les coûts de personnel augmentent par paliers (hiring).",
@@ -641,7 +619,7 @@ export const glossaryEntries: Record<Locale, Partial<Record<GlossaryEntrySlug, G
       "sections": [
         {
           "content": [
-            "Les **BSPCE** donnent à des bénéficiaires éligibles le droit de souscrire des actions à un prix fixé lors de leur attribution. Les **BSA** sont des bons donnant accès à des actions selon leurs conditions d’émission. Le **BSA Air** sert à financer une entreprise avant de déterminer sa valorisation définitive : l’investisseur apporte des fonds et obtient un droit d’accès ultérieur au capital. Ces instruments répondent à des besoins différents."
+            "En France, les BSPCE permettent aux bénéficiaires éligibles de souscrire des actions à un prix fixé à l’attribution. Les BSA donnent accès aux actions selon leurs conditions d’émission. Avec un BSA Air, un investisseur apporte des fonds avant la fixation de la valorisation définitive."
           ]
         },
         {
@@ -765,7 +743,7 @@ export const glossaryEntries: Record<Locale, Partial<Record<GlossaryEntrySlug, G
       sections: [
         {
           content: [
-            "Le **contrôle de gestion** est la fonction qui analyse les données financières et opérationnelles d'une entreprise pour aider les dirigeants à prendre de meilleures décisions. Contrairement à la comptabilité qui enregistre le passé, le contrôle de gestion **pilote l'avenir** : budgets, prévisions, tableaux de bord et analyse des écarts.",
+            "Le contrôle de gestion compare les résultats au budget et explique les écarts. Il permet au responsable d’une activité de distinguer l’effet des prix, des volumes et des coûts avant de modifier ses prévisions.",
           ],
         },
         {
@@ -799,7 +777,7 @@ export const glossaryEntries: Record<Locale, Partial<Record<GlossaryEntrySlug, G
           heading: "Contrôleur de gestion externalisé",
           content: [
             "Un **[contrôleur de gestion externalisé](/services/controle-de-gestion-externalise)** peut accompagner une PME dont le besoin ne justifie pas un poste à temps plein. Le devis dépend des entités, des sources de données, du reporting, du budget et des prévisions à produire. Le périmètre est précisé avant le démarrage.",
-            "Au-delà de 500K€ de CA ou 15 collaborateurs, le contrôle de gestion devient indispensable pour piloter efficacement la croissance.",
+            "Si deux responsables expliquent différemment le même écart, commencez par rapprocher leurs sources et fixer une règle de calcul commune.",
           ],
         },
       ],
@@ -814,7 +792,8 @@ export const glossaryEntries: Record<Locale, Partial<Record<GlossaryEntrySlug, G
       "sections": [
             {
                   "content": [
-                        "Un **fractional CFO** est un directeur financier dont la disponibilité est partagée entre plusieurs missions. Le terme décrit un mode d’intervention à temps partiel, proche du **[DAF externalisé](/daf-externalise)** à temps partagé. Pour les besoins de runway et de reporting investisseurs, consultez notre offre de [CFO externalisé pour startups](/fractional-cfo-startups)."
+                        "Un fractional CFO est un directeur financier qui intervient à temps partagé. Il convient avec le dirigeant des décisions à préparer, du rythme des interventions et du relais à assurer entre deux journées.",
+                        "Voir les missions de [DAF externalisé](/daf-externalise) et le périmètre du [CFO externalisé pour startups](/fractional-cfo-startups).",
                   ]
             },
             {

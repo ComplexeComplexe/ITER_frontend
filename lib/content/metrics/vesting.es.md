@@ -15,3 +15,7 @@ En este plan aún no ha consolidado ninguna opción. En el primer aniversario co
 ## ¿Ya es titular de las participaciones?
 
 La consolidación permite ejercer las opciones. Revisa el precio de ejercicio, el plazo tras la salida y las cláusulas de aceleración antes de actualizar la tabla de capitalización. El ejemplo supone una relación continua y sin aceleración.
+
+## ¿Cuánto cuesta ejercer las 1.800 opciones?
+
+A 2 € por acción y una acción por opción, ejercerlas todas cuesta **3.600 €** antes de gastos e impuestos. Con 1.000 € se podrían comprar 500 acciones si el plan permite el ejercicio parcial. En los [BSPCE y BSA franceses](/es/recursos/glosario/incentivos-capital-francia-bspce-bsa), revisa a cuántas acciones da derecho cada título.

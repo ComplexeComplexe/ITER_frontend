@@ -15,7 +15,8 @@ describe('RemUp guest contributions', () => {
       const post = posts[slug];
       expect(blogPosts.fr[slug]).toBeDefined();
       expect(blogHreflangDisabled(slug)).toEqual(['en', 'es']);
-      expect(remupMetadata(slug).alternates).toEqual({ canonical: `https://www.iteradvisors.com/ressources/blog/${slug}` });
+      const url = `https://www.iteradvisors.com/ressources/blog/${slug}`;
+      expect(remupMetadata(slug).alternates).toEqual({canonical: url, languages: {fr: url, 'x-default': url}});
       expect(post.author).toBe('Eliott Godet');
       expect(post.meta.description.length).toBeLessThanOrEqual(160);
       const doc = new DOMParser().parseFromString(post.htmlContent, 'text/html');

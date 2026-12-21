@@ -1134,7 +1134,7 @@
       "es": "/es/recursos/glosario/cac-ltv"
     },
     "title": "CAC & LTV — Définitions, Formules et Ratio | Iter Advisors",
-    "description": "CAC, LTV et ratio LTV/CAC : les métriques fondamentales du business model SaaS. Formules, benchmarks, leviers d'optimisation.",
+    "description": "Calculez le CAC et la LTV sur marge brute. Testez comment le taux de départ des clients modifie le ratio LTV/CAC et le délai de récupération.",
     "noindex": false,
     "source": "/ressources/glossaire/[slug]",
     "sharedEditorial": true
@@ -1146,7 +1146,7 @@
       "es": "/es/recursos/glosario/cash-burn-runway"
     },
     "title": "Cash Burn & Runway — Calcul et définition | Iter Advisors",
-    "description": "Cash burn et runway : les 2 métriques vitales de toute startup. Méthode de calcul, seuils critiques, règles du venture capital.",
+    "description": "Calculez le cash burn net et le runway à partir des flux bancaires. Testez le délai disponible si un client décale son paiement.",
     "noindex": false,
     "source": "/ressources/glossaire/[slug]",
     "sharedEditorial": true
@@ -1169,8 +1169,8 @@
       "en": "/en/resources/glossary/churn-rate",
       "es": "/es/recursos/glosario/tasa-churn"
     },
-    "title": "Churn Rate — Définition, Calcul et Seuils | Iter Advisors",
-    "description": "Churn rate : la métrique que les VCs scrutent en premier. Calcul, NRR, gross vs net, benchmarks B2B / B2C, leviers de rétention.",
+    "title": "Churn rate et rétention client, calcul | Iter Advisors",
+    "description": "Calculez le churn mensuel sur votre base de départ. Distinguez les clients perdus des revenus perdus et comparez la rétention par cohorte.",
     "noindex": false,
     "source": "/ressources/glossaire/[slug]",
     "sharedEditorial": true

@@ -1,7 +1,7 @@
 ---
 name: "Ratio de cobertura de la deuda"
 title: "DSCR y cobertura del servicio de la deuda | Iter Advisors"
-headline: "¿Cómo se calcula el DSCR si se retrasa un cobro?"
+headline: "¿Cómo calcular el ratio de cobertura del servicio de la deuda (DSCR)?"
 summary: "El ratio de cobertura del servicio de la deuda compara el flujo disponible con el principal y los intereses exigibles en el mismo periodo."
 ---
 Una pyme prevé 120.000 € de flujo disponible para atender la deuda este año. Según el calendario, debe amortizar 80.000 € de principal y pagar 20.000 € de intereses.
@@ -15,3 +15,7 @@ Si 25.000 € pasan al siguiente ejercicio, el flujo baja a 95.000 €. El DSCR 
 ## ¿Qué fórmula aplica el banco?
 
 Consulta la definición del contrato antes de concluir que se ha incumplido el umbral. Revisa el tratamiento de impuestos, inversiones de mantenimiento, arrendamientos y pagos extraordinarios. El banco puede exigir un ratio superior a 1 aunque el flujo cubra todas las cuotas.
+
+## ¿Cuánto puede bajar el flujo antes de incumplir el contrato?
+
+Suponga que el contrato exige un DSCR de 1,10. Para atender 100.000 € de cuotas hacen falta 110.000 € de flujo disponible. El margen hasta ese límite es de **10.000 €**, aunque tras pagar la deuda queden 20.000 €. Revise también el [consumo mensual de caja](/es/recursos/glosario/cash-burn-runway) para situar un posible déficit.

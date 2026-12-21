@@ -1,5 +1,6 @@
 import BlogPostPage from "@/components/pages/BlogPostPage";
 import BlogPostPageRefonte from "@/components/pages/BlogPostPageRefonte";
+import GlossaryWorkshop from "@/components/finance/GlossaryWorkshop";
 import GlossaryNote from "@/components/GlossaryNote";
 import CaseDirectory from "@/components/finance/CaseDirectory";
 import GlossairePage from "@/components/pages/GlossairePage";
@@ -90,6 +91,7 @@ async function localizedTree(node: ReactNode, locale: TargetLocale): Promise<Rea
     const source = original.breadcrumbs as { blogHref: string };
     props.breadcrumbs = { ...(props.breadcrumbs as object), blogHref: source.blogHref };
   }
+  if (element.type === GlossaryWorkshop) return <GlossaryWorkshop slug={original.slug as string} locale={locale} />;
   if (element.type === GlossaryNote) return <GlossaryNote locale={locale} path={original.path as string} />;
   if (element.type === InsightLinks) return <InsightLinks locale={locale} path={original.path as string} />;
   if (element.type === ToolExercise) return <ToolExercise slug={original.slug as string} locale={locale} />;

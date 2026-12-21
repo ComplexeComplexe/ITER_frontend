@@ -1,7 +1,7 @@
 ---
 name: "Sensitivity analysis"
 title: "Sensitivity analysis in Excel for profit | Iter Advisors"
-headline: "Which assumption has the biggest effect on operating profit?"
+headline: "How do you run a sensitivity analysis on operating profit?"
 summary: "Test a gross margin gain against a rent increase and calculate how much margin is needed to cover the extra annual cost."
 ---
 Sensitivity analysis measures how much an output changes when you vary an input. Start by holding the other inputs steady. Then combine the changes to assess a business decision.

@@ -17,3 +17,7 @@ Suppose that supplier represents 30% of purchases. Losing ten days on that share
 Keep the agreed dates for existing invoices. Put new orders on their revised payment schedule. Two batches may fall due in the same week, even if monthly DPO barely moves.
 
 For overdue balances, check each due date separately. When comparing DPO across companies, check whether the denominator uses purchases or cost of sales and whether the year has 360 or 365 days.
+
+## Why does closing DPO differ from average DPO?
+
+Payables rose from €150,000 to €250,000. Averaging the two balances gives €200,000, or 40 days of purchases. Use the €250,000 closing figure to reconcile the [working capital requirement](/en/resources/glossary/working-capital-requirement) at year end. For seasonal purchases, averaging monthly balances captures peaks that both year-end figures might miss.

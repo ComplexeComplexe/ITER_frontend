@@ -1,7 +1,7 @@
 ---
 name: "Return on invested capital (ROIC)"
 title: "ROIC formula and invested capital calculator | Iter Advisors"
-headline: "How do you calculate ROIC after a major investment?"
+headline: "How do you calculate return on invested capital (ROIC) after expansion?"
 summary: "Return on invested capital compares after-tax operating profit with the capital used to earn it. Test the effect of a factory extension."
 ---
 A manufacturer earns €100,000 in operating profit. At an assumed 20% tax rate, net operating profit after tax is €80,000. Invested capital rises from €900,000 to €1.1 million.

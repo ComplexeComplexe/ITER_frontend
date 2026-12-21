@@ -1,7 +1,7 @@
 ---
 name: "Net cash position"
 title: "Net cash position across bank accounts | Iter Advisors"
-headline: "How much cash is left after bank overdrafts?"
+headline: "How do you calculate net cash position across bank accounts?"
 summary: "Calculate cash at bank less drawn overdrafts. Check transfers in transit and keep unused borrowing facilities separate from cash."
 ---
 The daily net cash position offsets overdrawn accounts against positive bank balances. This treasury measure excludes long-term loans. A company valuation typically uses a broader debt figure.

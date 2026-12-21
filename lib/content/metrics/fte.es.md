@@ -15,3 +15,7 @@ Faltan 18 horas semanales. Al pasar las dos medias jornadas al 75 %, cada person
 ## ¿Cómo trasladar la capacidad al presupuesto?
 
 Pondera cada puesto por el tiempo trabajado durante el trimestre y separa las horas facturables. Para comparar países, consulta los [costes laborales por hora de Eurostat](https://ec.europa.eu/eurostat/databrowser/product/page/tps00173). Si necesitas calcular un umbral legal, revisa la norma aplicable.
+
+## ¿Cuántas horas se pueden vender esta semana?
+
+Una persona a jornada completa se va de vacaciones una semana. La plantilla contractual sigue en 9 equivalentes a tiempo completo, pero las horas disponibles bajan de 324 a 288. Descuenta las reuniones internas antes de aplicar la [tarifa por hora](/es/recursos/glosario/precio-hora-freelance) a las horas facturables.

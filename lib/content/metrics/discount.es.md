@@ -1,7 +1,7 @@
 ---
 name: "Descuento por pronto pago"
 title: "Descuento por pronto pago y ahorro neto | Iter Advisors"
-headline: "¿Compensa adelantar 30 días el pago por un descuento del 2 %?"
+headline: "¿Cuánto se ahorra con un descuento por pronto pago?"
 summary: "Calcule el descuento del proveedor y reste los intereses del crédito necesario para adelantar el importe reducido."
 ---
 El descuento por pronto pago reduce el importe de la factura si el comprador paga antes del vencimiento. El ejemplo adopta el punto de vista del comprador y excluye impuestos, comisiones y gastos de apertura.

@@ -15,3 +15,7 @@ Le réglage passe à 20 € par coffret. À 40 € de coût unitaire et 36 € d
 ## Quelle quantité minimale proposer ?
 
 Chaque vente laisse 16 € pour le réglage. Il faut au moins 63 coffrets pour le couvrir. Avant de valider le prix, ajoutez les rebuts, le transport et la quote-part de frais généraux encore absents du devis.
+
+## Combien coûtent les coffrets rejetés ?
+
+Le client commande 100 unités conformes pour 3 600 €. Si cinq essais ratés coûtent chacun 20 €, les coûts passent de 3 000 à 3 100 €. Le coût par coffret livré atteint **31 €**. Les 500 € restants doivent encore couvrir les frais hors commande. Pour vérifier le [seuil de rentabilité](/ressources/glossaire/seuil-rentabilite) de l’atelier, ajoutez ces frais à l’échelle du mois.

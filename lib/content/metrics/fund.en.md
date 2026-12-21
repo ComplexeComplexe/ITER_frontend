@@ -15,3 +15,7 @@ Separate inventory, receivables and payables from bank balances. This gives the 
 ## Is the shortfall seasonal?
 
 Run the same calculation after the busy season. If the requirement falls to €100,000 and funding holds steady, net cash recovers to €40,000. If the gap persists, review slow-moving stock and loan maturities.
+
+## How much cash can a stock reduction release?
+
+Suppose the distributor sells €20,000 of stock at cost and collects immediately. Its [working capital requirement](/en/resources/glossary/working-capital-requirement) falls to €150,000. With funding unchanged, the overdraft drops from €30,000 to €10,000. A credit sale simply replaces stock with a receivable until the customer pays.

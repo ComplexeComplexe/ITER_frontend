@@ -15,3 +15,7 @@ Divide el coste entre uno menos el margen deseado. Al dividir 60 € entre 0,60 
 ## ¿Hasta dónde se puede rebajar?
 
 Para mantener un margen mínimo del 30 %, divide 60 € entre 0,70 y redondea al alza hasta 85,72 €. Aplicar un descuento de 15 € sobre el precio original ya incumple ese mínimo.
+
+## ¿Qué ocurre si el vendedor asume el transporte?
+
+Con 6 € de transporte por lámpara, el [coste unitario](/es/recursos/glosario/coste-unitario) sube a 66 €. Si se vende a 100 €, quedan 34 €. Para conservar un margen sobre ventas del 40 % tras el envío, la tienda debe cobrar **110 € sin IVA** (66 ÷ 0,60). Compruebe quién paga el porte antes de aprobar el descuento.

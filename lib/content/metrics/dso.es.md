@@ -1,7 +1,7 @@
 ---
 name: Periodo medio de cobro (PMC o DSO)
 title: "Periodo medio de cobro (DSO) y calculadora | Iter Advisors"
-headline: "¿Cuánto vale un día de plazo de cobro?"
+headline: "¿Cómo calcular el periodo medio de cobro (PMC) y su efecto en caja?"
 summary: "El periodo medio de cobro expresa el saldo de clientes en días de ventas. Si se facturan 3,6 M€ al año con IVA, diez días equivalen a 100.000 € en base 360."
 ---
 Una distribuidora factura 300.000 € al mes con IVA. El 31 de marzo sus clientes le deben 550.000 €. La gerente quiere financiar un pedido de 100.000 € sin ampliar la póliza de crédito.

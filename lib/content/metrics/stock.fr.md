@@ -1,7 +1,7 @@
 ---
 name: "Taux de rotation des stocks"
 title: "Taux de rotation des stocks et durée moyenne | Iter Advisors"
-headline: "Comment calculer la rotation des stocks au coût d’achat ?"
+headline: "Comment calculer le taux de rotation des stocks et la durée de stockage ?"
 summary: "Calculez le nombre de rotations annuelles et les jours de stock. Voyez quand deux inventaires donnent une moyenne trompeuse."
 ---
 Le taux de rotation des stocks rapporte le coût des marchandises vendues au stock moyen valorisé au coût sur la même période. Utiliser les ventes au prix public introduirait la marge commerciale dans le calcul.

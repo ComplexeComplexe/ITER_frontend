@@ -1,7 +1,7 @@
 ---
 name: "Early payment discount"
 title: "Early payment discount calculator | Iter Advisors"
-headline: "Is 2% off worth paying an invoice 30 days early?"
+headline: "How much is an early payment discount worth after interest?"
 summary: "Calculate the supplier discount and subtract the cost of borrowing the reduced invoice amount until the original due date."
 ---
 An early payment discount reduces the invoice amount if the buyer settles before the due date. This example takes the buyer’s perspective and excludes tax, commissions and arrangement fees.

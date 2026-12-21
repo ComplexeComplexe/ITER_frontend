@@ -15,3 +15,7 @@ Sans les stocks, les actifs restants couvrent 90 % du passif courant. Si 70 000 
 ## Que vérifier avant de demander un découvert ?
 
 Classez les créances et les paiements par date, puis calculez le solde minimum de chaque semaine. Le [calculateur de liquidité de BDC](https://www.bdc.ca/en/articles-tools/entrepreneur-toolkit/financial-tools/current-ratio) permet de vérifier le ratio à partir du bilan. Le calendrier précise la durée du besoin.
+
+## Que reste-t-il si un client conteste 20 000 € ?
+
+Sur les 50 000 € de créances, repérez la facture litigieuse dans la [balance âgée](/ressources/glossaire/balance-agee). Si les autres clients règlent vendredi, vous disposez de 40 000 € en banque et de 30 000 € d’encaissements. Un paiement de 70 000 € absorbe alors toute la trésorerie disponible.

@@ -1,3 +1,4 @@
+import GlossaryWorkshop from "@/components/finance/GlossaryWorkshop";
 import SeoDecisionAnswers from '@/components/SeoDecisionAnswers';
 import Link from "next/link";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
@@ -172,6 +173,7 @@ export default function GlossaryEntryPage({
 
       <section className="bg-background py-8 sm:py-10">
         <div className="container max-w-3xl">
+          <GlossaryWorkshop slug={slug} locale={locale} />
           <div className="prose-iter-blog max-w-[72ch]">
             {slug === "cfo" && <SeoDecisionAnswers topic="cfo" locale={locale} />}
             {slug === "fractional-cfo" && <SeoDecisionAnswers topic="fractional" locale={locale} />}

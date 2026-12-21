@@ -1,7 +1,7 @@
 ---
 name: "Financial covenants"
 title: "Financial covenants and debt headroom | Iter Advisors"
-headline: "How much headroom is left under a leverage covenant?"
+headline: "How much headroom is left under a financial covenant?"
 summary: "Calculate the net debt limit in a loan agreement and find the EBITDA drop that would use up the remaining headroom."
 ---
 Financial covenants are commitments in a lending agreement. Here the lender tests net debt at each quarter-end against a ceiling of three times trailing twelve-month EBITDA.
