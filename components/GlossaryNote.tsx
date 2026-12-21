@@ -5,6 +5,56 @@ import ReactMarkdown from "react-markdown";
 
 // Use the French canonical as a stable key. The locale map resolves both ends of each link.
 export const glossaryNotes: Record<string, Record<Locale, string>> = {
+  "/ressources/outils/agicap": {
+    fr: "Avant de reprendre le solde d’Agicap comme point de départ du prévisionnel, [calculez la trésorerie nette](/ressources/glossaire/tresorerie-nette) sur le même périmètre de comptes et à la même date.",
+    en: "Before using Agicap’s opening balance in a forecast, [reconcile the net cash position](/ressources/glossaire/tresorerie-nette) across the same accounts at the same cut-off time.",
+    es: "Antes de usar el saldo de Agicap para iniciar la previsión, [concilie la posición de tesorería](/ressources/glossaire/tresorerie-nette) con las mismas cuentas y la misma fecha de corte.",
+  },
+  "/ressources/blog/quand-embaucher-daf-externalise-5-signes": {
+    fr: "Un nouveau salaire alourdit les charges fixes. Avant de recruter, testez [l’effet du levier opérationnel](/ressources/glossaire/levier-operationnel) si le carnet de commandes baisse de 10 %.",
+    en: "A permanent hire raises fixed costs. Before recruiting, use [operating leverage](/ressources/glossaire/levier-operationnel) to see how a 10% fall in orders would affect profit.",
+    es: "Una contratación fija eleva los costes de estructura. Antes de ampliar la plantilla, simule el [apalancamiento operativo](/ressources/glossaire/levier-operationnel) si los pedidos caen un 10 %.",
+  },
+  "/services/gestion-financiere-externalisee": {
+    fr: "Lors d’un refinancement, [calculez la couverture des intérêts](/ressources/glossaire/ratio-couverture-interets) avec le nouveau taux. Vérifiez ensuite que la trésorerie permet aussi de rembourser le capital.",
+    en: "When refinancing, [calculate interest cover](/ressources/glossaire/ratio-couverture-interets) at the proposed rate, then check whether cash will also cover principal repayments.",
+    es: "Al refinanciar, [calcule la cobertura de intereses](/ressources/glossaire/ratio-couverture-interets) con el nuevo tipo y compruebe si habrá efectivo para devolver también el principal.",
+  },
+  "/ressources/outils/cegid-loop": {
+    fr: "Pour vérifier le [cut-off comptable](/ressources/glossaire/cut-off-comptable), rapprochez les dernières factures du mois et les premières du suivant des justificatifs de livraison.",
+    en: "To test [accounting cut-off](/ressources/glossaire/cut-off-comptable), match invoices on both sides of month-end to evidence of delivery or acceptance.",
+    es: "Al revisar el [corte de operaciones](/ressources/glossaire/cut-off-comptable), contraste las últimas facturas del mes y las primeras del siguiente con los justificantes de entrega.",
+  },
+  "/ressources/blog/levee-de-fonds-guide": {
+    fr: "Si une dette complète le tour de table, [testez le covenant bancaire](/ressources/glossaire/covenant-bancaire) avec l’EBITDA du scénario bas avant de fixer le montant à emprunter.",
+    en: "If debt supplements an equity round, [test financial covenants](/ressources/glossaire/covenant-bancaire) against downside EBITDA before deciding how much to borrow.",
+    es: "Si la ronda incluye deuda, [simule los covenants financieros](/ressources/glossaire/covenant-bancaire) con el EBITDA del escenario adverso antes de fijar el importe del préstamo.",
+  },
+  "/ressources/outils/okimia": {
+    fr: "Pour maintenir douze mois de visibilité, distinguez dans votre [prévision glissante](/ressources/glossaire/rolling-forecast) le nouveau mois ajouté des révisions de dates de paiement.",
+    en: "To keep twelve months in view, split the [rolling forecast](/ressources/glossaire/rolling-forecast) movement between the new month and changes to existing payment dates.",
+    es: "Para mantener doce meses de visibilidad, separe en la [previsión continua](/ressources/glossaire/rolling-forecast) el efecto del mes nuevo de los cambios en las fechas de cobro.",
+  },
+  "/ressources/outils/qonto": {
+    fr: "Un virement reçu sur Qonto peut rester sans référence de facture. Avant toute relance, [reconstituez l’encours client](/ressources/glossaire/encours-client) et vérifiez les paiements non affectés.",
+    en: "A transfer into Qonto may lack an invoice reference. [Reconcile trade receivables](/ressources/glossaire/encours-client) and check unallocated payments before chasing the customer.",
+    es: "Una transferencia recibida en Qonto puede llegar sin referencia de factura. [Concilie el saldo de clientes](/ressources/glossaire/encours-client) y revise los cobros pendientes de asignar antes de reclamar.",
+  },
+  "/ressources/outils/power-bi": {
+    fr: "Avant de publier une marge par canal dans Power BI, documentez la [clé de répartition analytique](/ressources/glossaire/comptabilite-analytique) des coûts partagés. Une clé fondée sur les ventes peut pénaliser le canal le plus autonome.",
+    en: "Before reporting channel margins in Power BI, document the [cost allocation method](/ressources/glossaire/comptabilite-analytique). A sales-based split can penalise the channel that needs the least help.",
+    es: "Antes de publicar márgenes por canal en Power BI, documente el [criterio de reparto de costes](/ressources/glossaire/comptabilite-analytique). Repartir según las ventas puede penalizar al canal más autónomo.",
+  },
+  "/ressources/outils/payhawk": {
+    fr: "Avant d’avancer une échéance fournisseur dans Payhawk, [comparez l’escompte de règlement](/ressources/glossaire/escompte-reglement) au coût du financement jusqu’à la date initiale.",
+    en: "Before moving a supplier payment forward in Payhawk, [weigh the early payment discount](/ressources/glossaire/escompte-reglement) against the cost of funding until the original due date.",
+    es: "Antes de adelantar una factura en Payhawk, [compare el descuento por pronto pago](/ressources/glossaire/escompte-reglement) con el coste de financiar la compra hasta el vencimiento inicial.",
+  },
+  "/ressources/blog/cas-etude-happy-scribe": {
+    fr: "Pour comparer des éditeurs SaaS, [calculez la règle des 40](/ressources/glossaire/regle-des-40-saas) avec la même définition de marge et deux exercices de durée identique.",
+    en: "When comparing software businesses, [calculate the SaaS Rule of 40](/ressources/glossaire/regle-des-40-saas) with the same margin definition and two periods of equal length.",
+    es: "Para comparar empresas SaaS, [calcule la regla del 40](/ressources/glossaire/regle-des-40-saas) con la misma definición de margen y dos ejercicios de igual duración.",
+  },
   "/daf-externalise/deep-tech": {
     fr: "Avant d’engager une deuxième tranche de financement, comparez la [rentabilité des capitaux investis](/ressources/glossaire/rentabilite-capitaux-investis) en cas de lancement à la date prévue et avec six mois de retard.",
     en: "Before funding the next phase, compare [return on invested capital](/ressources/glossaire/rentabilite-capitaux-investis) for an on-time launch and a six-month delay.",

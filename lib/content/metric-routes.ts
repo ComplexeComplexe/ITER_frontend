@@ -1,6 +1,56 @@
 import type { Locale } from '../i18n';
 
 export const metricPaths = {
+  netcash: {
+    fr: "/ressources/glossaire/tresorerie-nette",
+    en: "/en/resources/glossary/net-cash-position",
+    es: "/es/recursos/glosario/posicion-tesoreria",
+  },
+  leverage: {
+    fr: "/ressources/glossaire/levier-operationnel",
+    en: "/en/resources/glossary/operating-leverage",
+    es: "/es/recursos/glosario/apalancamiento-operativo",
+  },
+  interest: {
+    fr: "/ressources/glossaire/ratio-couverture-interets",
+    en: "/en/resources/glossary/interest-coverage-ratio",
+    es: "/es/recursos/glosario/ratio-cobertura-intereses",
+  },
+  cutoff: {
+    fr: "/ressources/glossaire/cut-off-comptable",
+    en: "/en/resources/glossary/accounting-cut-off",
+    es: "/es/recursos/glosario/corte-operaciones-cierre-contable",
+  },
+  covenant: {
+    fr: "/ressources/glossaire/covenant-bancaire",
+    en: "/en/resources/glossary/financial-covenants",
+    es: "/es/recursos/glosario/covenants-financieros",
+  },
+  rolling: {
+    fr: "/ressources/glossaire/rolling-forecast",
+    en: "/en/resources/glossary/rolling-forecast",
+    es: "/es/recursos/glosario/prevision-continua",
+  },
+  receivables: {
+    fr: "/ressources/glossaire/encours-client",
+    en: "/en/resources/glossary/trade-receivables",
+    es: "/es/recursos/glosario/saldo-clientes",
+  },
+  allocation: {
+    fr: "/ressources/glossaire/comptabilite-analytique",
+    en: "/en/resources/glossary/cost-accounting",
+    es: "/es/recursos/glosario/contabilidad-analitica",
+  },
+  discount: {
+    fr: "/ressources/glossaire/escompte-reglement",
+    en: "/en/resources/glossary/early-payment-discount",
+    es: "/es/recursos/glosario/descuento-pronto-pago",
+  },
+  forty: {
+    fr: "/ressources/glossaire/regle-des-40-saas",
+    en: "/en/resources/glossary/rule-of-40",
+    es: "/es/recursos/glosario/regla-del-40-saas",
+  },
   dso: {
     fr: "/ressources/glossaire/dso-delai-paiement-client",
     en: "/en/resources/glossary/days-sales-outstanding",

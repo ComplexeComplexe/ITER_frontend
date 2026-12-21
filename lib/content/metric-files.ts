@@ -7,6 +7,16 @@ import { metricPaths, revision, type Metric } from "./metric-routes";
 
 const site = "https://www.iteradvisors.com";
 export const sources = {
+  netcash: ["Compta-Facile","https://www.compta-facile.com/tresorerie-nette-tn-definition-calcul-et-interet/"],
+  leverage: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/financial-modeling/operating-financial-leverage/"],
+  interest: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/commercial-lending/interest-coverage-ratio/"],
+  cutoff: ["ACCA","https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f8/technical-articles/assertions.htmlChapter.html"],
+  covenant: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/commercial-lending/debt-covenants/"],
+  rolling: ["ACCA","https://www.accaglobal.com/uk/en/student/exam-support-resources/fundamentals-exams-study-resources/f5/technical-articles/budgeting2.html"],
+  receivables: ["ACCA","https://www.accaglobal.com/uk/en/student/exam-support-resources/fundamentals-exams-study-resources/f3/technical-articles/trade-receivables-and-revenue.html"],
+  allocation: ["ACCA","https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f5/technical-articles/ABC.html"],
+  discount: ["ACCA","https://www.accaglobal.com/uk/en/student/exam-support-resources/fundamentals-exams-study-resources/f3/technical-articles/trade-receivables-and-revenue.html"],
+  forty: ["Bessemer Venture Partners","https://www.bvp.com/atlas/the-rule-of-x"],
   dso: ["Banque de France", "https://www.banque-france.fr/index.php/system/files/2024-10/BDF254_4_Delais_paiements_web.pdf#page=15"],
   breakeven: ["Bpifrance Création", "https://bpifrance-creation.fr/seuil-rentabilite"],
   dpo: ["Banque de France","https://www.banque-france.fr/system/files/2024-10/BDF254_4_Delais_paiements_web.pdf#page=15"],
