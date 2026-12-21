@@ -6,7 +6,7 @@ summary: "Test a gross margin gain against a rent increase and calculate how muc
 ---
 Sensitivity analysis measures how much an output changes when you vary an input. Start by holding the other inputs steady. Then combine the changes to assess a business decision.
 
-On €2 million of sales, lifting gross margin from 35% to 36% adds €20,000 to gross profit. Annual rent rises by €12,000. **Together, the changes increase operating profit by €8,000.**
+On €2 million of sales, increasing gross margin from 35% to 36% adds €20,000 to gross profit. Annual rent rises by €12,000. **Together, the changes increase operating profit by €8,000.**
 
 ## How much margin covers the rent rise?
 

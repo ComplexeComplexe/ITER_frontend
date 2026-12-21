@@ -14,4 +14,4 @@ Un distribuidor comienza el año con 90.000 € en existencias y lo termina con 
 
 ## ¿Cómo comparar empresas del sector?
 
-Los [datos sectoriales de NYU Stern para Estados Unidos](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/wcdata.html) expresan las existencias como porcentaje de ventas. Calcula ese porcentaje por separado con tu facturación. Invertirlo daría ventas sobre existencias, una medida que incorpora el margen comercial.
+Los [datos sectoriales de NYU Stern para Estados Unidos](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/wcdata.html) expresan las existencias como porcentaje de ventas. Calcula ese porcentaje por separado con la facturación de la empresa. Invertirlo daría ventas sobre existencias, una medida que incorpora el margen comercial.

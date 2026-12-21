@@ -14,4 +14,4 @@ Cuando solo se convierte el principal, comprueba si hay que pagar los intereses 
 
 ## ¿Qué cláusula conviene buscar?
 
-Localiza la relación de conversión y el tratamiento de las fracciones de acción. La calculadora muestra cifras teóricas antes del redondeo. La [nota de Amplitude Surgical en Euronext](https://live.euronext.com/sites/default/files/amplitude_-_note_d_operation_du_10_juin_2015.pdf) permite consultar un caso real en francés buscando « Obligations Convertibles ».
+Localiza la relación de conversión y el tratamiento de las fracciones de acción. La calculadora muestra cifras teóricas antes del redondeo. La [nota de Amplitude Surgical en Euronext](https://live.euronext.com/sites/default/files/amplitude_-_note_d_operation_du_10_juin_2015.pdf) permite consultar un caso real en francés buscando «Obligations Convertibles».
