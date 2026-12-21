@@ -126,6 +126,66 @@ export const models = {
     en: ["Operating cash flow","Capital expenditure paid","Operating cash flow","Capital expenditure","Free cash flow","Cash generated in the period"],
     es: ["Flujo de caja operativo","Inversión pagada","Flujo operativo","Inversión","Flujo de caja libre","Caja generada en el periodo"],
   },
+  payroll: {
+    defaults: [50000,3000,9,3], limits: [[0,150000,1000],[1000,10000,100],[0,12,1],[0,12,1]], inputs: "€€nn",
+    fr: ["Équipe en place par mois","Brut mensuel par recrue","Mois payés, première recrue","Mois payés, seconde recrue","Équipe en place sur un an","Nouvelles recrues sur l’exercice","Masse salariale brute","Budget annuel hors cotisations patronales"],
+    en: ["Existing monthly payroll","Monthly gross pay per hire","Months paid to first hire","Months paid to second hire","Existing annual payroll","New hires this year","Gross payroll","Annual budget before employer contributions"],
+    es: ["Equipo actual al mes","Bruto mensual por incorporación","Meses de la primera incorporación","Meses de la segunda incorporación","Equipo actual al año","Altas del ejercicio","Masa salarial bruta","Presupuesto anual sin cuotas empresariales"],
+  },
+  fte: {
+    defaults: [8,2,50], limits: [[0,50,1],[1,20,1],[10,90,5]], inputs: "nn%",
+    fr: ["Temps pleins","Temps partiels","Quotité de chaque temps partiel","Personnes","Équivalents temps plein","Écart en postes à temps plein","Effectif et capacité"],
+    en: ["Full-time staff","Part-time staff","Share of full-time hours per part-timer","Headcount","Full-time equivalents","Gap in full-time posts","Staff and capacity"],
+    es: ["Personas a jornada completa","Personas a tiempo parcial","Porcentaje de cada jornada parcial","Personas","Equivalentes a tiempo completo","Diferencia en puestos completos","Plantilla y capacidad"],
+  },
+  caf: {
+    defaults: [40000,25000,5000,35000], limits: [[-50000,200000,1000],[0,100000,1000],[0,30000,1000],[-100000,150000,1000]], inputs: "€€€€",
+    fr: ["Résultat net","Dotations","Reprises","Hausse du BFR","Résultat net","CAF simplifiée","Flux après variation du BFR","Du résultat au flux potentiel puis encaissé"],
+    en: ["Net income","Non-cash charges","Reversals","Increase in working capital needs","Net income","Simplified CAF","Cash after working capital changes","Earnings and operating cash"],
+    es: ["Resultado neto","Dotaciones","Reversiones","Aumento de las necesidades de circulante","Resultado neto","CAF simplificada","Flujo tras variar el circulante","Del resultado a la caja"],
+  },
+  marginal: {
+    defaults: [1800,600,200,14], limits: [[0,10000,100],[0,3000,50],[10,1000,10],[1,100,1]], inputs: "€€n€",
+    fr: ["Surcoût de production du lot","Transport express du lot","Unités supplémentaires","Prix proposé par unité","Coût par unité ajoutée","Prix proposé","Gain sur la commande","Commande supplémentaire"],
+    en: ["Incremental batch cost","Express freight for the batch","Extra units","Offer per unit","Cost per extra unit","Offered price","Incremental profit","Additional order"],
+    es: ["Coste adicional del lote","Transporte urgente del lote","Unidades adicionales","Oferta por unidad","Coste por unidad adicional","Precio ofrecido","Resultado incremental","Pedido adicional"],
+  },
+  op: {
+    defaults: [300000,280000,30000], limits: [[0,800000,5000],[0,800000,5000],[0,150000,1000]], inputs: "€€€",
+    fr: ["Produits d’exploitation","Charges hors dotations","Dotations d’exploitation","Produits","Charges totales d’exploitation","Résultat d’exploitation","Activité de la période"],
+    en: ["Operating revenue","Costs before depreciation","Depreciation","Revenue","Total operating costs","Operating profit","Operations for the period"],
+    es: ["Ingresos de explotación","Gastos antes de amortizaciones","Amortizaciones","Ingresos","Gastos totales de explotación","Resultado de explotación","Actividad del periodo"],
+  },
+  arpu: {
+    defaults: [30000,300,700], limits: [[0,200000,500],[10,2000,10],[0,5000,10]], inputs: "€nn",
+    fr: ["Revenu mensuel","Utilisateurs payants","Utilisateurs gratuits","Payants","Gratuits","ARPU mensuel","Utilisateurs actifs du mois"],
+    en: ["Monthly revenue","Paying users","Free users","Paying","Free","Monthly ARPU","Monthly active users"],
+    es: ["Ingresos del mes","Usuarios de pago","Usuarios gratuitos","De pago","Gratuitos","ARPU mensual","Usuarios activos del mes"],
+  },
+  earn: {
+    defaults: [1500000,500000,450000,400000], limits: [[0,5000000,50000],[0,1500000,10000],[0,1500000,10000],[0,1000000,10000]], inputs: "€€€€",
+    fr: ["Prix fixe","Plafond du complément","EBITDA réalisé","Seuil d’EBITDA","Prix fixe","Complément obtenu","Prix total","Deux fois le dépassement, sous plafond"],
+    en: ["Fixed price","Earn-out cap","Actual EBITDA","EBITDA threshold","Fixed price","Earn-out earned","Total price","Twice the excess, subject to the cap"],
+    es: ["Precio fijo","Tope del pago variable","EBITDA real","Umbral de EBITDA","Precio fijo","Pago variable obtenido","Precio total","Doble del exceso con límite"],
+  },
+  roic: {
+    defaults: [100000,20,900000,1100000], limits: [[-250000,500000,5000],[0,50,1],[100000,3000000,10000],[100000,3000000,10000]], inputs: "€%€€",
+    fr: ["Résultat d’exploitation","Taux d’impôt théorique","Capital investi initial","Capital investi final","Capital de départ","Capital de clôture","ROIC annuel","Capital investi sur l’exercice"],
+    en: ["Operating profit","Assumed tax rate","Opening invested capital","Closing invested capital","Opening capital","Closing capital","Annual ROIC","Invested capital during the year"],
+    es: ["Resultado de explotación","Tipo impositivo supuesto","Capital invertido inicial","Capital invertido final","Capital inicial","Capital al cierre","ROIC anual","Capital invertido en el ejercicio"],
+  },
+  deferred: {
+    defaults: [12000,3], limits: [[1200,120000,1200],[0,12,1]], inputs: "€n",
+    fr: ["Abonnement annuel HT","Mois de service écoulés","Abonnement encaissé","Produit acquis","Produit constaté d’avance","Service uniforme sur douze mois"],
+    en: ["Annual contract ex VAT","Months delivered","Cash collected","Revenue recognised","Deferred revenue","Even service over twelve months"],
+    es: ["Suscripción anual sin IVA","Meses de servicio prestado","Importe cobrado","Ingreso devengado","Ingreso anticipado","Servicio uniforme durante doce meses"],
+  },
+  current: {
+    defaults: [40000,50000,60000,100000], limits: [[0,250000,1000],[0,250000,1000],[0,250000,1000],[10000,500000,1000]], inputs: "€€€€",
+    fr: ["Trésorerie","Créances à court terme","Stocks","Passif courant","Actif courant","Passif courant","Ratio de liquidité générale","Couverture à court terme"],
+    en: ["Cash","Current receivables","Inventory","Current liabilities","Current assets","Current liabilities","Current ratio","Short-term coverage"],
+    es: ["Tesorería","Derechos de cobro a corto plazo","Existencias","Pasivo corriente","Activo corriente","Pasivo corriente","Ratio de liquidez","Cobertura a corto plazo"],
+  },
 } satisfies Record<Metric, {defaults:number[]; limits:number[][]; inputs:string} & Record<Locale,string[]>>;
 
 // The three output rows are the two plotted measures and the labelled result.
@@ -147,6 +207,19 @@ export function comparison(id: Metric, [a,b,c,d]: number[]) {
     case "dscr": return [a,b+c,a/(b+c)];
     case "recon": return [a-b+c,d,a-b+c-d];
     case "fcf": return [a,b,a-b];
+    case "payroll": return [12*a,b*(c+d),12*a+b*(c+d)];
+    case "fte": return [a+b,a+b*c/100,b*(100-c)/100];
+    case "caf": return [a,a+b-c,a+b-c-d];
+    case "marginal": return [(a+b)/c,d,c*d-a-b];
+    case "op": return [a,b+c,a-b-c];
+    case "arpu": return [b,c,a/(b+c)];
+    case "earn": {
+      const payout = Math.min(b,2*Math.max(0,c-d));
+      return [a,payout,a+payout];
+    }
+    case "roic": return [c,d,2*a*(100-b)/(c+d)];
+    case "deferred": return [a,a*b/12,a*(12-b)/12];
+    case "current": return [a+b+c,d,(a+b+c)/d];
     case "ageing": return [a+b+c, b+c, c];
     case "cycle": return [a+b, c, a+b-c];
     case "variance": return [(c-a)*b, (d-b)*c, c*d-a*b];
@@ -165,10 +238,10 @@ export function comparison(id: Metric, [a,b,c,d]: number[]) {
 }
 
 export function resultText(id:Metric, locale:Locale, value:number, row:number) {
-  if (id==="vesting") return value.toLocaleString(INTL_LOCALE[locale]);
-  if (id==="unit") return value.toLocaleString(INTL_LOCALE[locale],{style:"currency",currency:"EUR"});
-  if (id==="dscr" && row===2) return value.toLocaleString(INTL_LOCALE[locale],{maximumFractionDigits:3})+" ×";
-  if ((id==="markup" && row<2) || (id==="gross" && row===2))
+  if (id==="vesting" || id==="fte" || (id==="arpu" && row<2)) return value.toLocaleString(INTL_LOCALE[locale]);
+  if (id==="unit" || id==="marginal" || id==="arpu") return value.toLocaleString(INTL_LOCALE[locale],{style:"currency",currency:"EUR"});
+  if ((id==="dscr" || id==="current") && row===2) return value.toLocaleString(INTL_LOCALE[locale],{maximumFractionDigits:3})+" ×";
+  if ((id==="markup" && row<2) || ((id==="gross" || id==="roic") && row===2))
     return value.toLocaleString(INTL_LOCALE[locale],{maximumFractionDigits:1})+(locale==="en"?"%":" %");
   if (id==="cycle") return value + {fr:" j",en:" d",es:" d"}[locale];
   if (id==="nrr" && row===2) return value.toLocaleString(INTL_LOCALE[locale])+(locale==="en"?"%":" %");

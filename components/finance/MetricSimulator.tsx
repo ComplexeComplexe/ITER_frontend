@@ -31,7 +31,7 @@ export default function MetricSimulator({ id, locale }: { id: Metric; locale: Lo
       fr:"Exemple fictif en jours. Les calculs restent dans votre navigateur.",
       en:"Illustrative example in days. Calculations stay in your browser.",
       es:"Ejemplo ficticio en días. Los cálculos se realizan en su navegador.",
-    })[locale] : id==="vesting" || id==="unit" ? ({
+    })[locale] : ["vesting","unit","fte","marginal","arpu"].includes(id) ? ({
       fr:"Exemple fictif. Les calculs restent dans votre navigateur.",
       en:"Illustrative figures. Calculations stay in your browser.",
       es:"Ejemplo ficticio. Los cálculos se realizan en su navegador.",
