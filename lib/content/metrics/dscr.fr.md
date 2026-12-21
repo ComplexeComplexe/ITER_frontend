@@ -15,3 +15,7 @@ En décalant 25 000 € sur l’exercice suivant, le flux tombe à 95 000 €. L
 ## Quelle formule la banque retient-elle ?
 
 Reprenez la définition du contrat avant de conclure à un franchissement de seuil. Vérifiez le traitement des impôts, des investissements de maintien, des loyers et des échéances exceptionnelles. Le seuil contractuel peut dépasser 1 même lorsque toutes les échéances sont couvertes.
+
+## Quelle baisse de flux pouvez-vous absorber ?
+
+Supposons que le contrat impose un DSCR de 1,10. Pour 100 000 € d’échéances, il faut dégager 110 000 €. La marge avant ce seuil contractuel est de **10 000 €**, différente des 20 000 € restant après remboursement. Pour dater un manque de liquidités, suivez aussi le [rythme de consommation de trésorerie](/ressources/glossaire/cash-burn-runway).

@@ -1,7 +1,7 @@
 ---
 name: "Desviaciones presupuestarias"
 title: "Desviaciones de precio y cantidad | Iter Advisors"
-headline: "¿Cómo separar las desviaciones de precio y cantidad?"
+headline: "¿Cómo explicar las desviaciones presupuestarias por precio y cantidad?"
 summary: "Una desviación presupuestaria mide la diferencia entre el importe real y el previsto. Separe el efecto del precio del efecto de la cantidad."
 ---
 El presupuesto de informática incluía 100 licencias a 50 € mensuales. El proveedor factura 120 a 55 €. El gasto pasa de 5.000 € a 6.600 €. ¿Quién debe explicar los 1.600 € adicionales?

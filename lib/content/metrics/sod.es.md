@@ -1,7 +1,7 @@
 ---
 name: "Segregación de funciones"
 title: "Segregación de funciones en pagos | Iter Advisors"
-headline: "¿Quién puede dar de alta a un proveedor y aprobar su pago?"
+headline: "¿Cómo comprobar la segregación de funciones en pagos a proveedores?"
 summary: "Cruce permisos por persona para detectar coincidencias entre cuentas y decidir qué operaciones conviene revisar."
 ---
 La segregación de funciones reparte las fases sensibles de una operación entre varias personas. Aquí se comprueba quién puede crear un proveedor y autorizar por su cuenta el pago a ese proveedor.

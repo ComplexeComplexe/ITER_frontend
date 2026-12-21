@@ -15,3 +15,7 @@ Divisez le coût par 1 moins le taux visé. Avec 60 € / 0,60, le prix cible at
 ## Jusqu’où accorder une remise ?
 
 Si la boutique exige 30 % de marque, son prix plancher est 60 € / 0,70, soit 85,72 € en arrondissant au centime supérieur. À 85 €, la vente passe sous le seuil.
+
+## Comment intégrer les frais de livraison ?
+
+Si le magasin paie 6 € de transport par lampe, son [coût unitaire](/ressources/glossaire/cout-revient) passe à 66 €. Au prix de vente de 100 €, il reste 34 €. Pour conserver 40 % sur les ventes après transport, le vendeur doit proposer **110 € HT** (66 ÷ 0,60). Vérifiez qui paie le port avant d’appliquer la remise.

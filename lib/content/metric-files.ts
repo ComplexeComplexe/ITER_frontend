@@ -88,5 +88,5 @@ export function exportMetric(id: Metric, locale: Locale) {
   return ["# "+headline, "[Iter Advisors]("+site+metricPaths[id][locale]+") · "+revision,summary,intro,
     ["| "+example+" | "+labels[offset+3]+" |","| --- | ---: |",
     ...comparison(id,model.defaults).map((v,i)=>"| "+labels[i+offset]+" | "+resultText(id,locale,v,i)+" |")].join("\n"),
-    detail, "["+sources[id][0]+"]("+sources[id][1]+")"].join("\n\n")+"\n";
+    detail.replaceAll("](/", "](https://www.iteradvisors.com/"), "["+sources[id][0]+"]("+sources[id][1]+")"].join("\n\n")+"\n";
 }

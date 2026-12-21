@@ -17,3 +17,7 @@ Si representa el 30 % de las compras, el impacto de diez días menos se limita a
 Mantenga las fechas pactadas de las facturas antiguas. Sitúe las nuevas en su calendario de pagos. Dos remesas pueden vencer la misma semana aunque el promedio mensual apenas varíe.
 
 Esta estimación sirve para planificar la caja. Para detectar retrasos, revise los vencimientos uno a uno. El cálculo simplificado no sustituye al indicador que pueda exigirse en la memoria de las cuentas anuales.
+
+## ¿Por qué salen 50 días al cierre y 40 de media?
+
+La deuda con proveedores pasó de 150.000 a 250.000 €. La media de los dos saldos equivale a 40 días de compras. Para cuadrar las [necesidades de circulante](/es/recursos/glosario/necesidades-capital-circulante) al cierre, utilice los 250.000 €. Si las compras son estacionales, compare las medias de los saldos mensuales.

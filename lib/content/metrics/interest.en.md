@@ -1,7 +1,7 @@
 ---
 name: "Interest coverage ratio"
 title: "Interest coverage ratio calculator | Iter Advisors"
-headline: "How do you calculate interest cover on a new loan?"
+headline: "How do you calculate the interest coverage ratio on a new loan?"
 summary: "Divide EBIT by interest expense for the same period. Test a new loan and see why interest cover differs from debt service coverage."
 ---
 The interest coverage ratio (ICR) measures how many times earnings before interest and tax cover the period’s interest expense.

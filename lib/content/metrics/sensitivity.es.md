@@ -1,7 +1,7 @@
 ---
 name: "Análisis de sensibilidad"
 title: "Análisis de sensibilidad del resultado | Iter Advisors"
-headline: "¿Qué supuesto cambia más el resultado de explotación?"
+headline: "¿Cómo hacer un análisis de sensibilidad del resultado?"
 summary: "Compara el efecto de mejorar el margen bruto con el de una subida del alquiler. Calcula qué mejora mínima cubre el nuevo coste."
 ---
 Un análisis de sensibilidad mide cuánto cambia un resultado al modificar una hipótesis y mantener las demás constantes. Prueba cada cambio por separado antes de calcular el efecto conjunto.

@@ -15,3 +15,7 @@ In this example the customer pays in full and the factor releases €10,000. Tot
 ## How do you compare two quotes?
 
 Ask both providers to price the same invoices assuming collection after 30 and 60 days. Check the funding limit, exclusions, additional interest and who bears a default. Confirm the date the advance clears before committing to payroll.
+
+## What invoice value would cover payroll in full?
+
+With a fixed €1,000 fee and a 10% reserve, the minimum is (€92,000 + €1,000) ÷ 0.90, or **€103,334** rounded up. Check eligible invoices first. If factoring reduces balance sheet receivables, [days sales outstanding](/en/resources/glossary/days-sales-outstanding) can fall even when customers pay on the same dates.

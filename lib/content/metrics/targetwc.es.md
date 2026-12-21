@@ -1,7 +1,7 @@
 ---
 name: "Fondo de maniobra operativo"
 title: "Fondo de maniobra operativo en días de venta | Iter Advisors"
-headline: "¿Cómo convertir los días de circulante operativo en euros?"
+headline: "¿Cómo calcular el fondo de maniobra operativo en días de ventas?"
 summary: "Calcule el objetivo de financiación del ciclo operativo y compárelo con el saldo al cierre. Revise el efecto de la estacionalidad."
 ---
 El fondo de maniobra operativo normalizado estima la financiación habitual del ciclo de explotación para un nivel de ventas. Aquí se expresan existencias, clientes y proveedores en días de ventas sin IVA.

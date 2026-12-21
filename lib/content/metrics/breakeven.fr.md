@@ -1,7 +1,7 @@
 ---
 name: Seuil de rentabilité
 title: "Seuil de rentabilité et simulateur | Iter Advisors"
-headline: "Combien faut-il vendre pour financer une embauche ?"
+headline: "Comment calculer le seuil de rentabilité avant une embauche ?"
 summary: "Le seuil de rentabilité est le chiffre d’affaires qui couvre toutes les charges du périmètre étudié. Testez le coût d’une embauche selon votre marge."
 ---
 Une entreprise de maintenance facture 80 000 € HT par mois. Pièces et sous-traitance lui coûtent 48 000 €. Il reste 32 000 € pour couvrir 30 000 € de charges fixes. Le dirigeant veut embaucher une technicienne pour 4 000 € par mois, charges comprises.

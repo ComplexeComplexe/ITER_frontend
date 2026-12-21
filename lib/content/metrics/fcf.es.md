@@ -15,3 +15,7 @@ La empresa también amortiza 80.000 € de principal y reparte 25.000 € en div
 ## ¿Se pueden comparar dos ejercicios directamente?
 
 Comprueba la clasificación de los intereses y qué inversiones incluye cada ejercicio. Pagar la máquina en enero en vez de diciembre mejoraría el flujo del año en 45.000 € sin cambiar el coste del proyecto. Contrasta los vencimientos con los compromisos de compra.
+
+## ¿Cómo detectar si se ha restado dos veces el circulante?
+
+Si los saldos de clientes crecen 15.000 € al cierre, los 180.000 € de flujo operativo ya recogen esa variación. Restarla otra vez reduciría por error el flujo libre a 100.000 €. Para estimar el [consumo mensual de caja](/es/recursos/glosario/cash-burn-runway), revise los cobros y pagos de cada mes.

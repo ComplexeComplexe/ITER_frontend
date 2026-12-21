@@ -1,7 +1,7 @@
 ---
 name: "Bank reconciliation"
 title: "Bank reconciliation with a worked example | Iter Advisors"
-headline: "How do you reconcile a bank statement to the ledger?"
+headline: "How do you prepare a bank reconciliation step by step?"
 summary: "Bank reconciliation compares the statement and ledger at the same date. Adjust for timing differences to isolate the amount that still needs investigating."
 ---
 At 31 March, a business has €85,000 on its statement and €81,500 in its ledger. A €4,000 supplier payment and a €1,000 deposit are in the ledger. Both will clear the bank in April.

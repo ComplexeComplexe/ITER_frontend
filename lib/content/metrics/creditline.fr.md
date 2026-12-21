@@ -15,3 +15,7 @@ Un importateur dispose de 300 000 € et a déjà tiré 180 000 €. Il doit pay
 ## Et si le client paie en retard ?
 
 Croisez durée et taux dans une [table de données Excel](https://support.microsoft.com/fr-fr/excel/calculate-multiple-results-by-using-a-data-table). Quinze jours de plus ajoutent 237,50 € d’intérêts et retardent la reconstitution de la réserve.
+
+## Comment payer une deuxième commande de 40 000 € ?
+
+Sans nouvel encaissement, il manque 15 000 € après utilisation des 25 000 € disponibles. Si le fournisseur accepte un [délai de paiement](/ressources/glossaire/dpo-delai-fournisseur) sur le solde, inscrivez les deux échéances au plan de trésorerie. Vérifiez que le règlement client arrive avant la seconde.

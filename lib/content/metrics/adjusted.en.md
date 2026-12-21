@@ -1,7 +1,7 @@
 ---
 name: "Adjusted EBITDA"
 title: "Adjusted EBITDA calculation and add-backs | Iter Advisors"
-headline: "Which adjustments belong in an adjusted EBITDA calculation?"
+headline: "How do you calculate adjusted EBITDA for a sale?"
 summary: "Reconcile EBITDA to an adjusted figure by checking both unusual expenses and one-off income. Test the impact of a disputed add-back."
 ---
 Adjusted EBITDA starts with earnings before interest, tax, depreciation and amortisation and adjusts for items considered unrepresentative. Buyers can disagree on what belongs in the adjustment schedule.

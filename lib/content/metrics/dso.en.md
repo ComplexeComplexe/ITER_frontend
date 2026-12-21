@@ -1,7 +1,7 @@
 ---
 name: Days sales outstanding (DSO)
 title: "Days sales outstanding (DSO) calculator | Iter Advisors"
-headline: "DSO: what is one day of customer credit worth?"
+headline: "How do you calculate days sales outstanding (DSO) in cash terms?"
 summary: "Days sales outstanding expresses receivables in days of sales. At €3.6m in annual sales including VAT, ten days represent €100,000 on a 360-day basis."
 ---
 A distributor invoices €300,000 a month including VAT. At 31 March, customers owe €550,000. The owner wants to fund a €100,000 order without extending the overdraft.

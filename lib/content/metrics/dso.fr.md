@@ -1,7 +1,7 @@
 ---
 name: Délai moyen de paiement client (DSO)
 title: "DSO et délai client en jours | Iter Advisors"
-headline: "DSO : combien vaut un jour de crédit client ?"
+headline: "Comment calculer le DSO et le coût d’un jour de crédit client ?"
 summary: "Le DSO exprime l’encours client en jours de ventes. À 3,6 M€ de chiffre d’affaires annuel TTC, dix jours représentent 100 000 € sur une base de 360 jours."
 ---
 Un distributeur facture régulièrement 300 000 € TTC par mois. Au 31 mars, ses clients lui doivent 550 000 €. Son dirigeant veut savoir s’il peut financer une commande de 100 000 € sans augmenter son découvert.

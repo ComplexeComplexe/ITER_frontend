@@ -15,3 +15,7 @@ Al 6 % anual y con una base contractual de 360 días, los intereses adicionales 
 ## ¿Y si el cliente se retrasa?
 
 Cruce plazo y tipo en una [tabla de datos de Excel](https://support.microsoft.com/es-es/excel/calculate-multiple-results-by-using-a-data-table). Quince días más suponen 237,50 € adicionales y retrasan la recuperación del disponible.
+
+## ¿Se puede pagar otro pedido de 40.000 €?
+
+Sin nuevos cobros, los 25.000 € disponibles dejan un déficit de 15.000 €. Si el proveedor acepta ampliar el [plazo de pago](/es/recursos/glosario/periodo-medio-pago-proveedores) del saldo, anota ambos vencimientos en la previsión de tesorería. Comprueba que el cliente pagará antes del segundo vencimiento.

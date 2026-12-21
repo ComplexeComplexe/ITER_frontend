@@ -1,7 +1,7 @@
 ---
 name: "Escompte de règlement"
 title: "Escompte de règlement et gain net | Iter Advisors"
-headline: "Faut-il payer une facture 30 jours plus tôt pour gagner 2 % ?"
+headline: "Comment calculer le gain net d’un escompte de règlement ?"
 summary: "Calculez l’escompte proposé par un fournisseur, puis déduisez le coût du crédit nécessaire pour avancer le paiement."
 ---
 Un escompte de règlement réduit le prix à payer en échange d’un paiement anticipé. Le calcul se place du côté de l’acheteur, hors fiscalité, frais de dossier et commissions.

@@ -1,7 +1,7 @@
 ---
 name: "Year-end forecast"
 title: "Year-end forecast and budget variance | Iter Advisors"
-headline: "How do you forecast year-end costs in September?"
+headline: "How do you prepare a year-end forecast in September?"
 summary: "Add nine months of actual costs to the final quarter forecast. Check for double counting and find how much spending would keep you on budget."
 ---
 A year-end forecast estimates where spending will land at the close of the financial year. The end date stays fixed as each month of actuals replaces a month of estimates.

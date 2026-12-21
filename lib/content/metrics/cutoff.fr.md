@@ -1,7 +1,7 @@
 ---
 name: "Cut-off comptable"
 title: "Cut-off comptable à la clôture | Iter Advisors"
-headline: "Comment contrôler le cut-off des ventes à la clôture ?"
+headline: "Comment vérifier le cut-off comptable des ventes à la clôture ?"
 summary: "Deux factures de part et d’autre du 31 décembre permettent de calculer la correction du chiffre d’affaires et de préparer le contrôle de janvier."
 ---
 Le cut-off comptable consiste à rattacher chaque opération à la bonne période. Dans ce cas, le contrat prévoit des prestations distinctes, intégralement réalisées et acceptées à la date du procès-verbal.

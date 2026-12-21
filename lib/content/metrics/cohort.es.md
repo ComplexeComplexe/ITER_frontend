@@ -1,7 +1,7 @@
 ---
 name: "Análisis de cohortes"
 title: "Análisis de cohortes y retención de clientes | Iter Advisors"
-headline: "¿Cómo calcular la retención de una cohorte de clientes?"
+headline: "¿Cómo medir la retención con un análisis de cohortes?"
 summary: "Siga a los clientes que pagaron por primera vez en enero. Distinga las suscripciones continuas de las reactivaciones tras una pausa."
 ---
 Una cohorte agrupa a clientes que comparten un evento inicial en el mismo periodo. Enero es el mes 0 para quienes pagaron por primera vez entonces. En abril, mes 3, se comprueba qué cuentas tienen una suscripción activa.

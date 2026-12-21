@@ -1,7 +1,7 @@
 ---
 name: "CAPEX y OPEX"
 title: "CAPEX y OPEX, ¿comprar o alquilar? | Iter Advisors"
-headline: "CAPEX y OPEX. ¿En qué mes compensa comprar la máquina?"
+headline: "¿Qué diferencia hay entre CAPEX y OPEX al comprar o alquilar?"
 summary: "El CAPEX recoge las inversiones en activos duraderos y el OPEX los gastos de explotación. Compara los pagos de una compra y un alquiler."
 ---
 Un taller puede comprar una máquina por 30.000 € y pagar 100 € de mantenimiento al mes. El alquiler cuesta 1.000 € mensuales con el mantenimiento incluido para la misma capacidad.
@@ -15,3 +15,7 @@ La máquina propia ahorra 900 € mensuales tras el mantenimiento. Al dividir 30
 ## ¿Cómo se refleja en contabilidad?
 
 La comparación excluye IVA, financiación, descuento financiero y valor de reventa. Antes de presupuestar el gasto contable, revisa la vida útil, las opciones del arrendamiento y las normas aplicables al contrato.
+
+## ¿Puede la empresa adelantar 30.000 €?
+
+Con 42.000 € en el banco, tras la compra quedan 12.000 € antes del mantenimiento. Si la nómina de 18.000 € vence antes del próximo cobro, faltan 6.000 €. Con el alquiler quedan 41.000 € tras la primera cuota. Tenga en cuenta esas fechas al estimar la [autonomía de caja](/es/recursos/glosario/cash-burn-runway).

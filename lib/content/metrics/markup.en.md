@@ -15,3 +15,7 @@ Divide cost by one minus the target margin. Here €60 divided by 0.60 gives €
 ## How far can the shop discount?
 
 For a minimum margin of 30%, divide €60 by 0.70. Round up to €85.72 to preserve the minimum. A €15 discount on the original price takes the lamp down to €85 and breaches the limit.
+
+## What if the seller pays for delivery?
+
+A €6 delivery fee increases [unit cost](/en/resources/glossary/unit-cost) to €66 per lamp. At a selling price of €100, €34 remains. To retain 40% of sales after delivery, the shop must charge **€110 before VAT** (€66 ÷ 0.60). Check who pays the freight before approving the discount.

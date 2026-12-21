@@ -15,3 +15,7 @@ La preparación pasa a 20 € por caja. Con un coste de 40 € y un precio de 36
 ## ¿Qué pedido mínimo conviene proponer?
 
 Cada venta aporta 16 € para cubrir la preparación. Al dividir 1.000 entre 16 y redondear al alza salen 63 cajas. Añade mermas, transporte y gastos generales para calcular el coste completo.
+
+## ¿Cuánto cuestan las unidades rechazadas?
+
+El cliente paga 3.600 € por 100 cajas válidas. Si se descartan cinco unidades de 20 €, el coste total pasa de 3.000 a 3.100 €. Cada caja entregada cuesta **31 €**. Quedan 500 € para cubrir los gastos ajenos al pedido. Inclúyalos al calcular el [umbral de rentabilidad](/es/recursos/glosario/umbral-rentabilidad) mensual del taller.

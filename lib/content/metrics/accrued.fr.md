@@ -1,7 +1,7 @@
 ---
 name: "Factures non parvenues (FNP)"
 title: "FNP en comptabilité, calcul et contrôle | Iter Advisors"
-headline: "Comment traiter une facture non parvenue sans compter deux fois la charge ?"
+headline: "Comment contrôler une facture non parvenue (FNP) sans doublon ?"
 summary: "Une prestation est livrée en décembre et facturée en janvier. Calculez la FNP, puis contrôlez l’écart entre estimation et facture."
 ---
 Une facture non parvenue (FNP) permet de rattacher à l’exercice une livraison ou une prestation déjà reçue dont la facture manque à la clôture.

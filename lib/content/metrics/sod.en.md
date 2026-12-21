@@ -1,7 +1,7 @@
 ---
 name: "Segregation of duties"
 title: "Segregation of duties in supplier payments | Iter Advisors"
-headline: "Who can both create a supplier and approve a payment?"
+headline: "How do you test segregation of duties in supplier payments?"
 summary: "Match supplier creation and payment approval rights by person. Identify overlapping access across accounts and decide what to review."
 ---
 Segregation of duties splits sensitive steps between different people. This check looks for anyone who can set up a supplier and authorise payment to that supplier alone.

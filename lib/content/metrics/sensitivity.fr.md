@@ -1,7 +1,7 @@
 ---
 name: "Analyse de sensibilité"
 title: "Analyse de sensibilité du résultat | Iter Advisors"
-headline: "Quelle hypothèse change le plus votre résultat annuel ?"
+headline: "Comment faire une analyse de sensibilité du résultat ?"
 summary: "Comparez un point de marge brute et une hausse de loyer. Calculez l’amélioration minimale qui absorbe le coût supplémentaire."
 ---
 Une analyse de sensibilité mesure la variation d’un résultat lorsqu’on change une hypothèse en gardant les autres constantes. Commencez par tester chaque hypothèse séparément, puis combinez-les.

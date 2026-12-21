@@ -23,7 +23,8 @@ describe.each(["fr","en","es"] as const)("Metric cards in %s",locale=>{
     const md = exportMetric(id,locale);
     const file = metricFile(id,locale);
     expect(md).toContain(file.headline);
-    expect(md).toContain(file.detail);
+    expect(md).toContain(file.detail.replaceAll("](/", "](https://www.iteradvisors.com/"));
+    expect(md).not.toContain("](/");
     expect(md).toContain(route[locale]);
     const {container}=render(<MetricSimulator id={id} locale={locale}/>);
     if (id === "breakeven") {

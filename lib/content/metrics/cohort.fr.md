@@ -1,7 +1,7 @@
 ---
 name: "Analyse de cohorte"
 title: "Analyse de cohorte et rétention à trois mois | Iter Advisors"
-headline: "Comment mesurer la rétention d’une cohorte de clients ?"
+headline: "Comment mesurer la rétention avec une analyse de cohorte ?"
 summary: "Suivez les clients qui ont payé pour la première fois en janvier et distinguez les abonnements continus des retours après une pause."
 ---
 Une cohorte regroupe les clients qui partagent un événement de départ sur la même période. Ici, janvier est le mois 0 du premier paiement. On vérifie en avril, au mois 3, quels comptes ont un abonnement actif.

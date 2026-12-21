@@ -1,7 +1,7 @@
 ---
 name: "Previsión de cierre"
 title: "Previsión de cierre y desviación anual | Iter Advisors"
-headline: "¿Cómo estimar en septiembre el gasto al cierre del año?"
+headline: "¿Cómo calcular la previsión de cierre del año en septiembre?"
 summary: "Sume los gastos de los nueve primeros meses y la previsión del último trimestre. Detecte duplicidades y calcule el margen de gasto."
 ---
 La previsión de cierre estima el gasto al final del ejercicio. La fecha de cierre se mantiene fija mientras los datos reales sustituyen cada mes a las estimaciones.

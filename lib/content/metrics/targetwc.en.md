@@ -1,7 +1,7 @@
 ---
 name: "Normalised working capital"
 title: "Normalised working capital target | Iter Advisors"
-headline: "How do you turn working capital days into a cash target?"
+headline: "How do you calculate a normalised working capital target?"
 summary: "Convert days of sales into a working capital target. Compare it with the closing balance and check whether seasonality explains the gap."
 ---
 Normalised working capital estimates how much funding the operating cycle typically requires at a given level of sales. This example expresses inventory, trade receivables and payables in days of sales excluding VAT.

@@ -1,7 +1,7 @@
 ---
 name: "Cohort analysis"
 title: "Cohort analysis and month 3 retention | Iter Advisors"
-headline: "How do you calculate retention for a customer cohort?"
+headline: "How do you measure retention with cohort analysis?"
 summary: "Follow customers who first paid in January. Separate uninterrupted subscriptions from customers who returned after a break."
 ---
 A cohort groups customers who share a starting event in the same period. January is month 0 for accounts making their first payment then. In April, month 3, we check which accounts have an active subscription.

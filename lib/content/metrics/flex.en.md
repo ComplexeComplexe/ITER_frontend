@@ -1,7 +1,7 @@
 ---
 name: "Flexible budget"
 title: "Flexible budget and spending variance | Iter Advisors"
-headline: "How do you flex a budget for actual activity?"
+headline: "How do you calculate a flexible budget for actual output?"
 summary: "A warehouse spends €3,600 more than planned. Adjusting for extra shipments leaves €800 for the operations team to investigate."
 ---
 A flexible budget sets expected costs at different activity levels. At month-end, apply the original variable rate to actual volume and keep fixed costs unchanged within the relevant capacity range.

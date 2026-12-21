@@ -15,3 +15,7 @@ At 6% a year on a contractual 360-day basis, additional interest is €95,000 ×
 ## What if the customer pays late?
 
 Vary the number of days and the rate in an [Excel data table](https://support.microsoft.com/en-us/excel/calculate-multiple-results-by-using-a-data-table). An extra 15 days adds €237.50 of interest and delays the date when you can reuse the funds.
+
+## Can the importer pay another €40,000 invoice?
+
+With €25,000 left to draw and no new receipts, the importer is €15,000 short. If the supplier agrees to [longer payment terms](/en/resources/glossary/days-payable-outstanding) on that balance, enter both instalments in the cash forecast. Check that the customer’s payment clears before the second instalment falls due.

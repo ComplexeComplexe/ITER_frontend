@@ -1,7 +1,7 @@
 ---
 name: "Ratio de cobertura de intereses"
 title: "Ratio de cobertura de intereses con ejemplo | Iter Advisors"
-headline: "¿Cómo cambia la cobertura de intereses al pedir un préstamo?"
+headline: "¿Cómo calcular el ratio de cobertura de intereses de un préstamo?"
 summary: "Divida el EBIT entre los intereses del mismo periodo. Simule una nueva deuda y distinga la cobertura de intereses del DSCR."
 ---
 El ratio de cobertura de intereses indica cuántas veces el resultado antes de intereses e impuestos cubre los intereses del periodo.

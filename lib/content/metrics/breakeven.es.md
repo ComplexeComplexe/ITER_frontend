@@ -1,7 +1,7 @@
 ---
 name: Umbral de rentabilidad o punto muerto
 title: "Umbral de rentabilidad y simulador | Iter Advisors"
-headline: "¿Cuánto hay que vender para contratar a una persona más?"
+headline: "¿Cómo calcular el umbral de rentabilidad antes de contratar?"
 summary: "El umbral de rentabilidad indica las ventas que cubren todos los costes del negocio. Simule cómo cambia al contratar a una persona según su margen."
 ---
 Una empresa de mantenimiento factura 80.000 € al mes sin IVA. Los repuestos y las subcontratas cuestan 48.000 €. Quedan 32.000 € para cubrir 30.000 € de costes fijos. El gerente quiere contratar a una técnica por un coste total de 4.000 € al mes, incluidas las cotizaciones empresariales.

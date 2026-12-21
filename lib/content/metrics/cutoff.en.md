@@ -1,7 +1,7 @@
 ---
 name: "Accounting cut-off"
 title: "Accounting cut-off for sales at year-end | Iter Advisors"
-headline: "How do you test revenue cut-off at year-end?"
+headline: "How do you test the accounting cut-off for sales at year-end?"
 summary: "Reconcile December sales with January invoices and customer acceptance records. Calculate the adjustment and check for double counting."
 ---
 A cut-off test checks that transactions fall in the right accounting period. In this example the contract covers separate jobs, each completed and accepted on the sign-off date.

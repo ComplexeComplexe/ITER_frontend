@@ -1,7 +1,7 @@
 ---
 name: Break-even point
 title: "Break-even point calculator for a new hire | Iter Advisors"
-headline: "How much more do you need to sell to hire someone?"
+headline: "How do you calculate the break-even point for a new hire?"
 summary: "Break-even sales cover all the costs in your model. Test how a new hire changes the monthly sales target at different contribution margins."
 ---
 A maintenance business bills €80,000 a month excluding VAT. Parts and subcontractors cost €48,000. That leaves €32,000 to cover €30,000 in fixed costs. The owner wants to hire a technician at a total cost of €4,000 a month including employer contributions.

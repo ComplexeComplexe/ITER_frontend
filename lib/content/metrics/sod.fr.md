@@ -1,7 +1,7 @@
 ---
 name: "Séparation des tâches"
 title: "Séparation des tâches et droits de paiement | Iter Advisors"
-headline: "Qui peut à la fois créer un fournisseur et valider son paiement ?"
+headline: "Comment vérifier la séparation des tâches avant un paiement ?"
 summary: "Croisez les droits de création et de paiement par personne. Repérez les cumuls derrière plusieurs comptes et choisissez les dossiers à vérifier."
 ---
 La séparation des tâches répartit les étapes sensibles d’une opération entre plusieurs personnes. Pour un paiement, le contrôle porte ici sur la capacité à créer un fournisseur et à autoriser seul son règlement.

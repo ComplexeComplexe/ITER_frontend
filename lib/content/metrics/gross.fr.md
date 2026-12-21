@@ -15,3 +15,7 @@ Si l’inventaire physique confirme seulement 30 000 € de stock final, la marg
 ## Comment expliquer la baisse à l’équipe commerciale ?
 
 Comparez deux mois produit par produit. Isolez le prix net après remises, le coût d’achat et le poids de chaque référence dans les ventes. Un déplacement des volumes vers les produits moins rentables peut faire baisser le taux global sans changement de tarif.
+
+## Quel prix pour garder 45 % de marge si les achats augmentent ?
+
+Si le coût des mêmes ventes passe à 121 000 €, il faut facturer **220 000 €** pour conserver 45 % des ventes en marge brute (121 000 ÷ 0,55). Avant de modifier le tarif, vérifiez que le commercial applique le [taux de marque](/ressources/glossaire/taux-marge-taux-marque) au prix de vente. Ajouter 45 % au coût donnerait seulement 175 450 €.
