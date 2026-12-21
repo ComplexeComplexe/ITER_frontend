@@ -49,6 +49,16 @@ describe.each(["fr","en","es"] as const)("Metric cards in %s",locale=>{
 
 it("ties the worked examples to the displayed totals",()=>{
   const examples = {
+    creditline:[300000,275000,25000],
+    absorption:[36,40,76],
+    flex:[20800,21600,800],
+    yearend:[1200000,1250000,50000],
+    cohort:[180,135,75],
+    equity:[5000000,900000,4100000],
+    adjusted:[480000,35000,515000],
+    targetwc:[450000,390000,-60000],
+    sod:[11,6,2],
+    trail:[100,8,92],
     netcash:[110000,38000,72000],
     leverage:[50000,35000,-15000],
     interest:[180000,60000,3],
@@ -79,6 +89,16 @@ it("ties the worked examples to the displayed totals",()=>{
     expect(comparison(id,models[id].defaults)).toEqual(examples[id]);
   }
   expect(comparison("safety",[80000,100000])[2]).toBe(-25);
+  expect(comparison("creditline",[300000,180000,140000])[2]).toBe(-20000);
+  expect(comparison("absorption",[36,48000,2000,2])[2]).toBe(84);
+  expect(comparison("flex",[8000,4,3200,20800])[2]).toBe(0);
+  expect(comparison("yearend",[1200000,870000,330000])[2]).toBe(0);
+  expect(comparison("cohort",[120,0,60])[2]).toBeCloseTo(66.67,2);
+  expect(comparison("equity",[5000000,1200000,200000])[2]).toBe(4000000);
+  expect(comparison("adjusted",[480000,40000,25000])[2]).toBe(495000);
+  expect(comparison("targetwc",[3600000,-10,0])[0]).toBe(-100000);
+  expect(comparison("sod",[9,4,0])[2]).toBe(0);
+  expect(comparison("trail",[100,0,0])[2]).toBe(100);
   expect(comparison("zero",[100,110,30])[2]).toBe(-3600);
   expect(comparison("stock",[0,20000,10000])[2]).toBe(0);
   expect(comparison("day",[12000,15,20,6])[2]).toBe(100);

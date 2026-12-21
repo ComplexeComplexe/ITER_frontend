@@ -7,6 +7,16 @@ import { metricPaths, revision, type Metric } from "./metric-routes";
 
 const site = "https://www.iteradvisors.com";
 export const sources = {
+  creditline: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/commercial-lending/revolving-credit-facility/"],
+  absorption: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/accounting/absorption-costing-guide/"],
+  flex: ["ACCA","https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f5/technical-articles/budgeting1.html"],
+  yearend: ["Oracle","https://docs.oracle.com/en/cloud/saas/planning-budgeting-cloud/epbug/fin_trend_descriptions_100xa8257468.html"],
+  cohort: ["Google Analytics","https://support.google.com/analytics/answer/12664847?hl=en"],
+  equity: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/valuation/what-is-equity-value/"],
+  adjusted: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/valuation/adjusted-ebitda/"],
+  targetwc: ["Bpifrance Création","https://bpifrance-creation.fr/encyclopedie/reprendre-entreprise-etapes/diagnostiquer-evaluer/diagnostic-financier-reprise-titres"],
+  sod: ["NIST","https://csrc.nist.gov/glossary/term/Separation_of_Duty"],
+  trail: ["NIST","https://csrc.nist.gov/glossary/term/audit_trail"],
   netcash: ["Compta-Facile","https://www.compta-facile.com/tresorerie-nette-tn-definition-calcul-et-interet/"],
   leverage: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/financial-modeling/operating-financial-leverage/"],
   interest: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/commercial-lending/interest-coverage-ratio/"],

@@ -5,6 +5,56 @@ import ReactMarkdown from "react-markdown";
 
 // Use the French canonical as a stable key. The locale map resolves both ends of each link.
 export const glossaryNotes: Record<string, Record<Locale, string>> = {
+  "/ressources/outils/kyriba": {
+    fr: "Pour consolider les positions de plusieurs banques dans Kyriba, séparez les soldes en compte de la [part disponible d’une ligne de crédit](/ressources/glossaire/ligne-credit-renouvelable-entreprise). Un tirage augmente aussi la dette.",
+    en: "When consolidating bank positions in Kyriba, keep cash balances separate from [undrawn revolving credit](/ressources/glossaire/ligne-credit-renouvelable-entreprise). A drawdown increases debt as well as cash.",
+    es: "Al consolidar bancos en Kyriba, separe el saldo en cuenta del [importe disponible en la póliza de crédito](/ressources/glossaire/ligne-credit-renouvelable-entreprise). Disponer de fondos también aumenta la deuda.",
+  },
+  "/ressources/outils/sage": {
+    fr: "Pour rapprocher Sage des relevés d’atelier, vérifiez les heures machine retenues dans le [coût complet de production](/ressources/glossaire/cout-complet) avant de comparer les gammes.",
+    en: "When matching Sage figures to workshop records, check the machine hours used for [absorption costing](/ressources/glossaire/cout-complet) before comparing product lines.",
+    es: "Al conciliar Sage con los partes del taller, revise las horas máquina empleadas en el [coste completo de producción](/ressources/glossaire/cout-complet) antes de comparar las gamas.",
+  },
+  "/ressources/outils/pleo": {
+    fr: "Avant d’interpréter un dépassement dans Pleo, comparez les frais au [budget flexible](/ressources/glossaire/budget-flexible) calculé sur le nombre réel d’expéditions.",
+    en: "Before investigating excess spend in Pleo, compare the cost with a [flexible budget](/ressources/glossaire/budget-flexible) based on the actual number of shipments.",
+    es: "Antes de investigar un exceso de gasto en Pleo, compare el coste con el [presupuesto flexible](/ressources/glossaire/budget-flexible) para el número real de envíos.",
+  },
+  "/ressources/blog/cfo-externe-role-missions-2026": {
+    fr: "Pour évaluer le travail du DAF, demandez-lui de décomposer [l’atterrissage budgétaire](/ressources/glossaire/atterrissage-budgetaire) entre dépenses déjà comptabilisées et hypothèses de fin d’année.",
+    en: "Ask your CFO to split the [year-end forecast](/ressources/glossaire/atterrissage-budgetaire) into costs already recognised and assumptions for the remaining months.",
+    es: "Pida al director financiero que desglose la [previsión de cierre](/ressources/glossaire/atterrissage-budgetaire) entre gastos ya registrados y estimaciones para los meses restantes.",
+  },
+  "/ressources/blog/les-10-outils-pour-cfos-startup": {
+    fr: "Pour rapprocher les chiffres du CRM et de la facturation, [analysez une cohorte de clients](/ressources/glossaire/analyse-cohorte) à partir du premier paiement et gardez le même identifiant de compte.",
+    en: "To reconcile CRM and billing data, build a [customer cohort analysis](/ressources/glossaire/analyse-cohorte) around the first payment and use the same account identifier across tools.",
+    es: "Para conciliar el CRM y la facturación, haga un [análisis de cohortes](/ressources/glossaire/analyse-cohorte) desde el primer pago y conserve el mismo identificador de cuenta en ambas herramientas.",
+  },
+  "/ressources/cas-clients/solarmente-serie-b-cleantech": {
+    fr: "Pour lire une proposition d’investissement, [distinguez valeur d’entreprise et valeur des titres](/ressources/glossaire/valeur-entreprise-valeur-titres) avant de calculer la part du capital qui revient à chaque actionnaire.",
+    en: "When reading an investment offer, [distinguish enterprise value from equity value](/ressources/glossaire/valeur-entreprise-valeur-titres) before calculating each shareholder’s stake.",
+    es: "Antes de calcular la participación de cada socio en una oferta, [distinga el valor de empresa del valor de las acciones](/ressources/glossaire/valeur-entreprise-valeur-titres).",
+  },
+  "/ressources/blog/choisir-cabinet-daf-externalise": {
+    fr: "Pour comparer deux cabinets, demandez à chacun comment il documenterait un [EBITDA retraité](/ressources/glossaire/ebitda-retraite) et quelles pièces il fournirait à un acquéreur.",
+    en: "When comparing advisers, ask how they would document [adjusted EBITDA](/ressources/glossaire/ebitda-retraite) and what evidence they would give a buyer.",
+    es: "Al comparar despachos, pregunte cómo justificarían el [EBITDA ajustado](/ressources/glossaire/ebitda-retraite) y qué documentos pondrían a disposición de un comprador.",
+  },
+  "/ressources/blog/agicap-vs-fygr-outil-tresorerie": {
+    fr: "Pour comparer deux outils de trésorerie, chargez le même scénario de ventes et [estimez le BFR normatif](/ressources/glossaire/bfr-normatif) avant de tester le pic saisonnier.",
+    en: "To compare cash forecasting tools, use identical sales assumptions and [estimate normalised working capital](/ressources/glossaire/bfr-normatif) before modelling seasonal peaks.",
+    es: "Para comparar programas de tesorería, use las mismas ventas y [estime el circulante operativo normalizado](/ressources/glossaire/bfr-normatif) antes de simular un pico estacional.",
+  },
+  "/ressources/blog/ia-validation-facture": {
+    fr: "Avant de déléguer une validation à un agent, [contrôlez la séparation des tâches](/ressources/glossaire/separation-taches) entre la modification des coordonnées bancaires et l’autorisation du paiement.",
+    en: "Before delegating approvals to an agent, [check segregation of duties](/ressources/glossaire/separation-taches) between changing bank details and releasing a payment.",
+    es: "Antes de delegar una aprobación en un agente, [revise la segregación de funciones](/ressources/glossaire/separation-taches) entre el cambio de datos bancarios y la autorización del pago.",
+  },
+  "/ressources/blog/ia-et-automatisation-des-taches-repetitives": {
+    fr: "Pour tester la [piste d’audit](/ressources/glossaire/piste-audit) d’une automatisation, partez d’un paiement et retrouvez la facture, la règle appliquée et la décision finale.",
+    en: "To check an automation’s [audit trail](/ressources/glossaire/piste-audit), work backwards from payment to the invoice, the rule applied and the final decision.",
+    es: "Para comprobar la [pista de auditoría](/ressources/glossaire/piste-audit) de una automatización, parta del pago y localice la factura, la regla aplicada y la decisión final.",
+  },
   "/ressources/outils/agicap": {
     fr: "Avant de reprendre le solde d’Agicap comme point de départ du prévisionnel, [calculez la trésorerie nette](/ressources/glossaire/tresorerie-nette) sur le même périmètre de comptes et à la même date.",
     en: "Before using Agicap’s opening balance in a forecast, [reconcile the net cash position](/ressources/glossaire/tresorerie-nette) across the same accounts at the same cut-off time.",
