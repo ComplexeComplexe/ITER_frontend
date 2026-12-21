@@ -1,6 +1,56 @@
 import type { Locale } from '../i18n';
 
 export const metricPaths = {
+  creditline: {
+    fr: "/ressources/glossaire/ligne-credit-renouvelable-entreprise",
+    en: "/en/resources/glossary/revolving-credit-facility",
+    es: "/es/recursos/glosario/poliza-credito",
+  },
+  absorption: {
+    fr: "/ressources/glossaire/cout-complet",
+    en: "/en/resources/glossary/absorption-costing",
+    es: "/es/recursos/glosario/coste-completo",
+  },
+  flex: {
+    fr: "/ressources/glossaire/budget-flexible",
+    en: "/en/resources/glossary/flexible-budget",
+    es: "/es/recursos/glosario/presupuesto-flexible",
+  },
+  yearend: {
+    fr: "/ressources/glossaire/atterrissage-budgetaire",
+    en: "/en/resources/glossary/year-end-forecast",
+    es: "/es/recursos/glosario/prevision-cierre",
+  },
+  cohort: {
+    fr: "/ressources/glossaire/analyse-cohorte",
+    en: "/en/resources/glossary/cohort-analysis",
+    es: "/es/recursos/glosario/analisis-cohortes",
+  },
+  equity: {
+    fr: "/ressources/glossaire/valeur-entreprise-valeur-titres",
+    en: "/en/resources/glossary/enterprise-value-vs-equity-value",
+    es: "/es/recursos/glosario/valor-empresa-valor-acciones",
+  },
+  adjusted: {
+    fr: "/ressources/glossaire/ebitda-retraite",
+    en: "/en/resources/glossary/adjusted-ebitda",
+    es: "/es/recursos/glosario/ebitda-ajustado",
+  },
+  targetwc: {
+    fr: "/ressources/glossaire/bfr-normatif",
+    en: "/en/resources/glossary/normalised-working-capital",
+    es: "/es/recursos/glosario/fondo-maniobra-operativo",
+  },
+  sod: {
+    fr: "/ressources/glossaire/separation-taches",
+    en: "/en/resources/glossary/segregation-of-duties",
+    es: "/es/recursos/glosario/segregacion-funciones",
+  },
+  trail: {
+    fr: "/ressources/glossaire/piste-audit",
+    en: "/en/resources/glossary/audit-trail",
+    es: "/es/recursos/glosario/pista-auditoria",
+  },
   netcash: {
     fr: "/ressources/glossaire/tresorerie-nette",
     en: "/en/resources/glossary/net-cash-position",
