@@ -49,6 +49,10 @@ describe.each(["fr","en","es"] as const)("Metric cards in %s",locale=>{
 
 it("ties the worked examples to the displayed totals",()=>{
   const examples = {
+    day:[800,600,75], convert:[50000,52000,2000], prepaid:[12000,3000,9000],
+    accrued:[8000,8400,400], "cap-table":[100000,125000,64], fixed:[500,1000,1500],
+    safety:[125000,100000,20], stock:[90000,150000,6], sensitivity:[20000,12000,8000],
+    zero:[36000,29520,6480],
     payroll:[600000,36000,636000], fte:[10,9,1], caf:[40000,60000,25000],
     marginal:[12,14,400], op:[300000,310000,-10000], arpu:[300,700,30],
     earn:[1500000,100000,1600000], roic:[900000,1100000,8],
@@ -64,6 +68,11 @@ it("ties the worked examples to the displayed totals",()=>{
   for (const id of Object.keys(examples) as Array<keyof typeof examples>) {
     expect(comparison(id,models[id].defaults)).toEqual(examples[id]);
   }
+  expect(comparison("safety",[80000,100000])[2]).toBe(-25);
+  expect(comparison("zero",[100,110,30])[2]).toBe(-3600);
+  expect(comparison("stock",[0,20000,10000])[2]).toBe(0);
+  expect(comparison("day",[12000,15,20,6])[2]).toBe(100);
+  expect(comparison("convert",[500000,0,10])[2]).toBe(0);
   expect([11,12,48,60].map(month=>comparison("vesting",[4800,48,month])[2])).toEqual([0,1200,4800,4800]);
   expect(comparison("recon",[85000,4000,1000,82000])[2]).toBe(0);
   expect(comparison("unit",[1000,20,50])[2]).toBe(40);

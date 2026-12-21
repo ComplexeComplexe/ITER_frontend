@@ -186,6 +186,66 @@ export const models = {
     en: ["Cash","Current receivables","Inventory","Current liabilities","Current assets","Current liabilities","Current ratio","Short-term coverage"],
     es: ["Tesorería","Derechos de cobro a corto plazo","Existencias","Pasivo corriente","Activo corriente","Pasivo corriente","Ratio de liquidez","Cobertura a corto plazo"],
   },
+  day: {
+    defaults: [12000,15,20,8], limits: [[1000,50000,500],[1,60,1],[1,60,1],[1,12,1]], inputs: "€nnn",
+    fr: ["Forfait HT","Jours prévus","Jours travaillés","Heures par jour","TJM prévu","TJM réalisé","Taux horaire réalisé","Du devis au temps passé"],
+    en: ["Fee excl. VAT","Days quoted","Days worked","Hours per day","Quoted day rate","Effective day rate","Effective hourly rate","What the project pays"],
+    es: ["Precio sin IVA","Días previstos","Días trabajados","Horas al día","Tarifa diaria prevista","Tarifa diaria real","Precio real por hora","Del presupuesto a las horas reales"],
+  },
+  convert: {
+    defaults: [500000,20000,10], limits: [[50000,2000000,10000],[0,150000,1000],[1,100,1]], inputs: "€€€",
+    fr: ["Principal","Intérêts courus","Prix par action","Principal seul","Avec intérêts","Actions supplémentaires","Nombre théorique d’actions"],
+    en: ["Principal","Accrued interest","Price per share","Principal only","Including interest","Additional shares","Theoretical share count"],
+    es: ["Principal","Intereses devengados","Precio por acción","Solo principal","Con intereses","Acciones adicionales","Número teórico de acciones"],
+  },
+  prepaid: {
+    defaults: [12000,3], limits: [[1200,60000,1200],[0,12,1]], inputs: "€n",
+    fr: ["Prime annuelle","Mois écoulés","Prime totale","Charge de l’exercice","Charge constatée d’avance","Répartition de la prime"],
+    en: ["Annual premium","Months elapsed","Total premium","Expense this year","Prepayment","Insurance allocation"],
+    es: ["Prima anual","Meses transcurridos","Prima total","Gasto del ejercicio","Gasto anticipado","Reparto de la prima"],
+  },
+  accrued: {
+    defaults: [8000,8400], limits: [[0,30000,100],[0,30000,100]], inputs: "€€",
+    fr: ["Estimation HT","Facture reçue HT","Charge estimée","Coût facturé","Écart à expliquer","Contrôle à réception"],
+    en: ["Estimate excl. VAT","Invoice excl. VAT","Accrued expense","Invoiced cost","Difference to investigate","Invoice reconciliation"],
+    es: ["Estimación sin IVA","Factura sin IVA","Gasto estimado","Coste facturado","Diferencia por revisar","Conciliación de la factura"],
+  },
+  "cap-table": {
+    defaults: [80000,20000,25000], limits: [[1000,200000,1000],[0,150000,1000],[0,200000,1000]], inputs: "nnn",
+    fr: ["Actions du fondateur","Autres actions existantes","Actions créées","Avant la levée","Après la levée","Part du fondateur après levée","Capital en nombre d’actions"],
+    en: ["Founder shares","Other existing shares","New shares issued","Before the round","After the round","Founder ownership after funding","Shares outstanding"],
+    es: ["Acciones del fundador","Otras acciones existentes","Acciones nuevas","Antes de la ronda","Después de la ronda","Participación final del fundador","Capital en acciones"],
+  },
+  fixed: {
+    defaults: [500,10,10000], limits: [[0,5000,50],[0,100,1],[0,100000,500]], inputs: "€nn",
+    fr: ["Forfait mensuel","Centimes par envoi","Envois du mois","Part fixe","Part variable","Coût mensuel","Décomposition du contrat"],
+    en: ["Monthly base fee","Cents per message","Messages sent","Fixed cost","Variable cost","Monthly cost","Contract breakdown"],
+    es: ["Cuota mensual","Céntimos por envío","Envíos del mes","Coste fijo","Coste variable","Coste mensual","Desglose del contrato"],
+  },
+  safety: {
+    defaults: [125000,100000], limits: [[10000,500000,5000],[0,500000,5000]], inputs: "€€",
+    fr: ["Ventes HT","Seuil de rentabilité","Ventes réalisées","Ventes au seuil","Indice de sécurité","Écart au seuil de rentabilité"],
+    en: ["Sales excl. VAT","Break-even revenue","Actual sales","Break-even sales","Margin of safety (%)","Sales against break-even"],
+    es: ["Ventas sin IVA","Umbral de rentabilidad","Ventas reales","Ventas de equilibrio","Margen de seguridad (%)","Ventas y punto de equilibrio"],
+  },
+  stock: {
+    defaults: [720000,90000,150000], limits: [[0,2000000,10000],[10000,500000,5000],[10000,500000,5000]], inputs: "€€€",
+    fr: ["Coût annuel des ventes","Stock initial","Stock final","Début d’exercice","Fin d’exercice","Rotations par an","Stocks valorisés au coût"],
+    en: ["Annual cost of goods sold","Opening inventory","Closing inventory","Opening balance","Closing balance","Turns per year","Inventory at cost"],
+    es: ["Coste anual de ventas","Existencias iniciales","Existencias finales","Saldo inicial","Saldo final","Rotaciones al año","Existencias a coste"],
+  },
+  sensitivity: {
+    defaults: [2000000,1,12000], limits: [[100000,10000000,100000],[0,10,1],[0,100000,1000]], inputs: "€n€",
+    fr: ["Ventes annuelles","Gain de marge en points","Hausse annuelle du loyer","Gain de marge","Surcoût du loyer","Variation du résultat","Effets annuels sur le résultat"],
+    en: ["Annual sales","Margin gain in percentage points","Annual rent increase","Extra gross profit","Extra rent","Change in operating profit","Annual profit drivers"],
+    es: ["Ventas anuales","Mejora del margen en puntos","Subida anual del alquiler","Margen adicional","Sobrecoste del alquiler","Variación del resultado","Efectos anuales en el resultado"],
+  },
+  zero: {
+    defaults: [100,82,30], limits: [[0,500,1],[0,500,1],[1,150,1]], inputs: "nn€",
+    fr: ["Licences actuelles","Licences nécessaires","Prix mensuel par licence","Reconduction sur un an","Besoin sur un an","Économie annuelle potentielle","Budget annuel des licences"],
+    en: ["Current licences","Licences needed","Monthly cost per licence","Annual renewal","Annual requirement","Potential annual saving","Annual licence spend"],
+    es: ["Licencias actuales","Licencias necesarias","Precio mensual por licencia","Renovación anual","Necesidad anual","Ahorro anual potencial","Presupuesto anual de licencias"],
+  },
 } satisfies Record<Metric, {defaults:number[]; limits:number[][]; inputs:string} & Record<Locale,string[]>>;
 
 // The three output rows are the two plotted measures and the labelled result.
@@ -196,6 +256,16 @@ export function comparison(id: Metric, [a,b,c,d]: number[]) {
       return [a,advance,advance-c];
     }
     case "capex": return [a+c*d,b*c,b*c-a-c*d];
+    case "day": return [a/b,a/c,a/(c*d)];
+    case "convert": return [a/c,(a+b)/c,b/c];
+    case "prepaid": return [a,a*b/12,a*(12-b)/12];
+    case "accrued": return [a,b,b-a];
+    case "cap-table": return [a+b,a+b+c,100*a/(a+b+c)];
+    case "fixed": return [a,b*c/100,a+b*c/100];
+    case "safety": return [a,b,100*(a-b)/a];
+    case "stock": return [b,c,2*a/(b+c)];
+    case "sensitivity": return [a*b/100,c,a*b/100-c];
+    case "zero": return [12*a*c,12*b*c,12*(a-b)*c];
     case "unit": return [a/c,b,a/c+b];
     case "vesting": {
       const vested = c<12 ? 0 : Math.floor(a*Math.min(c,b)/b);
@@ -238,10 +308,10 @@ export function comparison(id: Metric, [a,b,c,d]: number[]) {
 }
 
 export function resultText(id:Metric, locale:Locale, value:number, row:number) {
-  if (id==="vesting" || id==="fte" || (id==="arpu" && row<2)) return value.toLocaleString(INTL_LOCALE[locale]);
-  if (id==="unit" || id==="marginal" || id==="arpu") return value.toLocaleString(INTL_LOCALE[locale],{style:"currency",currency:"EUR"});
-  if ((id==="dscr" || id==="current") && row===2) return value.toLocaleString(INTL_LOCALE[locale],{maximumFractionDigits:3})+" ×";
-  if ((id==="markup" && row<2) || ((id==="gross" || id==="roic") && row===2))
+  if (id==="convert" || (id==="cap-table" && row<2) || id==="vesting" || id==="fte" || (id==="arpu" && row<2)) return value.toLocaleString(INTL_LOCALE[locale]);
+  if (id==="day" || id==="unit" || id==="marginal" || id==="arpu") return value.toLocaleString(INTL_LOCALE[locale],{style:"currency",currency:"EUR"});
+  if ((id==="stock" || id==="dscr" || id==="current") && row===2) return value.toLocaleString(INTL_LOCALE[locale],{maximumFractionDigits:3})+" ×";
+  if ((id==="markup" && row<2) || ((id==="cap-table" || id==="safety" || id==="gross" || id==="roic") && row===2))
     return value.toLocaleString(INTL_LOCALE[locale],{maximumFractionDigits:1})+(locale==="en"?"%":" %");
   if (id==="cycle") return value + {fr:" j",en:" d",es:" d"}[locale];
   if (id==="nrr" && row===2) return value.toLocaleString(INTL_LOCALE[locale])+(locale==="en"?"%":" %");
