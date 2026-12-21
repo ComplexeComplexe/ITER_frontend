@@ -10,10 +10,32 @@ import PageLayout from "@/components/PageLayout";
 import Breadcrumb from "@/components/Breadcrumb";
 import MetricSimulator from "@/components/finance/MetricSimulator";
 
+const links = {
+  cash: ["/ressources/blog/reduire-bfr-7-leviers-actionnables","Réduire son BFR","Reduce working capital needs","Reducir las necesidades de circulante"],
+  budget: ["/ressources/blog/suivi-budgetaire-mensuel","Suivre le budget chaque mois","Track your monthly budget","Controlar el presupuesto mensual"],
+  treasury: ["/services/previsionnel-tresorerie","Prévoir ses encaissements","Forecast cash receipts","Prever los cobros"],
+  control: ["/services/controle-de-gestion-externalise","Analyser ses marges","Analyse your margins","Analizar los márgenes"],
+  lab: ["/ressources/ia-finance#budget","Tester un devis dans le LAB IA","Test a quote in the AI LAB","Simular una compra en el LAB IA"],
+  recurring: ["/ressources/glossaire/arr-mrr","Distinguer ARR et MRR","Compare ARR and MRR","Diferenciar ARR y MRR"],
+  startup: ["/fractional-cfo-startups","Pilotage financier pour startups","Financial planning for startups","Gestión financiera para startups"],
+  audit: ["/services/ma-due-diligence","Préparer une due diligence","Prepare for due diligence","Preparar la due diligence"],
+  earnings: ["/ressources/glossaire/ebitda","Calculer l’EBITDA","Calculate EBITDA","Calcular el EBITDA"],
+  threshold: [metricPaths.breakeven.fr,"Simuler le seuil de rentabilité","Calculate break-even sales","Calcular el umbral de rentabilidad"],
+  cycle: [metricPaths.cycle.fr,"Calculer le cycle de trésorerie","Calculate the cash cycle","Calcular el ciclo de caja"],
+  client: [metricPaths.dso.fr,"Calculer le délai client","Calculate DSO","Calcular el periodo de cobro"],
+  supplier: [metricPaths.dpo.fr,"Calculer le délai fournisseur","Calculate DPO","Calcular el periodo de pago"],
+  committed: [metricPaths.committed.fr,"Vérifier le budget engagé","Review committed costs","Revisar el gasto comprometido"],
+};
+const nextLinks: Record<Metric, (keyof typeof links)[]> = {
+  dso:["cash","treasury"], breakeven:["budget","control"],
+  dpo:["cycle","treasury"], ageing:["client","cash"], cycle:["client","supplier","treasury"],
+  contribution:["threshold","control"], variance:["committed","budget","control"],
+  committed:["lab","budget"], nrr:["recurring","startup"], debt:["earnings","audit"],
+};
 const copy = {
-  fr: ["Ressources","Glossaire","Exemple fictif","Télécharger la fiche Markdown","Réduire son BFR","Suivre le budget chaque mois","Prévoir ses encaissements","Analyser ses marges"],
-  en: ["Resources","Glossary","Illustrative example","Download the Markdown guide","Reduce working capital needs","Track your monthly budget","Forecast cash receipts","Analyse your margins"],
-  es: ["Recursos","Glosario","Ejemplo ficticio","Descargar la ficha en Markdown","Reducir las necesidades de circulante","Controlar el presupuesto mensual","Prever los cobros","Analizar los márgenes"],
+  fr: ["Ressources","Glossaire","Exemple fictif","Télécharger la fiche Markdown"],
+  en: ["Resources","Glossary","Illustrative example","Download the Markdown guide"],
+  es: ["Recursos","Glosario","Ejemplo ficticio","Descargar la ficha en Markdown"],
 };
 
 export function metricMetadata(id: Metric, locale: Locale) {
@@ -36,7 +58,7 @@ export default async function MetricGuide({id,locale}:{id:Metric;locale:Locale})
     {"@type":"DefinedTerm","@id":url+"#term",name:file.name,url,description:file.summary,
       inDefinedTermSet:{"@id":site+hub+"#glossary"}},
   ]};
-  const dso = id==="dso";
+  const labelIndex = {fr:1,en:2,es:3}[locale];
   const prose="prose prose-lg max-w-none prose-headings:font-heading prose-h2:text-2xl prose-p:text-foreground";
   return <PageLayout locale={locale} cmsNavigation={await getCmsNavigation(locale)}>
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema).replace(/</g,"\\u003c")}}/>
@@ -51,8 +73,9 @@ export default async function MetricGuide({id,locale}:{id:Metric;locale:Locale})
       <div className="mt-7 border-t border-border pt-5 flex flex-wrap gap-x-6 text-iter-violet underline underline-offset-4 [&_a]:py-3">
         <a href={sources[id][1]}>{sources[id][0]}</a>
         <a href={"/markdown/"+locale+"/"+metricSlug(id,locale)+".md"} download>{t[3]}</a>
-        <Link href={href(dso?"/ressources/blog/reduire-bfr-7-leviers-actionnables":"/ressources/blog/suivi-budgetaire-mensuel")}>{t[dso?4:5]}</Link>
-        <Link href={href(dso?"/services/previsionnel-tresorerie":"/services/controle-de-gestion-externalise")}>{t[dso?6:7]}</Link>
+        {nextLinks[id].map(key => (
+          <Link key={key} href={href(links[key][0])}>{links[key][labelIndex]}</Link>
+        ))}
       </div>
     </article>
   </PageLayout>;

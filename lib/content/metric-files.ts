@@ -2,13 +2,21 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import matter from "gray-matter";
 import type { Locale } from "../i18n";
-import { comparison, euros, models } from "../metric-model";
+import { comparison, resultText, models } from "../metric-model";
 import { metricPaths, revision, type Metric } from "./metric-routes";
 
 const site = "https://www.iteradvisors.com";
 export const sources = {
   dso: ["Banque de France", "https://www.banque-france.fr/index.php/system/files/2024-10/BDF254_4_Delais_paiements_web.pdf#page=15"],
   breakeven: ["Bpifrance Création", "https://bpifrance-creation.fr/seuil-rentabilite"],
+  dpo: ["Banque de France","https://www.banque-france.fr/system/files/2024-10/BDF254_4_Delais_paiements_web.pdf#page=15"],
+  ageing: ["Pennylane","https://help.pennylane.com/fr/articles/34394-utiliser-la-balance-agee"],
+  cycle: ["ACCA","https://www.accaglobal.com/an/en/student/exam-support-resources/fundamentals-exams-study-resources/f9/technical-articles/wcm.html"],
+  contribution: ["Bpifrance Création","https://bpifrance-creation.fr/taux-marge-couts-variables"],
+  variance: ["ACCA","https://www.accaglobal.com/sg/en/student/exam-support-resources/fundamentals-exams-study-resources/f5/technical-articles/mat-yield.html"],
+  committed: ["Oracle","https://docs.oracle.com/cd/E41948_01/fscm92pbh1/eng/fscm/fscc/task_CreatingandReviewingBudgetOverviewInquiries-9f22c4.html"],
+  nrr: ["Stripe","https://stripe.com/fr/resources/more/net-revenue-retention"],
+  debt: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/valuation/net-debt/"],
 };
 
 export function metricFile(id: Metric, locale: Locale) {
@@ -25,10 +33,10 @@ export function metricFile(id: Metric, locale: Locale) {
 export function exportMetric(id: Metric, locale: Locale) {
   const {intro,detail,headline,summary} = metricFile(id,locale);
   const model = models[id], labels=model[locale];
-  const money = euros(locale);
+  const offset = model.defaults.length;
   const example = {fr:"Exemple fictif",en:"Illustrative example",es:"Ejemplo ficticio"}[locale];
   return ["# "+headline, "[Iter Advisors]("+site+metricPaths[id][locale]+") · "+revision,summary,intro,
-    ["| "+example+" | EUR |","| --- | ---: |",
-    ...comparison(id,model.defaults).map((v,i)=>"| "+labels[i+3]+" | "+money.format(v)+" |")].join("\n"),
+    ["| "+example+" | "+labels[offset+3]+" |","| --- | ---: |",
+    ...comparison(id,model.defaults).map((v,i)=>"| "+labels[i+offset]+" | "+resultText(id,locale,v,i)+" |")].join("\n"),
     detail, "["+sources[id][0]+"]("+sources[id][1]+")"].join("\n\n")+"\n";
 }
