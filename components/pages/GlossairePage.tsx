@@ -33,7 +33,10 @@ export default function GlossairePage({ locale, cmsNavigation, terms }: {
   });
   for (const id of metrics) {
     const file = metricFile(id,locale);
-    items.push({slug:id,title:file.name,definition:file.summary,guide:metricPaths[id][locale]});
+    const entry = {slug:id,title:file.name,definition:file.summary,guide:metricPaths[id][locale]};
+    const existing = items.findIndex(item => item.slug === id);
+    if (existing < 0) items.push(entry);
+    else items[existing] = entry;
   }
   items.sort((a,b) => a.title.localeCompare(b.title, locale));
   const guides = getGlossaryPages("fr").map(page => ({
