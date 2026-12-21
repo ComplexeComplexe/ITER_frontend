@@ -1,6 +1,56 @@
 import type { Locale } from '../i18n';
 
 export const metricPaths = {
+  quick: {
+    fr: "/ressources/glossaire/ratio-liquidite-reduite",
+    en: "/en/resources/glossary/quick-ratio",
+    es: "/es/recursos/glosario/prueba-acida",
+  },
+  opmargin: {
+    fr: "/ressources/glossaire/marge-operationnelle",
+    en: "/en/resources/glossary/operating-profit-margin",
+    es: "/es/recursos/glosario/margen-operativo",
+  },
+  analytic: {
+    fr: "/ressources/glossaire/plan-analytique",
+    en: "/en/resources/glossary/cost-centre-accounting",
+    es: "/es/recursos/glosario/centros-de-coste",
+  },
+  standard: {
+    fr: "/ressources/glossaire/cout-standard",
+    en: "/en/resources/glossary/standard-costing",
+    es: "/es/recursos/glosario/coste-estandar",
+  },
+  deposit: {
+    fr: "/ressources/glossaire/acompte-client",
+    en: "/en/resources/glossary/customer-deposit",
+    es: "/es/recursos/glosario/anticipo-de-clientes",
+  },
+  dilution: {
+    fr: "/ressources/glossaire/dilution-capital",
+    en: "/en/resources/glossary/equity-dilution",
+    es: "/es/recursos/glosario/dilucion-acciones",
+  },
+  safe: {
+    fr: "/ressources/glossaire/safe-post-money",
+    en: "/en/resources/glossary/post-money-safe",
+    es: "/es/recursos/glosario/contrato-safe-post-money",
+  },
+  payback: {
+    fr: "/ressources/glossaire/delai-recuperation-cac",
+    en: "/en/resources/glossary/cac-payback-period",
+    es: "/es/recursos/glosario/periodo-recuperacion-cac",
+  },
+  closing: {
+    fr: "/ressources/glossaire/cloture-mensuelle",
+    en: "/en/resources/glossary/month-end-close",
+    es: "/es/recursos/glosario/cierre-mensual-contable",
+  },
+  matching: {
+    fr: "/ressources/glossaire/rapprochement-commande-livraison-facture",
+    en: "/en/resources/glossary/three-way-matching",
+    es: "/es/recursos/glosario/cotejo-tres-vias",
+  },
   creditline: {
     fr: "/ressources/glossaire/ligne-credit-renouvelable-entreprise",
     en: "/en/resources/glossary/revolving-credit-facility",

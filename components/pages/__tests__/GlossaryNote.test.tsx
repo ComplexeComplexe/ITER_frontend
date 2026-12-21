@@ -36,7 +36,7 @@ describe("Contextual glossary links", () => {
           sources.set(href, incoming);
         }
       }
-      expect(sources.size).toBeGreaterThanOrEqual(62);
+      expect(sources.size).toBeGreaterThanOrEqual(72);
       for (const id of priorityMetrics) {
         const target = metricPaths[id][locale];
         expect(sources.get(target)?.size ?? 0, target).toBeGreaterThanOrEqual(2);

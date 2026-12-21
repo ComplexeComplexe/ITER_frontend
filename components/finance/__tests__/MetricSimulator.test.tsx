@@ -50,6 +50,16 @@ describe.each(["fr","en","es"] as const)("Metric cards in %s",locale=>{
 
 it("ties the worked examples to the displayed totals",()=>{
   const examples = {
+    quick:[100000,125000,0.8],
+    opmargin:[500000,60000,12],
+    analytic:[60000,57000,3000],
+    standard:[12000,13000,1000],
+    deposit:[9000,14000,-5000],
+    dilution:[60,36,24],
+    safe:[4,3.2,0.8],
+    payback:[900,112.5,8],
+    closing:[4,2,6],
+    matching:[5000,4600,400],
     creditline:[300000,275000,25000],
     absorption:[36,40,76],
     flex:[20800,21600,800],
