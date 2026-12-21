@@ -58,20 +58,6 @@ function CasClientsPageContent({ locale }: { locale: Locale }) {
             ]}
           />
           <div className="max-w-3xl">
-            <h1 className="text-4xl lg:text-5xl font-bold font-heading text-foreground mb-6">
-              {locale === "fr"
-                ? "Nos cas clients"
-                : locale === "en"
-                ? "Our case studies"
-                : "Nuestros casos de estudio"}
-            </h1>
-            <p className="text-lg text-muted-foreground leading-relaxed">
-              {locale === "fr"
-                ? "Découvrez comment nous avons accompagné PME, startups et scale-ups dans leur croissance financière."
-                : locale === "en"
-                ? "Discover how we have supported SMEs, startups and scale-ups in their financial growth."
-                : "Descubra cómo hemos apoyado a PYMEs, startups y scale-ups en su crecimiento financiero."}
-            </p>
             <CaseDirectory locale={locale} />
           </div>
         </div>

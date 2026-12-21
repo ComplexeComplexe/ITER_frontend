@@ -31,13 +31,18 @@ export default function CaseDirectory({locale, current}: {locale: Locale; curren
     ...getReviewedCases(locale),
     {company:"Happy Scribe" as const, href:parityHref("/ressources/blog/cas-etude-happy-scribe", locale)},
   ].filter(c => c.company !== current);
+  const headline = {
+    fr: "Quatre missions de DAF externalisé chez nos clients",
+    en: "Four fractional CFO engagements in practice",
+    es: "Cuatro casos reales de CFO externo",
+  }[locale];
   const title = current
     ? {fr:"Comparer avec d’autres missions", en:"Compare other engagements", es:"Compare otros proyectos"}[locale]
     : {fr:"Quelle décision devez-vous prendre ?", en:"What decision are you facing?", es:"¿Qué decisión tiene que tomar?"}[locale];
   const url = "https://www.iteradvisors.com" + parityHref("/ressources/cas-clients", locale);
   const schema = {
     "@context":"https://schema.org", "@type":"CollectionPage", "@id":url + "#webpage", url,
-    name:{fr:"Cas clients", en:"Case studies", es:"Casos de clientes"}[locale], inLanguage:locale,
+    name:headline, inLanguage:locale,
     isPartOf:{"@id":"https://www.iteradvisors.com/#website"},
     mainEntity:{"@type":"ItemList",itemListElement:cases.map((c,index) => ({
       "@type":"ListItem",position:index+1,name:c.company + " · " + questions[c.company][locale],
@@ -46,6 +51,7 @@ export default function CaseDirectory({locale, current}: {locale: Locale; curren
   };
   return <section className="mt-7" data-case-directory>
     {!current && <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema).replace(/</g,"\\u003c")}} />}
+    {!current && <h1 className="text-4xl lg:text-5xl font-bold font-heading text-foreground mb-6">{headline}</h1>}
     <h2 className="text-xl font-heading font-bold mb-3">{title}</h2>
     <ul className="divide-y divide-border border-y border-border">
       {cases.map(c => <li key={c.href}>

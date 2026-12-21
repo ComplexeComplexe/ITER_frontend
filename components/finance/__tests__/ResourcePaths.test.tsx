@@ -23,6 +23,7 @@ describe.each(["fr", "en", "es"] as const)("Resource journeys in %s", locale => 
     expect(screen.getByRole("heading", {name:/SAFE/})).toBeTruthy();
     fireEvent.change(query, {target:{value:"forecasting"}});
     expect(screen.getByRole("link",{name:"Forecasting"})).toBeTruthy();
+    fireEvent.change(query, {target:{value:""}});
     fireEvent.click(screen.getByRole("button",{name:"E"}));
     expect(screen.getByText("EBITDA")).toBeTruthy();
     expect((query as HTMLInputElement).value).toBe("");

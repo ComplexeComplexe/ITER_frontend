@@ -39,14 +39,14 @@ export default function GlossaryLetterIndex({ terms, guides, locale }: {
       <label htmlFor="glossary-search" className="block font-semibold mb-2">{search}</label>
       <div className="flex items-center gap-3">
         <input id="glossary-search" type="search" value={query} placeholder="EBITDA, CAC, runway…"
-          className="min-w-0 flex-1 border border-border rounded-xl px-4 py-3 focus:outline-iter-violet"
+          className="min-w-0 flex-1 border border-border rounded-xl px-4 py-3 focus:outline-iter-violet [&::-webkit-search-cancel-button]:hidden"
           onChange={event => { setQuery(event.target.value); setLetter(""); }} />
         {query && <button className="text-iter-violet underline min-h-11" type="button" onClick={() => {
           setQuery(""); document.getElementById("glossary-search")?.focus();
         }}>{clear}</button>}
       </div>
     </div>
-    <div className="flex flex-wrap gap-1">
+    <div className={query ? "hidden sm:flex sm:flex-wrap sm:gap-1" : "flex flex-wrap gap-1"}>
       {["", ...letters].map(l => <button key={l} type="button" aria-pressed={letter === l && !query}
         onClick={() => { setLetter(l); setQuery(""); }}
         className="min-h-11 min-w-11 cursor-pointer rounded-lg px-2 text-sm font-medium bg-muted/60 hover:bg-muted aria-pressed:bg-iter-violet aria-pressed:text-white">

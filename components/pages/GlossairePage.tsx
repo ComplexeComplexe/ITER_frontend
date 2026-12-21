@@ -56,7 +56,7 @@ export default function GlossairePage({ locale, cmsNavigation, terms }: {
         <p className="text-lg text-muted-foreground leading-relaxed">{intro}</p>
       </div>
     </section>
-    <div className="container max-w-3xl pb-16">
+    <div className="container max-w-3xl pt-7 pb-16">
       <GlossaryLetterIndex locale={locale} terms={items} guides={guides} />
       <section className="mt-10 border-t border-border pt-7">
         <h2 className="font-heading text-2xl font-bold mb-3">{practice[0]}</h2>
