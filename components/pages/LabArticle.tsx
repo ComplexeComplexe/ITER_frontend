@@ -1,3 +1,4 @@
+import CloudBudgetExample, { cloudBudgetHeading } from '@/components/finance/CloudBudgetExample';
 import BudgetExample from '@/components/finance/BudgetExample';
 import Link from 'next/link';
 import { buildMetadata } from '@/lib/metadata';
@@ -105,12 +106,13 @@ export default function LabArticle({topic, locale}: {topic: LabTopic; locale: Lo
   const post = getBlogPost(locale, slug)!;
   const t = copy[topic][locale];
   const toc = t.questions.map((label, i) => ({id: 'q' + (i + 1), label}));
+  if (topic === 'budget') toc.push(cloudBudgetHeading(locale));
   const language = {fr:'fr-fr', en:'en-us', es:'es-es'}[locale];
   const doc = topic === 'erp' ? 'guidance/implementation-guide/prepare-go-live-checklist' : 'finance/budgeting/budget-control-overview-configuration';
   const related = topic === 'erp' ? '/ressources/cas-clients/opti-digital-structuration-financement' : '/services/controle-de-gestion-externalise';
   return <BlogPostPageRefonte locale={locale} slug={slug} breadcrumbs={post.breadcrumbs}
     category={post.category!} title={post.h1} dek={t.dek} author={{name:'Iter Advisors', url:parityHref('/a-propos', locale)}}
-    readingTime={post.readingMinutes!} datePublished={LAB_DATE} dateModified={LAB_DATE} metaDescription={post.meta.description} toc={toc}>
+    readingTime={post.readingMinutes!} datePublished={LAB_DATE} dateModified={post.updatedDate ?? LAB_DATE} metaDescription={post.meta.description} toc={toc}>
     <h2 id="q1">{t.questions[0]}</h2>
     <p>{t.start}</p>
     <ol>{t.actions.map(s => <li key={s}>{s}</li>)}</ol>
@@ -123,6 +125,7 @@ export default function LabArticle({topic, locale}: {topic: LabTopic; locale: Lo
     <ul>{t.checklist.map(s => <li key={s}>{s}</li>)}</ul>
     <h2 id="q4">{t.questions[3]}</h2>
     <p>{t.finish}</p>
+    {topic === 'budget' && <CloudBudgetExample locale={locale} />}
     <p><Link href={parityHref(related, locale)}>{t.related}</Link></p>
     <p><a href={'https://learn.microsoft.com/' + language + '/dynamics365/' + doc}>{t.source}</a></p>
   </BlogPostPageRefonte>;
