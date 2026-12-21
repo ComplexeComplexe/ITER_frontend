@@ -31,9 +31,9 @@ export const glossaryNotes: Record<string, Record<Locale, string>> = {
     es: "En Sage, compruebe las horas de máquina imputadas al [coste completo](/ressources/glossaire/cout-complet) del lote. Divida el total entre las unidades aptas para la venta para hallar el [coste unitario](/ressources/glossaire/cout-revient). ¿Qué gastos adicionales entrarían en el [coste marginal](/ressources/glossaire/cout-marginal) de un pedido urgente?",
   },
   "/ressources/outils/pleo": {
-    fr: "Avant d’interpréter un dépassement dans Pleo, comparez les frais au [budget flexible](/ressources/glossaire/budget-flexible) calculé sur le nombre réel d’expéditions. Pour les achats de production, comparez le montant réel au [coût standard](/ressources/glossaire/cout-standard) du volume fabriqué.",
+    fr: "Avant d’interpréter un dépassement dans Pleo, comparez les frais au [budget flexible](/ressources/glossaire/budget-flexible) calculé sur le nombre réel d’expéditions. Pour les achats de production, mesurez l’écart par rapport au [coût standard](/ressources/glossaire/cout-standard) du volume fabriqué.",
     en: "Before investigating excess spend in Pleo, compare the cost with a [flexible budget](/ressources/glossaire/budget-flexible) based on the actual number of shipments. For production purchases, use [standard costing](/ressources/glossaire/cout-standard) to compare costs at actual output.",
-    es: "Antes de investigar un exceso de gasto en Pleo, compare el coste con el [presupuesto flexible](/ressources/glossaire/budget-flexible) para el número real de envíos. En compras de producción, compare el gasto real con el [coste estándar](/ressources/glossaire/cout-standard) del volumen fabricado.",
+    es: "Antes de investigar un exceso de gasto en Pleo, compare el coste con el [presupuesto flexible](/ressources/glossaire/budget-flexible) para el número real de envíos. En compras de producción, mida la desviación respecto al [coste estándar](/ressources/glossaire/cout-standard) del volumen fabricado.",
   },
   "/ressources/blog/cfo-externe-role-missions-2026": {
     fr: "Demandez au DAF de décomposer son [atterrissage budgétaire](/ressources/glossaire/atterrissage-budgetaire). Si les ventes atteignent l’objectif, quelles charges expliquent encore l’écart de [résultat d’exploitation](/ressources/glossaire/resultat-exploitation) ?",
@@ -51,9 +51,9 @@ export const glossaryNotes: Record<string, Record<Locale, string>> = {
     es: "Antes de calcular la participación de cada socio en una oferta, [distinga el valor de empresa del valor de las acciones](/ressources/glossaire/valeur-entreprise-valeur-titres).",
   },
   "/ressources/blog/choisir-cabinet-daf-externalise": {
-    fr: "Pour comparer deux cabinets, demandez à chacun comment il documenterait un [EBITDA retraité](/ressources/glossaire/ebitda-retraite) et quelles pièces il fournirait à un acquéreur. Demandez aussi comment le cabinet explique une [marge opérationnelle](/ressources/glossaire/marge-operationnelle) en baisse malgré la hausse des ventes.",
-    en: "When comparing advisers, ask how they would document [adjusted EBITDA](/ressources/glossaire/ebitda-retraite) and what evidence they would give a buyer. Ask how the firm would explain a fall in [operating profit margin](/ressources/glossaire/marge-operationnelle) despite rising sales.",
-    es: "Al comparar firmas de dirección financiera, pregunte cómo justificarían el [EBITDA ajustado](/ressources/glossaire/ebitda-retraite) y qué documentos pondrían a disposición de un comprador. Pregunte cómo explicaría el despacho una caída del [margen operativo](/ressources/glossaire/marge-operationnelle) si aumentan las ventas.",
+    fr: "Pour comparer deux cabinets, demandez à chacun comment il documenterait un [EBITDA retraité](/ressources/glossaire/ebitda-retraite) et quelles pièces il fournirait à un acquéreur. Soumettez-leur ensuite le même cas. Les ventes augmentent, pourquoi la [marge opérationnelle](/ressources/glossaire/marge-operationnelle) baisse-t-elle ?",
+    en: "When comparing advisers, ask how they would document [adjusted EBITDA](/ressources/glossaire/ebitda-retraite) and what evidence they would give a buyer. Then test each adviser on a fall in [operating profit margin](/ressources/glossaire/marge-operationnelle) despite rising sales.",
+    es: "Al comparar firmas de dirección financiera, pregunte cómo justificarían el [EBITDA ajustado](/ressources/glossaire/ebitda-retraite) y qué documentos pondrían a disposición de un comprador. Plantee un caso concreto. Si aumentan las ventas, ¿por qué cae el [margen operativo](/ressources/glossaire/marge-operationnelle)?",
   },
   "/ressources/blog/agicap-vs-fygr-outil-tresorerie": {
     fr: "Dans les deux outils, simulez la même hausse des ventes de fin d’année. Comparez le [BFR normatif](/ressources/glossaire/bfr-normatif) au [fonds de roulement](/ressources/glossaire/fonds-roulement-net-global) disponible. À quelle date faudra-t-il financer le premier achat de stock ?",
@@ -96,9 +96,9 @@ export const glossaryNotes: Record<string, Record<Locale, string>> = {
     es: "Si la ronda incluye un préstamo, calcule la [cobertura de intereses](/ressources/glossaire/ratio-couverture-interets) con el tipo propuesto. ¿Cuánto podría caer el EBITDA antes de incumplir el [compromiso financiero](/ressources/glossaire/covenant-bancaire) del contrato?",
   },
   "/ressources/outils/okimia": {
-    fr: "Pour maintenir douze mois de visibilité, distinguez dans votre [prévision glissante](/ressources/glossaire/rolling-forecast) le nouveau mois ajouté des révisions de dates de paiement. Pour écarter les stocks du calcul, testez la [liquidité réduite](/ressources/glossaire/ratio-liquidite-reduite).",
-    en: "To keep twelve months in view, split the [rolling forecast](/ressources/glossaire/rolling-forecast) movement between the new month and changes to existing payment dates. Use the [quick ratio](/ressources/glossaire/ratio-liquidite-reduite) to exclude stock from the calculation.",
-    es: "Para mantener doce meses de visibilidad, separe en la [previsión continua](/ressources/glossaire/rolling-forecast) el efecto del mes nuevo de los cambios en las fechas de cobro. Para excluir las existencias, calcule la [prueba ácida](/ressources/glossaire/ratio-liquidite-reduite).",
+    fr: "Pour maintenir douze mois de visibilité, distinguez dans votre [prévision glissante](/ressources/glossaire/rolling-forecast) le nouveau mois ajouté des révisions de dates de paiement. À la clôture, le [ratio de liquidité réduite](/ressources/glossaire/ratio-liquidite-reduite) indique la part des dettes courantes couverte sans vendre les stocks.",
+    en: "To keep twelve months in view, split the [rolling forecast](/ressources/glossaire/rolling-forecast) movement between the new month and changes to existing payment dates. At month end, the [quick ratio](/ressources/glossaire/ratio-liquidite-reduite) shows how much of your current liabilities you could cover without selling stock.",
+    es: "Para mantener doce meses de visibilidad, separe en la [previsión continua](/ressources/glossaire/rolling-forecast) el efecto del mes nuevo de los cambios en las fechas de cobro. Al cierre, la [prueba ácida](/ressources/glossaire/ratio-liquidite-reduite) indica qué parte del pasivo corriente se puede cubrir sin vender existencias.",
   },
   "/ressources/outils/qonto": {
     fr: "Un virement reçu sur Qonto peut rester sans référence de facture. Avant toute relance, [reconstituez l’encours client](/ressources/glossaire/encours-client) et vérifiez les paiements non affectés.",
@@ -156,7 +156,7 @@ export const glossaryNotes: Record<string, Record<Locale, string>> = {
     es: "Una incorporación en octubre supone tres meses de sueldo en el año natural. Incluya las fechas de alta en el [cálculo de la masa salarial](/ressources/glossaire/masse-salariale) y presupueste las cotizaciones por separado.",
   },
   "/ressources/blog/checklist-due-diligence-levee-de-fonds": {
-    fr: "Joignez au dossier le [calcul de la dette nette](/ressources/glossaire/dette-nette) à la date des comptes. Identifiez les soldes bancaires indisponibles pour que l’investisseur puisse refaire le rapprochement. Si un [SAFE post-money](/ressources/glossaire/safe-post-money) est en circulation, joignez le calcul de sa conversion.",
+    fr: "Joignez au dossier le [calcul de la dette nette](/ressources/glossaire/dette-nette) à la date des comptes. Identifiez les soldes bancaires indisponibles pour que l’investisseur puisse refaire le rapprochement. Si un [SAFE post-money](/ressources/glossaire/safe-post-money) est en circulation, détaillez le calcul de sa conversion.",
     en: "Include the [net debt calculation](/ressources/glossaire/dette-nette) as at the reporting date. Flag restricted cash so the investor can reconcile the figures to the bank statements. For any outstanding [post-money SAFE](/ressources/glossaire/safe-post-money), include the conversion calculation.",
     es: "Incluya el [cálculo de la deuda neta](/ressources/glossaire/dette-nette) a la fecha de cierre. Identifique el efectivo restringido para que el inversor pueda contrastar las cifras con los extractos bancarios. Si hay un [SAFE post-money](/ressources/glossaire/safe-post-money) pendiente, adjunte el cálculo de su conversión.",
   },
@@ -252,8 +252,8 @@ export const glossaryNotes: Record<string, Record<Locale, string>> = {
   },
   "/ressources/blog/externalisation-comptable": {
     fr: "Désignez la personne qui recense les [factures non parvenues](/ressources/glossaire/factures-non-parvenues) et celle qui vérifiera la reprise des estimations à réception des justificatifs. Fixez avec le prestataire le calendrier de [clôture mensuelle](/ressources/glossaire/cloture-mensuelle) et la date de remise des comptes.",
-    en: "Agree who records [accrued expenses](/ressources/glossaire/factures-non-parvenues) at month end and who checks the estimates against incoming invoices. Agree a [month-end close](/ressources/glossaire/cloture-mensuelle) timetable and a delivery date for the accounts with your provider.",
-    es: "Acuerde quién registra las [facturas pendientes de recibir](/ressources/glossaire/factures-non-parvenues) al cierre y quién contrasta las estimaciones con las facturas que lleguen después. Acuerde con la asesoría el calendario de [cierre mensual](/ressources/glossaire/cloture-mensuelle) y la fecha de entrega de las cuentas.",
+    en: "Agree who records [accrued expenses](/ressources/glossaire/factures-non-parvenues) at month end and who checks the estimates against incoming invoices. Set a [month-end close](/ressources/glossaire/cloture-mensuelle) timetable and a delivery date for the accounts with your provider.",
+    es: "Acuerde quién registra las [facturas pendientes de recibir](/ressources/glossaire/factures-non-parvenues) al cierre y quién contrasta las estimaciones con las facturas que lleguen después. Fije con la asesoría el calendario de [cierre mensual](/ressources/glossaire/cloture-mensuelle) y la fecha de entrega de las cuentas.",
   },
   "/ressources/blog/term-sheet-negocier-clauses-cles": {
     fr: "Avant de signer, vérifiez si les intérêts courus entrent dans la [conversion des obligations](/ressources/glossaire/obligation-convertible). Ajoutez les actions correspondantes à la [table de capitalisation](/ressources/glossaire/cap-table) pour lire la part des fondateurs après le tour.",
@@ -263,7 +263,7 @@ export const glossaryNotes: Record<string, Record<Locale, string>> = {
   "/ressources/outils/carta": {
     fr: "Avant de saisir la levée, vous pouvez [simuler une table de capitalisation](/ressources/glossaire/cap-table) avec le nombre d’actions prévu. Vérifiez ensuite le pourcentage détenu par chaque associé. Pour préparer le tour suivant, simulez la [dilution du capital sur deux levées](/ressources/glossaire/dilution-capital).",
     en: "Before entering a funding round, use the [cap table calculator](/ressources/glossaire/cap-table) to check each shareholder’s expected ownership after the issue. Model [equity dilution over two rounds](/ressources/glossaire/dilution-capital) before raising again.",
-    es: "Antes de registrar una ronda puede [simular la dilución en la cap table](/ressources/glossaire/cap-table) con el número de acciones previsto. Compruebe después el porcentaje de cada socio. Antes de volver a captar fondos, calcule la [dilución en dos rondas](/ressources/glossaire/dilution-capital).",
+    es: "Antes de registrar una ronda puede [preparar la tabla de capitalización](/ressources/glossaire/cap-table) con el número de acciones previsto. Compruebe después el porcentaje de cada socio. Si prevé otra ampliación, calcule la [dilución en dos rondas](/ressources/glossaire/dilution-capital).",
   },
   "/ressources/outils/gestion-depenses": {
     fr: "Lors de la revue des abonnements, bâtissez un [budget base zéro](/ressources/glossaire/budget-base-zero) à partir des accès encore nécessaires. Vérifiez la date de renouvellement avant de retenir l’économie.",
