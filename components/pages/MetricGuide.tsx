@@ -11,6 +11,17 @@ import Breadcrumb from "@/components/Breadcrumb";
 import MetricSimulator from "@/components/finance/MetricSimulator";
 
 const links = {
+  headcount: [metricPaths.fte.fr,"Calculer les ETP","Calculate FTEs","Calcular la jornada equivalente"],
+  payroll: [metricPaths.payroll.fr,"Budgéter la masse salariale","Budget for payroll","Presupuestar la masa salarial"],
+  people: ["/drh-externalise","Planifier les recrutements avec un DRH","Plan hiring with an HR director","Planificar contrataciones con RR. HH."],
+  op: [metricPaths.op.fr,"Calculer le résultat d’exploitation","Calculate operating profit","Calcular el resultado de explotación"],
+  roic: [metricPaths.roic.fr,"Mesurer le rendement du capital","Measure returns on capital","Medir la rentabilidad del capital"],
+  current: [metricPaths.current.fr,"Tester la liquidité générale","Check the current ratio","Comprobar el ratio de liquidez"],
+  marginal: [metricPaths.marginal.fr,"Calculer le coût marginal","Find the marginal cost","Calcular el coste marginal"],
+  retention: [metricPaths.nrr.fr,"Mesurer la rétention du revenu","Measure revenue retention","Medir la retención de ingresos"],
+  arpu: [metricPaths.arpu.fr,"Estimer le revenu par utilisateur","Estimate revenue per user","Estimar los ingresos por usuario"],
+  deferred: [metricPaths.deferred.fr,"Répartir un abonnement annuel","Allocate annual subscription revenue","Periodificar una suscripción anual"],
+  caf: [metricPaths.caf.fr,"Estimer la capacité d’autofinancement","Estimate French self-financing capacity","Estimar la capacidad de autofinanciación"],
   factoring: [metricPaths.factoring.fr,"Simuler une avance d’affacturage","Estimate a factoring advance","Simular un anticipo de factoring"],
   fund: [metricPaths.fund.fr,"Calculer le fonds de roulement","Calculate net working capital","Calcular el fondo de maniobra"],
   debt: [metricPaths.debt.fr,"Calculer la dette nette","Calculate net debt","Calcular la deuda neta"],
@@ -36,14 +47,18 @@ const links = {
   committed: [metricPaths.committed.fr,"Vérifier le budget engagé","Review committed costs","Revisar el gasto comprometido"],
 };
 const nextLinks: Record<Metric, (keyof typeof links)[]> = {
-  factoring:["client","treasury","fund"], capex:["fcf","budget"], unit:["price","threshold","control"],
-  vesting:["startup","audit"], fund:["cash","cycle","treasury"], markup:["cost","gross"],
+  payroll:["headcount","budget","people"], fte:["payroll","people"],
+  caf:["op","cash","fcf"], marginal:["cost","price","control"], op:["earnings","roic","caf"],
+  arpu:["recurring","retention","deferred"], earn:["earnings","debt","audit"],
+  roic:["op","capex","control"], deferred:["arpu","recurring","treasury"], current:["fund","cycle","treasury"],
+  factoring:["client","treasury","fund"], capex:["fcf","budget"], unit:["marginal","price","control"],
+  vesting:["startup","audit"], fund:["cash","current","treasury"], markup:["cost","gross"],
   gross:["price","control"], dscr:["debt","fcf","treasury"], recon:["treasury","budget"],
   fcf:["capex","dscr","treasury"],
   dso:["factoring","cash","treasury"], breakeven:["budget","control"],
   dpo:["cycle","treasury"], ageing:["client","cash"], cycle:["client","supplier","treasury"],
   contribution:["threshold","control"], variance:["committed","budget","control"],
-  committed:["lab","budget"], nrr:["recurring","startup"], debt:["dscr","earnings","audit"],
+  committed:["lab","budget"], nrr:["arpu","recurring","startup"], debt:["dscr","earnings","audit"],
 };
 const copy = {
   fr: ["Ressources","Glossaire","Exemple fictif","Télécharger la fiche Markdown"],

@@ -49,6 +49,10 @@ describe.each(["fr","en","es"] as const)("Metric cards in %s",locale=>{
 
 it("ties the worked examples to the displayed totals",()=>{
   const examples = {
+    payroll:[600000,36000,636000], fte:[10,9,1], caf:[40000,60000,25000],
+    marginal:[12,14,400], op:[300000,310000,-10000], arpu:[300,700,30],
+    earn:[1500000,100000,1600000], roic:[900000,1100000,8],
+    deferred:[12000,3000,9000], current:[150000,100000,1.5],
     factoring:[100000,90000,89000], capex:[33600,36000,2400], unit:[10,20,30],
     vesting:[4800,3000,1800], fund:[140000,170000,-30000], markup:[100*40/60,40,40],
     gross:[200000,110000,45], dscr:[120000,100000,1.2], recon:[82000,81500,500],
@@ -64,6 +68,12 @@ it("ties the worked examples to the displayed totals",()=>{
   expect(comparison("recon",[85000,4000,1000,82000])[2]).toBe(0);
   expect(comparison("unit",[1000,20,50])[2]).toBe(40);
   expect(comparison("dscr",[95000,80000,20000])[2]).toBe(0.95);
+  expect([300000,400000,700000].map(ebitda=>comparison("earn",[1500000,500000,ebitda,400000])[1])).toEqual([0,0,500000]);
+  expect(comparison("fte",[4,3,75])).toEqual([7,6.25,0.75]);
+  expect(comparison("deferred",[12000,12])).toEqual([12000,12000,0]);
+  expect(comparison("roic",[100000,25,500000,1000000])[2]).toBe(10);
+  expect(comparison("arpu",[30000,300,0])[2]).toBe(100);
+  expect(comparison("marginal",[1800,1200,200,14])[2]).toBe(-200);
   expect(comparison("cycle",[10,5,30])[2]).toBe(-15);
   expect(comparison("debt",[50000,100000,0])[1]).toBe(-50000);
   expect(comparison("committed",[12000,9800,1200,3000])[2]).toBe(-2000);

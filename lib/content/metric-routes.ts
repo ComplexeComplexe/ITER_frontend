@@ -101,6 +101,56 @@ export const metricPaths = {
     en: "/en/resources/glossary/free-cash-flow",
     es: "/es/recursos/glosario/flujo-de-caja-libre",
   },
+  payroll: {
+    fr: "/ressources/glossaire/masse-salariale",
+    en: "/en/resources/glossary/gross-payroll",
+    es: "/es/recursos/glosario/masa-salarial",
+  },
+  fte: {
+    fr: "/ressources/glossaire/equivalent-temps-plein",
+    en: "/en/resources/glossary/full-time-equivalent",
+    es: "/es/recursos/glosario/equivalente-tiempo-completo",
+  },
+  caf: {
+    fr: "/ressources/glossaire/capacite-autofinancement",
+    en: "/en/resources/glossary/self-financing-capacity",
+    es: "/es/recursos/glosario/capacidad-autofinanciacion",
+  },
+  marginal: {
+    fr: "/ressources/glossaire/cout-marginal",
+    en: "/en/resources/glossary/marginal-cost",
+    es: "/es/recursos/glosario/coste-marginal",
+  },
+  op: {
+    fr: "/ressources/glossaire/resultat-exploitation",
+    en: "/en/resources/glossary/operating-profit",
+    es: "/es/recursos/glosario/resultado-explotacion",
+  },
+  arpu: {
+    fr: "/ressources/glossaire/arpu",
+    en: "/en/resources/glossary/arpu",
+    es: "/es/recursos/glosario/arpu",
+  },
+  earn: {
+    fr: "/ressources/glossaire/earn-out",
+    en: "/en/resources/glossary/earn-out",
+    es: "/es/recursos/glosario/earn-out",
+  },
+  roic: {
+    fr: "/ressources/glossaire/rentabilite-capitaux-investis",
+    en: "/en/resources/glossary/return-on-invested-capital",
+    es: "/es/recursos/glosario/rentabilidad-capital-invertido",
+  },
+  deferred: {
+    fr: "/ressources/glossaire/produits-constates-avance",
+    en: "/en/resources/glossary/deferred-revenue",
+    es: "/es/recursos/glosario/ingresos-anticipados",
+  },
+  current: {
+    fr: "/ressources/glossaire/liquidite-generale",
+    en: "/en/resources/glossary/current-ratio",
+    es: "/es/recursos/glosario/ratio-liquidez",
+  },
 } as const;
 export type Metric = keyof typeof metricPaths;
 export const metrics = Object.keys(metricPaths) as Metric[];

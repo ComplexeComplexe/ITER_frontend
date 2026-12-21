@@ -27,6 +27,16 @@ export const sources = {
   dscr: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/commercial-lending/debt-service-coverage-ratio/"],
   recon: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/accounting/bank-reconciliation/"],
   fcf: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/valuation/fcf-formula-free-cash-flow/"],
+  payroll: ["Insee","https://www.insee.fr/fr/metadonnees/definition/c1503"],
+  fte: ["Eurostat","https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary%3AFull-time_equivalent"],
+  caf: ["Bpifrance Création","https://bpifrance-creation.fr/encyclopedie/previsions-financieres-business-plan/previsions-financieres/compte-resultat"],
+  marginal: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/accounting/marginal-cost-formula/"],
+  op: ["Bpifrance Création","https://bpifrance-creation.fr/resultat-dexploitation"],
+  arpu: ["Stripe","https://stripe.com/fr/resources/more/what-is-average-revenue-per-user-why-it-matters-and-how-to-calculate-it"],
+  earn: ["Bpifrance Création","https://bpifrance-creation.fr/sites/default/files/encyclopedie/file/01/1/38.protocole_accord.100011.pdf#page=2"],
+  roic: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/accounting/return-on-invested-capital/"],
+  deferred: ["Stripe","https://stripe.com/fr/resources/more/deferred-revenue-explained"],
+  current: ["Corporate Finance Institute","https://corporatefinanceinstitute.com/resources/accounting/current-ratio-vs-quick-ratio/"],
 };
 
 export function metricFile(id: Metric, locale: Locale) {
