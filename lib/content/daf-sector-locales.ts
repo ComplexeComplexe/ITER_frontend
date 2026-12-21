@@ -9,7 +9,8 @@ export type SectorSlug = typeof SECTOR_SLUGS[number];
 
 /** Complete translations reviewed against the FR sections, tables and limits. */
 export function getDafSectorContent(locale: Locale, slug: SectorSlug): DafSubContent {
-  if (locale === "fr") return getDafSubContent("fr", slug)!;
+  const sectorPath = "/daf-externalise/" + slug;
+  if (locale === "fr") return { ...getDafSubContent("fr", slug)!, sectorPath };
   const content = (locale === "en" ? sectorsEn : sectorsEs)[slug];
-  return { ...content, parentHref: parityHref(content.parentHref, locale) };
+  return { ...content, sectorPath, parentHref: parityHref(content.parentHref, locale) };
 }

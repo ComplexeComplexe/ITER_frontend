@@ -1,3 +1,4 @@
+import GlossaryNote from "@/components/GlossaryNote";
 import { dafPricingGraph } from "@/lib/schemas/pillars";
 import PageByline from "@/components/PageByline";
 import { ITER_AUTHOR, type EditorialAuthor } from "@/lib/schemas/editorial";
@@ -242,6 +243,7 @@ export default function DafSubPage({ locale, content, cmsNavigation, heroImage, 
               </div>
             );
           })}
+          {content.sectorPath && <GlossaryNote path={content.sectorPath} locale={locale} />}
         </div>
       </section>
 

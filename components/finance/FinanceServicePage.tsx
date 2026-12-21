@@ -1,3 +1,4 @@
+import GlossaryNote from "@/components/GlossaryNote";
 import { cfoHiringFaq } from '@/lib/content/cfo-hiring-faq';
 import { LOCALE_ALIGNMENT_DATE } from "@/lib/content/locale-publication";
 import PublishedLocaleLink from "@/components/PublishedLocaleLink";
@@ -106,6 +107,7 @@ export default function FinanceServicePage({ service: sourceService, locale = "f
           <Aliases service={service} section="exemple" />
           <h3 className="font-semibold text-foreground">{service.exampleTitle}</h3><p className={`${copy} mt-4`}>{service.example}</p>
         </aside>
+        <GlossaryNote path={path} locale={locale} />
       </ServiceSection>
       <ServiceSection id="preuves" title={proofTitle}>
         <Aliases service={service} section="preuves" />

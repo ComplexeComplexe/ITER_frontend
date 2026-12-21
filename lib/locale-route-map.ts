@@ -780,5 +780,8 @@ export function parityHref(source: string, locale: Locale): string {
   if (!base) return source;
   const routes = publishedPaths(base);
   if (!routes) return finalPublicPath(source);
-  return (absolute ? origin : '') + routes[locale] + suffix;
+  const localizedSuffix = routes.fr === '/a-propos'
+    ? suffix.replace(/#(?:equipe|equipo)$/, locale === 'es' ? '#equipo' : '#equipe')
+    : suffix;
+  return (absolute ? origin : '') + routes[locale] + localizedSuffix;
 }

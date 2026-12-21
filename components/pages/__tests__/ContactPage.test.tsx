@@ -39,6 +39,7 @@ describe("Contact qualification and attribution", () => {
     expect(screen.getByText(/Votre message a bien été envoyé/)).toBeInTheDocument();
   });
   it.each([
+    ["barcelone", "daf-pme", "/daf-externalise-barcelone"],
     ["drh", "rh", "/drh-externalise"],
     ["drh-temps-partage", "rh", "/drh-externalise/temps-partage"],
     ["borith-biv", "rh", "/a-propos/borith-biv"],

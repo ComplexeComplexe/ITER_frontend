@@ -1,3 +1,4 @@
+import GlossaryNote from "@/components/GlossaryNote";
 import { ToolExercise } from '@/components/finance/LabToolLinks';
 import ToolFeatureEvidence from './ToolFeatureEvidence';
 import pennylaneExperience from '@/data/pennylaneExperience.json';
@@ -77,6 +78,7 @@ export default function ToolPage({ slug, locale = 'fr', cmsNavigation, tool }: T
         </section>
         {slug === 'pennylane' && <PennylanePractice />}
         <ToolFeatureEvidence slug={slug} locale={locale} />
+        <GlossaryNote path={"/ressources/outils/" + slug} locale={locale} />
         <ToolExercise slug={slug} locale={locale} />
         <section id="profils" className={sectionClass}><h2 className={headingClass}>{`Pour quelles entreprises choisir ${tool.name} ?`}</h2><p className={paragraphClass}>{review.fit}</p><div className="grid md:grid-cols-2 gap-5 mt-6"><div className="rounded-2xl bg-muted/30 p-5"><h3 className="font-semibold mb-3">Usages à examiner</h3><ul className="list-disc pl-5 space-y-2 text-sm text-muted-foreground">{selection.uses.map(use => <li key={use}>{use}</li>)}</ul></div><div className="rounded-2xl border border-border p-5"><h3 className="font-semibold mb-3">Prérequis du projet</h3><ul className="list-disc pl-5 space-y-2 text-sm text-muted-foreground">{selection.warnings.map(warning => <li key={warning}>{warning}</li>)}</ul></div></div></section>
         <section id="limites" className={sectionClass}><h2 className={headingClass}>Points forts, limites et cas à écarter</h2>{slug === 'pennylane' && <h3 className="font-bold text-lg mb-3">{pennylaneExperience.fr.labels.stock}</h3>}<p className={paragraphClass}>{review.avoid}</p><p className={`${paragraphClass} mt-5`}>{selection.limit}</p></section>

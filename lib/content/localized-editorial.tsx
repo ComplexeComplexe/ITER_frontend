@@ -1,3 +1,4 @@
+import GlossaryNote from "@/components/GlossaryNote";
 import CaseDirectory from "@/components/finance/CaseDirectory";
 import GlossairePage from "@/components/pages/GlossairePage";
 import HappyScribeLink from "@/components/finance/HappyScribeLink";
@@ -81,6 +82,7 @@ async function localizedTree(node: ReactNode, locale: TargetLocale): Promise<Rea
   const props = Object.fromEntries(Object.entries(original).filter(([key]) => key !== 'children').map(([key, value]) => [key, data(value, locale, key)]));
   const children = await localizedTree(original.children as ReactNode, locale);
   const type = element.type as unknown as { $$typeof?: symbol; $$id?: string };
+  if (element.type === GlossaryNote) return <GlossaryNote locale={locale} path={original.path as string} />;
   if (element.type === InsightLinks) return <InsightLinks locale={locale} path={original.path as string} />;
   if (element.type === ToolExercise) return <ToolExercise slug={original.slug as string} locale={locale} />;
   if (element.type === LabDirectoryLink) return <LabDirectoryLink locale={locale} />;
