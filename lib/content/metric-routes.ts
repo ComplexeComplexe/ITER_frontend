@@ -51,6 +51,56 @@ export const metricPaths = {
     en: "/en/resources/glossary/net-debt",
     es: "/es/recursos/glosario/deuda-financiera-neta",
   },
+  factoring: {
+    fr: "/ressources/glossaire/affacturage",
+    en: "/en/resources/glossary/invoice-factoring",
+    es: "/es/recursos/glosario/factoring",
+  },
+  capex: {
+    fr: "/ressources/glossaire/capex-opex",
+    en: "/en/resources/glossary/capex-vs-opex",
+    es: "/es/recursos/glosario/capex-y-opex",
+  },
+  unit: {
+    fr: "/ressources/glossaire/cout-revient",
+    en: "/en/resources/glossary/unit-cost",
+    es: "/es/recursos/glosario/coste-unitario",
+  },
+  vesting: {
+    fr: "/ressources/glossaire/vesting",
+    en: "/en/resources/glossary/vesting-schedule",
+    es: "/es/recursos/glosario/vesting",
+  },
+  fund: {
+    fr: "/ressources/glossaire/fonds-roulement-net-global",
+    en: "/en/resources/glossary/net-working-capital",
+    es: "/es/recursos/glosario/fondo-de-maniobra",
+  },
+  markup: {
+    fr: "/ressources/glossaire/taux-marge-taux-marque",
+    en: "/en/resources/glossary/margin-vs-markup",
+    es: "/es/recursos/glosario/margen-sobre-ventas-y-coste",
+  },
+  gross: {
+    fr: "/ressources/glossaire/marge-brute",
+    en: "/en/resources/glossary/gross-margin",
+    es: "/es/recursos/glosario/margen-bruto",
+  },
+  dscr: {
+    fr: "/ressources/glossaire/dscr",
+    en: "/en/resources/glossary/debt-service-coverage-ratio",
+    es: "/es/recursos/glosario/ratio-cobertura-servicio-deuda",
+  },
+  recon: {
+    fr: "/ressources/glossaire/rapprochement-bancaire",
+    en: "/en/resources/glossary/bank-reconciliation",
+    es: "/es/recursos/glosario/conciliacion-bancaria",
+  },
+  fcf: {
+    fr: "/ressources/glossaire/flux-tresorerie-disponible",
+    en: "/en/resources/glossary/free-cash-flow",
+    es: "/es/recursos/glosario/flujo-de-caja-libre",
+  },
 } as const;
 export type Metric = keyof typeof metricPaths;
 export const metrics = Object.keys(metricPaths) as Metric[];

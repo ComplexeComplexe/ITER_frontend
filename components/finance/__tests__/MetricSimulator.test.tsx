@@ -34,16 +34,25 @@ describe.each(["fr","en","es"] as const)("Metric cards in %s",locale=>{
     initial.forEach(amount=>expect(md).toContain(amount));
     expect(file.title.length).toBeLessThanOrEqual(60);
     expect(file.summary.length).toBeLessThanOrEqual(160);
-    const slider = screen.getAllByRole("slider")[id==="contribution"?1:2];
-    fireEvent.change(slider,{target:{value:"0"}});
-    expect(container.querySelector("td[aria-live]")?.textContent).not.toContain(initial[2]);
+    const index = id==="contribution" || models[id].defaults.length===2 ? 1 : 2;
+    const slider = screen.getAllByRole("slider")[index];
+    const changed = [...models[id].defaults];
+    changed[index] = models[id].limits[index][0];
+    fireEvent.change(slider,{target:{value:String(changed[index])}});
+    const updated = resultText(id,locale,comparison(id,changed)[2],2);
+    expect(updated).not.toBe(initial[2]);
+    expect(container.querySelector("td[aria-live]")?.textContent?.replace(/^\+/,"")).toBe(updated);
     fireEvent.click(screen.getByRole("button"));
-    expect(container.querySelector("td[aria-live]")?.textContent).toContain(initial[2]);
+    expect(container.querySelector("td[aria-live]")?.textContent?.replace(/^\+/,"")).toBe(initial[2]);
   });
 });
 
 it("ties the worked examples to the displayed totals",()=>{
   const examples = {
+    factoring:[100000,90000,89000], capex:[33600,36000,2400], unit:[10,20,30],
+    vesting:[4800,3000,1800], fund:[140000,170000,-30000], markup:[100*40/60,40,40],
+    gross:[200000,110000,45], dscr:[120000,100000,1.2], recon:[82000,81500,500],
+    fcf:[180000,65000,115000],
     dpo:[250000,200000,-50000], ageing:[90000,30000,10000], cycle:[95,30,65],
     contribution:[2600,1600,-1000], variance:[1000,600,1600], committed:[1000,3000,-2000],
     nrr:[100000,105000,105], debt:[380000,400000,20000],
@@ -51,6 +60,10 @@ it("ties the worked examples to the displayed totals",()=>{
   for (const id of Object.keys(examples) as Array<keyof typeof examples>) {
     expect(comparison(id,models[id].defaults)).toEqual(examples[id]);
   }
+  expect([11,12,48,60].map(month=>comparison("vesting",[4800,48,month])[2])).toEqual([0,1200,4800,4800]);
+  expect(comparison("recon",[85000,4000,1000,82000])[2]).toBe(0);
+  expect(comparison("unit",[1000,20,50])[2]).toBe(40);
+  expect(comparison("dscr",[95000,80000,20000])[2]).toBe(0.95);
   expect(comparison("cycle",[10,5,30])[2]).toBe(-15);
   expect(comparison("debt",[50000,100000,0])[1]).toBe(-50000);
   expect(comparison("committed",[12000,9800,1200,3000])[2]).toBe(-2000);
