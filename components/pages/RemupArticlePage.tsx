@@ -15,7 +15,7 @@ export function remupMetadata(slug: RemupSlug): Metadata {
   const images = [{ url: image.src, width: 1200, height: 630, alt: image.alt }];
   return {
     ...post.meta,
-    alternates: { canonical: url },
+    alternates: { canonical: url, languages: { fr: url, 'x-default': url } },
     robots: { index: true, follow: true, 'max-snippet': -1, 'max-image-preview': 'large' },
     openGraph: { ...post.meta, type: 'article', url, locale: 'fr_FR', siteName: 'Iter Advisors', publishedTime: post.publishedDate, modifiedTime: post.updatedDate, images },
     twitter: { card: 'summary_large_image', ...post.meta, images },
