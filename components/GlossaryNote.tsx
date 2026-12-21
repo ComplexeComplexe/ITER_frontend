@@ -38,7 +38,7 @@ export const glossaryNotes: Record<string, Record<Locale, string>> = {
   "/ressources/blog/choisir-cabinet-daf-externalise": {
     fr: "Pour comparer deux cabinets, demandez à chacun comment il documenterait un [EBITDA retraité](/ressources/glossaire/ebitda-retraite) et quelles pièces il fournirait à un acquéreur.",
     en: "When comparing advisers, ask how they would document [adjusted EBITDA](/ressources/glossaire/ebitda-retraite) and what evidence they would give a buyer.",
-    es: "Al comparar despachos, pregunte cómo justificarían el [EBITDA ajustado](/ressources/glossaire/ebitda-retraite) y qué documentos pondrían a disposición de un comprador.",
+    es: "Al comparar firmas de dirección financiera, pregunte cómo justificarían el [EBITDA ajustado](/ressources/glossaire/ebitda-retraite) y qué documentos pondrían a disposición de un comprador.",
   },
   "/ressources/blog/agicap-vs-fygr-outil-tresorerie": {
     fr: "Pour comparer deux outils de trésorerie, chargez le même scénario de ventes et [estimez le BFR normatif](/ressources/glossaire/bfr-normatif) avant de tester le pic saisonnier.",
