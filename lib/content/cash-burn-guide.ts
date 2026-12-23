@@ -19,7 +19,7 @@ export const CASH_BURN_GUIDE_HTML = `<p>Vendredi, vous payez les salaires. Lundi
 </tbody></table>
 <p>La startup a payé 125 875 € et encaissé 45 000 €. Elle a donc consommé 80 875 € de trésorerie nette.</p>
 <h2 id="runway">Comment passer du cash burn au runway ?</h2>
-<p>Divisez la trésorerie disponible par le burn net mensuel, à condition que ce dernier soit positif. Écartez l’argent bloqué que vous ne pouvez pas utiliser.</p>
+<p><strong>Runway en mois = trésorerie disponible ÷ burn net mensuel.</strong> Utilisez cette formule si le burn net est positif. Excluez les fonds bloqués.</p>
 <p>Dans notre exemple, 650 000 € divisés par 80 875 € donnent 8,04 mois. Ce calcul suppose que les mois se ressemblent. Si les encaissements couvrent déjà les dépenses, cette division ne donne plus de date d’épuisement utile.</p>
 <h2 id="seuils">Que se passe-t-il si le client paie un mois plus tard ?</h2>
 <p>Décalez les 45 000 € au mois suivant. Le premier mois se termine avec 524 125 € en banque au lieu de 569 125 €. Si le client règle comme prévu à la nouvelle date, le décalage se résorbe. Vous auriez tort de projeter ce mauvais mois sur toute l’année.</p>
@@ -29,6 +29,7 @@ export const CASH_BURN_GUIDE_HTML = `<p>Vendredi, vous payez les salaires. Lundi
 <tr><th scope="row">Levée en discussion</th><td>Quelle dépense faudra-t-il décaler si la levée tarde ?</td></tr>
 </tbody></table>
 <h2 id="regle-or">À quelle date faut-il lancer la levée ?</h2>
+<p><strong>Au bout de huit mois, il ne reste que 3 000 €.</strong> Avec un burn constant de 80 875 € par mois, un seul salaire peut déjà dépasser ce solde. À quelle date les fonds doivent-ils arriver sur le compte pour couvrir la prochaine paie ?</p>
 <p>Partez de la première échéance que vous risquez de manquer. Remontez le calendrier en laissant du temps pour les discussions, les vérifications et le versement. Tant que les fonds restent incertains, gardez un scénario sans eux.</p>
 <p>Pour préparer les discussions, consultez notre <a href="/ressources/blog/levee-de-fonds-guide">guide de la levée de fonds</a> et repérez les <a href="/ressources/blog/term-sheet-negocier-clauses-cles">clauses de la lettre d’intention</a> à discuter avec vos conseils. Notre <a href="/services/accompagnement-levee-de-fond">équipe dédiée aux levées de fonds</a> peut vous aider à chiffrer les scénarios.</p>
 <h2 id="forecast">Quels paiements tombent avant le prochain encaissement ?</h2>
