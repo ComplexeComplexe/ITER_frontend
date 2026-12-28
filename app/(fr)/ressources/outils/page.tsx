@@ -8,7 +8,7 @@ export const metadata: Metadata = buildMetadata({
   // P2-03: Shortened from 74 chars to 55 chars to prevent SERP truncation
   title: "Outils financiers 2026 : avis de DAF et prix publics",
   description:
-    "Comparez 20 outils de comptabilité, trésorerie, dépenses, paie et reporting : avis de DAF, prix publics relevés le 28 novembre 2026 et critères pour préparer vos devis.",
+    "Comparez 20 logiciels de comptabilité, trésorerie, dépenses et paie. Nos DAF détaillent les tarifs publics et les points à vérifier sur devis.",
   path: "/ressources/outils",
   localizedPaths: {
     fr: "/ressources/outils",

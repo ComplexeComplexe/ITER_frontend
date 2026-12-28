@@ -77,6 +77,7 @@ function formatDate(iso: string | undefined, locale: Locale): string | null {
     es: "es-ES",
   };
   return d.toLocaleDateString(localeTag[locale], {
+    timeZone: "UTC",
     day: "numeric",
     month: "long",
     year: "numeric",
@@ -129,7 +130,7 @@ export default function ArticleMeta({
       )}
       {formattedDate && (
         <span>
-          {t.updatedOn} {formattedDate}
+          {t.updatedOn} <time dateTime={date}>{formattedDate}</time>
         </span>
       )}
       <span className="grow" aria-hidden="true" />

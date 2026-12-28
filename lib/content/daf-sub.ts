@@ -37,7 +37,7 @@ export const dafSubContent: Record<Locale, Record<DafSubPageSlug, DafSubContent>
     metier: {
       meta: {
         title: "DAF : définition, rôle et missions | Iter Advisors",
-        description: "Que signifie DAF ? Découvrez les missions du directeur administratif et financier, ses compétences, ses modes d’intervention et la différence avec l’expert-comptable."
+        description: "Que fait un directeur administratif et financier (DAF) ? Missions, compétences et différences avec l’expert-comptable dans une PME."
       },
       parentLabel: "DAF externalisé",
       parentHref: "/daf-externalise",

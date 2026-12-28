@@ -301,7 +301,7 @@ export const PAGE_REVISIONS: Record<string, string> = {
   "/es/servicios/ma-due-diligence": "2026-11-08",
   "/en/services/ma-due-diligence": "2026-11-08",
   "/services/ma-due-diligence": "2026-11-08",
-  "/ressources/blog/organiser-sa-direction-financiere": "2026-09-30",
+  "/ressources/blog/organiser-sa-direction-financiere": "2026-10-01",
   "/ressources/blog/filiale-espagnole-pilotage-financier": "2026-09-30",
   "/ressources/blog/term-sheet-negocier-clauses-cles": "2026-10-02",
   "/services": "2026-10-02",

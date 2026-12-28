@@ -330,7 +330,7 @@
       "es": "/es/externalizacion-daf/funciones"
     },
     "title": "DAF : définition, rôle et missions | Iter Advisors",
-    "description": "Que signifie DAF ? Découvrez les missions du directeur administratif et financier, ses compétences, ses modes d’intervention et la différence avec l’expert-comptable.",
+    "description": "Que fait un directeur administratif et financier (DAF) ? Missions, compétences et différences avec l’expert-comptable dans une PME.",
     "noindex": false,
     "source": "/daf-externalise/metier",
     "sharedEditorial": false
@@ -1326,7 +1326,7 @@
       "es": "/es/recursos/ia-finanzas/herramientas"
     },
     "title": "Outils IA pour la finance : comparatif et prix 2026",
-    "description": "ChatGPT, Claude, Copilot, Gemini, Power BI : quels outils d’IA pour l’équipe finance d’une PME, avec les prix publics au 28 novembre 2026 et les critères de choix.",
+    "description": "ChatGPT, Claude, Copilot, Gemini ou Power BI ? Comparez leurs usages en finance, leurs tarifs et les contrôles à prévoir dans une PME.",
     "noindex": false,
     "source": "/ressources/ia-finance/outils",
     "sharedEditorial": false
@@ -1350,7 +1350,7 @@
       "es": "/es/recursos/herramientas"
     },
     "title": "Outils financiers 2026 : avis de DAF et prix publics",
-    "description": "Comparez 20 outils de comptabilité, trésorerie, dépenses, paie et reporting : avis de DAF, prix publics relevés le 28 novembre 2026 et critères pour préparer vos devis.",
+    "description": "Comparez 20 logiciels de comptabilité, trésorerie, dépenses et paie. Nos DAF détaillent les tarifs publics et les points à vérifier sur devis.",
     "noindex": false,
     "source": "/ressources/outils",
     "sharedEditorial": true
@@ -1374,7 +1374,7 @@
       "es": "/es/recursos/herramientas/carta"
     },
     "title": "Avis Carta 2026 : tarifs, points forts et limites",
-    "description": "Avis Carta par un DAF : tarifs au 28 novembre 2026 (gratuit jusqu’à 25 parties prenantes, puis sur devis), points forts, limites, intégrations et alternatives pour PME et startups.",
+    "description": "Avis Carta pour les startups. Comment suivre la répartition du capital et les participations ? Comparez les limites du plan gratuit et les coûts.",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
@@ -1386,7 +1386,7 @@
       "es": "/es/recursos/herramientas/cegid-loop"
     },
     "title": "Avis Cegid Loop 2026 : tarifs, points forts et limites",
-    "description": "Avis Cegid Loop par un DAF : tarifs au 28 novembre 2026 (à confirmer auprès de Cegid (aucun prix publié)), points forts, limites, intégrations et alternatives pour PME et startups.",
+    "description": "Avis Cegid Loop pour la production comptable. Quelles données reprendre et quels échanges tester avec votre cabinet avant de demander un devis ?",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
@@ -1398,7 +1398,7 @@
       "es": "/es/recursos/herramientas/equify"
     },
     "title": "Avis Equify 2026 : tarifs, points forts et limites",
-    "description": "Avis Equify par un DAF : tarifs au 28 novembre 2026 (dès 500 € par an (20 titulaires)), points forts, limites, intégrations et alternatives pour PME et startups.",
+    "description": "Avis Equify pour les startups. Comment suivre les titres et les BSPCE, préparer une levée de fonds et estimer le coût selon le nombre de titulaires ?",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
@@ -1410,7 +1410,7 @@
       "es": "/es/recursos/herramientas/factorial"
     },
     "title": "Avis Factorial 2026 : tarifs, points forts et limites",
-    "description": "Avis Factorial par un DAF : tarifs au 28 novembre 2026 (dès 2,9 € par utilisateur/mois, sur mesure), points forts, limites, intégrations et alternatives pour PME et startups.",
+    "description": "Avis Factorial pour les PME. Quels modules RH retenir pour les congés et la préparation de la paie ? Vérifiez le coût par utilisateur.",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
@@ -1458,7 +1458,7 @@
       "es": "/es/recursos/herramientas/leanpay"
     },
     "title": "Avis LeanPay 2026 : tarifs, points forts et limites",
-    "description": "Avis LeanPay par un DAF : tarifs au 28 novembre 2026 (sur devis, frais d’intégration uniques), points forts, limites, intégrations et alternatives pour PME et startups.",
+    "description": "Avis LeanPay pour le recouvrement. Comment organiser les relances et chiffrer les frais d’intégration avec votre logiciel comptable ?",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
@@ -1506,7 +1506,7 @@
       "es": "/es/recursos/herramientas/lucca"
     },
     "title": "Avis Lucca 2026 : tarifs, points forts et limites",
-    "description": "Avis Lucca par un DAF : tarifs au 28 novembre 2026 (par module, dès 3,11 € HT par collaborateur/mois), points forts, limites, intégrations et alternatives pour PME et startups.",
+    "description": "Avis Lucca pour les PME. Quels modules choisir pour les absences et les frais ? Vérifiez le prix par salarié et les échanges avec la paie.",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
@@ -1542,7 +1542,7 @@
       "es": "/es/recursos/herramientas/payfit"
     },
     "title": "Avis PayFit 2026 : tarifs, points forts et limites",
-    "description": "Avis PayFit par un DAF : tarifs au 28 novembre 2026 (dès 20 € par collaborateur/mois + abonnement), points forts, limites, intégrations et alternatives pour PME et startups.",
+    "description": "Avis PayFit pour les PME. Vérifiez le coût par salarié, la gestion des variables de paie et les limites à examiner avant de changer de logiciel.",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
@@ -1554,7 +1554,7 @@
       "es": "/es/recursos/herramientas/payhawk"
     },
     "title": "Avis Payhawk 2026 : tarifs, points forts et limites",
-    "description": "Avis Payhawk par un DAF : tarifs au 28 novembre 2026 (sur devis ; Growth Program à 149 €/mois), points forts, limites, intégrations et alternatives pour PME et startups.",
+    "description": "Avis Payhawk pour une PME ou un groupe. Comment gérer les cartes, les justificatifs et les validations ? Points à tester avec votre ERP.",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
@@ -1566,7 +1566,7 @@
       "es": "/es/recursos/herramientas/pennylane"
     },
     "title": "Avis Pennylane 2026 : tarifs et retour d’un CFO",
-    "description": "Avis et tarifs Pennylane 2026 : dès 7 € HT/mois. Retour de Florent Greth, utilisateur depuis février 2024 : clôture, reporting sur Excel, stocks. Iter est partenaire.",
+    "description": "Avis Pennylane de Florent Greth, utilisateur depuis 2024. Clôture, stocks et limites du reporting sur Excel. Iter est partenaire de Pennylane.",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
@@ -1590,7 +1590,7 @@
       "es": "/es/recursos/herramientas/power-bi"
     },
     "title": "Avis Power BI 2026 : tarifs, points forts et limites",
-    "description": "Avis Power BI par un DAF : tarifs au 28 novembre 2026 (pro à 12,10 € HT par utilisateur/mois), points forts, limites, intégrations et alternatives pour PME et startups.",
+    "description": "Avis Power BI pour la finance. Quel budget prévoir pour les licences et comment fiabiliser les données de vos tableaux de bord avant diffusion ?",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
@@ -1602,7 +1602,7 @@
       "es": "/es/recursos/herramientas/qonto"
     },
     "title": "Avis Qonto 2026 : tarifs, points forts et limites",
-    "description": "Avis Qonto par un DAF : tarifs au 28 novembre 2026 (dès 9 € HT/mois (indépendants), 49 € HT/mois (PME)), points forts, limites, intégrations et alternatives pour PME et startups.",
+    "description": "Avis Qonto pour indépendants et PME. Comparez les forfaits, les cartes et les limites de virement selon le volume de vos opérations.",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
@@ -1626,7 +1626,7 @@
       "es": "/es/recursos/herramientas/sage"
     },
     "title": "Avis Sage 2026 : tarifs, points forts et limites",
-    "description": "Analyse documentaire de Sage : points forts, limites, intégrations et critères de choix pour PME et startups. Sources de tarification et questions à poser à l’éditeur.",
+    "description": "Avis Sage : points forts, limites, intégrations et critères de choix pour PME et startups. Sources de tarification et questions à poser à l’éditeur.",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
@@ -1638,7 +1638,7 @@
       "es": "/es/recursos/herramientas/silae"
     },
     "title": "Avis Silae 2026 : tarifs, points forts et limites",
-    "description": "Avis Silae par un DAF : tarifs au 28 novembre 2026 (via un partenaire (aucun prix publié)), points forts, limites, intégrations et alternatives pour PME et startups.",
+    "description": "Avis Silae pour la paie en France. Quel rôle joue le partenaire et quels contrôles prévoir sur les bulletins avant de changer de prestataire ?",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
@@ -1650,7 +1650,7 @@
       "es": "/es/recursos/herramientas/spendesk"
     },
     "title": "Avis Spendesk 2026 : tarifs, points forts et limites",
-    "description": "Avis Spendesk par un DAF : tarifs au 28 novembre 2026 (abonnement fixe + frais variables, sur devis), points forts, limites, intégrations et alternatives pour PME et startups.",
+    "description": "Avis Spendesk pour les PME. Comment encadrer les achats et les cartes d’équipe ? Comparez l’abonnement et les frais variables sur devis.",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
@@ -1662,7 +1662,7 @@
       "es": "/es/recursos/herramientas/upflow"
     },
     "title": "Avis Upflow 2026 : tarifs, points forts et limites",
-    "description": "Avis Upflow par un DAF : tarifs au 28 novembre 2026 (sur devis ; offre Discover gratuite), points forts, limites, intégrations et alternatives pour PME et startups.",
+    "description": "Avis Upflow pour la relance client. Comment suivre les factures en retard, adapter les relances et vérifier le coût de la solution ?",
     "noindex": false,
     "source": "/ressources/outils/[slug]",
     "sharedEditorial": true
