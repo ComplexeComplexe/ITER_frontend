@@ -355,25 +355,26 @@ export const TOOL_SEO_TITLES: Record<string, string> = {
   "equify": "Avis Equify 2026 : tarifs, points forts et limites"
 };
 export const TOOL_SEO_DESCRIPTIONS: Record<string, string> = {
-  "pennylane": "Avis et tarifs Pennylane 2026 : dès 7 € HT/mois. Retour de Florent Greth, utilisateur depuis février 2024 : clôture, reporting sur Excel, stocks. Iter est partenaire.",
+  "sage": "Avis Sage : points forts, limites, intégrations et critères de choix pour PME et startups. Sources de tarification et questions à poser à l’éditeur.",
+  "pennylane": "Avis Pennylane de Florent Greth, utilisateur depuis 2024. Clôture, stocks et limites du reporting sur Excel. Iter est partenaire de Pennylane.",
   "agicap": "Avis Agicap par un DAF : tarifs au 28 novembre 2026 (sur devis (aucun prix publié)), points forts, limites, intégrations et alternatives pour PME et startups.",
-  "spendesk": "Avis Spendesk par un DAF : tarifs au 28 novembre 2026 (abonnement fixe + frais variables, sur devis), points forts, limites, intégrations et alternatives pour PME et startups.",
-  "payfit": "Avis PayFit par un DAF : tarifs au 28 novembre 2026 (dès 20 € par collaborateur/mois + abonnement), points forts, limites, intégrations et alternatives pour PME et startups.",
-  "cegid-loop": "Avis Cegid Loop par un DAF : tarifs au 28 novembre 2026 (à confirmer auprès de Cegid (aucun prix publié)), points forts, limites, intégrations et alternatives pour PME et startups.",
+  "spendesk": "Avis Spendesk pour les PME. Comment encadrer les achats et les cartes d’équipe ? Comparez l’abonnement et les frais variables sur devis.",
+  "payfit": "Avis PayFit pour les PME. Vérifiez le coût par salarié, la gestion des variables de paie et les limites à examiner avant de changer de logiciel.",
+  "cegid-loop": "Avis Cegid Loop pour la production comptable. Quelles données reprendre et quels échanges tester avec votre cabinet avant de demander un devis ?",
   "okimia": "Avis Okimia par un DAF : tarifs au 28 novembre 2026 (dès 69 € HT/mois), points forts, limites, intégrations et alternatives pour PME et startups.",
   "pleo": "Avis Pleo par un DAF : tarifs au 28 novembre 2026 (dès 8 € par utilisateur/mois), points forts, limites, intégrations et alternatives pour PME et startups.",
-  "silae": "Avis Silae par un DAF : tarifs au 28 novembre 2026 (via un partenaire (aucun prix publié)), points forts, limites, intégrations et alternatives pour PME et startups.",
-  "lucca": "Avis Lucca par un DAF : tarifs au 28 novembre 2026 (par module, dès 3,11 € HT par collaborateur/mois), points forts, limites, intégrations et alternatives pour PME et startups.",
-  "qonto": "Avis Qonto par un DAF : tarifs au 28 novembre 2026 (dès 9 € HT/mois (indépendants), 49 € HT/mois (PME)), points forts, limites, intégrations et alternatives pour PME et startups.",
+  "silae": "Avis Silae pour la paie en France. Quel rôle joue le partenaire et quels contrôles prévoir sur les bulletins avant de changer de prestataire ?",
+  "lucca": "Avis Lucca pour les PME. Quels modules choisir pour les absences et les frais ? Vérifiez le prix par salarié et les échanges avec la paie.",
+  "qonto": "Avis Qonto pour indépendants et PME. Comparez les forfaits, les cartes et les limites de virement selon le volume de vos opérations.",
   "revolut-business": "Avis Revolut Business par un DAF : tarifs au 28 novembre 2026 (dès 10 €/mois), points forts, limites, intégrations et alternatives pour PME et startups.",
-  "payhawk": "Avis Payhawk par un DAF : tarifs au 28 novembre 2026 (sur devis ; Growth Program à 149 €/mois), points forts, limites, intégrations et alternatives pour PME et startups.",
+  "payhawk": "Avis Payhawk pour une PME ou un groupe. Comment gérer les cartes, les justificatifs et les validations ? Points à tester avec votre ERP.",
   "kyriba": "Avis Kyriba par un DAF : tarifs au 28 novembre 2026 (sur devis (aucun prix publié)), points forts, limites, intégrations et alternatives pour PME et startups.",
-  "power-bi": "Avis Power BI par un DAF : tarifs au 28 novembre 2026 (pro à 12,10 € HT par utilisateur/mois), points forts, limites, intégrations et alternatives pour PME et startups.",
-  "upflow": "Avis Upflow par un DAF : tarifs au 28 novembre 2026 (sur devis ; offre Discover gratuite), points forts, limites, intégrations et alternatives pour PME et startups.",
-  "leanpay": "Avis LeanPay par un DAF : tarifs au 28 novembre 2026 (sur devis, frais d’intégration uniques), points forts, limites, intégrations et alternatives pour PME et startups.",
-  "factorial": "Avis Factorial par un DAF : tarifs au 28 novembre 2026 (dès 2,9 € par utilisateur/mois, sur mesure), points forts, limites, intégrations et alternatives pour PME et startups.",
-  "carta": "Avis Carta par un DAF : tarifs au 28 novembre 2026 (gratuit jusqu’à 25 parties prenantes, puis sur devis), points forts, limites, intégrations et alternatives pour PME et startups.",
-  "equify": "Avis Equify par un DAF : tarifs au 28 novembre 2026 (dès 500 € par an (20 titulaires)), points forts, limites, intégrations et alternatives pour PME et startups."
+  "power-bi": "Avis Power BI pour la finance. Quel budget prévoir pour les licences et comment fiabiliser les données de vos tableaux de bord avant diffusion ?",
+  "upflow": "Avis Upflow pour la relance client. Comment suivre les factures en retard, adapter les relances et vérifier le coût de la solution ?",
+  "leanpay": "Avis LeanPay pour le recouvrement. Comment organiser les relances et chiffrer les frais d’intégration avec votre logiciel comptable ?",
+  "factorial": "Avis Factorial pour les PME. Quels modules RH retenir pour les congés et la préparation de la paie ? Vérifiez le coût par utilisateur.",
+  "carta": "Avis Carta pour les startups. Comment suivre la répartition du capital et les participations ? Comparez les limites du plan gratuit et les coûts.",
+  "equify": "Avis Equify pour les startups. Comment suivre les titres et les BSPCE, préparer une levée de fonds et estimer le coût selon le nombre de titulaires ?"
 };
 export const PUBLIC_PRICE_UI = {
   "head_plan": "Formule",

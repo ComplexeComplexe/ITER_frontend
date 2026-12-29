@@ -627,7 +627,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     const originals = entries.filter(item => Object.values(paths).some(path => item.url === BASE + path));
     for (let i = entries.length - 1; i >= 0; i--) if (Object.values(paths).some(path => entries[i].url === BASE + path)) entries.splice(i, 1);
     const alternates = { languages: { "fr-FR": BASE + paths.fr, "en-GB": BASE + paths.en, "es-ES": BASE + paths.es, "x-default": BASE + paths.fr } };
-    for (const locale of ['fr', 'en', 'es'] as const) entries.push({ url: BASE + paths[locale], lastModified: locale === 'fr' ? originals.find(item => item.url === BASE + source)?.lastModified ?? D.service : page.sharedEditorial ? '2026-10-03' : originals.find(item => item.url === BASE + paths[locale])?.lastModified ?? localeAlignmentDate(source), alternates });
+    // Translated blog pages render the source article, including its revisions.
+    // Keep the original translation date when the source has not changed since.
+    const sharedRevision = source.startsWith('/ressources/blog/')
+      ? latestRevision('2026-10-03', PAGE_REVISIONS[source])
+      : '2026-10-03';
+    for (const locale of ['fr', 'en', 'es'] as const) entries.push({ url: BASE + paths[locale], lastModified: locale === 'fr' ? originals.find(item => item.url === BASE + source)?.lastModified ?? D.service : page.sharedEditorial ? sharedRevision : originals.find(item => item.url === BASE + paths[locale])?.lastModified ?? localeAlignmentDate(source), alternates });
   }
   return entries.filter(item => !(item.url.slice(BASE.length) in localeAliases)).map(item => ({
     ...item,

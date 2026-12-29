@@ -1,3 +1,4 @@
+import { PAGE_REVISIONS } from "@/lib/content/page-revisions";
 import { metrics, metricPaths } from "@/lib/content/metric-routes";
 import { metricFile } from "@/lib/content/metric-files";
 import Link from "next/link";
@@ -25,7 +26,12 @@ export default function GlossairePage({ locale, cmsNavigation, terms }: {
 }) {
   const [resources, label, title, intro] = copy[locale];
   const href = (path: string) => parityHref(path, locale);
-  const url = "https://www.iteradvisors.com" + href("/ressources/glossaire");
+  const path = href("/ressources/glossaire");
+  const url = "https://www.iteradvisors.com" + path;
+  const modified = PAGE_REVISIONS[path];
+  const dateLabel = new Intl.DateTimeFormat({fr:"fr-FR", en:"en-GB", es:"es-ES"}[locale], {
+    dateStyle: "long", timeZone: "UTC",
+  }).format(new Date(modified));
   const content = getGlossaryContent(locale);
   const items = (terms ?? content.terms).map(({slug, title, definition}) => {
     const guide = content.terms.find(t => t.slug === slug)?.guide;
@@ -51,7 +57,7 @@ export default function GlossairePage({ locale, cmsNavigation, terms }: {
   }[locale];
   const schema = {
     "@context": "https://schema.org", "@type":"DefinedTermSet", "@id": url + "#glossary",
-    url, name:title, inLanguage:locale, publisher:{"@id":"https://www.iteradvisors.com/#organization"},
+    url, name:title, inLanguage:locale, dateModified: modified, publisher:{"@id":"https://www.iteradvisors.com/#organization"},
     hasDefinedTerm: items.map(t => ({
       "@type":"DefinedTerm", name:t.title, description:t.definition,
       ...(metrics.some(id => t.slug === id) && t.guide
@@ -66,6 +72,9 @@ export default function GlossairePage({ locale, cmsNavigation, terms }: {
         <Breadcrumb locale={locale} items={[{label:resources, href:href("/ressources")}, {label}]} />
         <h1 className="text-4xl lg:text-5xl font-bold font-heading mb-5">{title}</h1>
         <p className="text-lg text-muted-foreground leading-relaxed">{intro}</p>
+        <p className="text-sm text-muted-foreground mt-4">
+          {{fr:"Mis à jour le", en:"Updated on", es:"Actualizado el"}[locale]} <time dateTime={modified}>{dateLabel}</time>
+        </p>
       </div>
     </section>
     <div className="container max-w-3xl pt-7 pb-16">

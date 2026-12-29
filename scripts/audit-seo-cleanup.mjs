@@ -38,9 +38,9 @@ await Promise.all(Array.from({ length: 4 }, async () => {
         if (trail.some((item, index) => item.position !== index + 1)) failures.push({ path, test: 'breadcrumb-sequence' });
       }
       if (toolSlugs.some(slug => path === `/ressources/outils/${slug}`)) {
-        const articles = schemas.filter(schema => schema['@type'] === 'Article' && schema.about?.['@type'] === 'SoftwareApplication');
+        const articles = schemas.filter(schema => schema['@type'] === 'Article' && schema.about?.['@type'] === 'Thing' && schema.about['@id']?.endsWith('#software'));
         if (articles.length !== 1 || !/^https:\/\/www\.iteradvisors\.com\/a-propos\/[^/#]+#person$/.test(articles[0]?.author?.['@id'] ?? '')) failures.push({ path, test: 'software-guide-authorship' });
-        if (schemas.some(schema => schema['@type'] === 'Review' || schema.reviewRating || schema.aggregateRating)) failures.push({ path, test: 'undocumented-rating' });
+        if (schemas.some(schema => schema['@type'] === 'SoftwareApplication' || schema['@type'] === 'Review' || schema.reviewRating || schema.aggregateRating)) failures.push({ path, test: 'undocumented-rating' });
         if (articles[0] && !html.includes(`datetime="${articles[0].dateModified}"`) && !html.includes(`dateTime="${articles[0].dateModified}"`)) failures.push({ path, test: 'visible-update-date' });
         if (schemas.some(schema => schema.totalTime && !schema.totalTime.startsWith('P'))) failures.push({ path, test: 'duration-format' });
       }
@@ -57,7 +57,7 @@ await Promise.all(Array.from({ length: 4 }, async () => {
         .filter(match => match[1] === pillar)
         .map(match => match[2].replace(/<[^>]+>/g, '').trim());
       if (commercial.length !== 1 || commercial[0] !== label) failures.push({ path, test: 'single-localized-commercial-menu-destination', commercial });
-      pages.push({ path, breadcrumbs: breadcrumbs.length, softwareArticles: schemas.filter(schema => schema['@type'] === 'Article' && schema.about?.['@type'] === 'SoftwareApplication').length });
+      pages.push({ path, breadcrumbs: breadcrumbs.length, softwareArticles: schemas.filter(schema => schema['@type'] === 'Article' && schema.about?.['@type'] === 'Thing' && schema.about['@id']?.endsWith('#software')).length });
     } catch (error) { failures.push({ path, test: 'fetch-or-parse', error: error.message }); }
   }
 }));

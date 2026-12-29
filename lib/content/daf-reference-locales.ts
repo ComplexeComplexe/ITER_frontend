@@ -98,7 +98,9 @@ function getBaseDafReferenceContent(locale: Locale, slug: "tarifs" | "metier"): 
   const paragraphs = [t.intro(offer.price), [offer.billing, `${t.gridText[0]} ${offer.commitment}`, ...t.gridText.slice(1)], [t.exampleText], t.inclusion, t.portfolio, t.factors, t.alternatives(offer.annualPrice), [t.billing[0], `${t.billing[1]} ${offer.commitment}`], t.quote, [t.related], t.faq];
   const number = (value: number) => value.toLocaleString(locale === "en" ? "en-GB" : "es-ES");
   return { ...source, modified, parentLabel: t.parent, parentHref: parityHref(source.parentHref, locale), breadcrumbLabel: t.breadcrumb, h1: t.title, ctaButton: t.cta,
-    meta: { title: t.metaTitle, description: `${offer.price}. ${offer.commitment}` },
+    meta: { title: t.metaTitle, description: locale === "en"
+      ? `Indicative fractional CFO fees at Iter Advisors are ${offer.price}. Compare three plans by scope, deliverables and workload.`
+      : `Precio orientativo de un CFO externo en Iter Advisors, ${offer.price}. Compare las tareas y la dedicación de cada plan.` },
     sections: source.sections.map((section, i) => ({ ...section, heading: t.headings[i], content: paragraphs[i],
       ...(i === 1 ? { table: { caption: t.grid[0], headers: t.grid.slice(1), rows: offer.tiers.map((plan, index) => [plan.name, plan.price, plan.volume, t.outputs[index], t.profiles[index]]) } } : {}),
       ...(i === 2 ? { table: { caption: t.examples[0], headers: t.examples.slice(1), rows: FORMULES.map((plan, index) => [t.needs[index], offer.tiers[index].price, `${number(plan.prixMin * 3)}–${number(plan.prixMax * 3)} ${locale === "en" ? "EUR excl. VAT" : "€ sin IVA"}`, t.checks[index]]) } } : {}),

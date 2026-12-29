@@ -1,4 +1,6 @@
 import { describe, expect, it } from 'vitest';
+import registry from '@/lib/content/editorial-locales/registry.json';
+import { editorialText } from '@/lib/content/editorial-text';
 import { tools } from '@/data/tools';
 import { generateHowToSchema, generateToolArticleSchema, getToolAuthor } from '../schemas/toolSchemas';
 
@@ -7,12 +9,29 @@ describe('software guides without undocumented scores', () => {
     for (const tool of tools) {
       const schema = generateToolArticleSchema(tool);
       expect(schema['@type']).toBe('Article');
-      expect(schema.about).toMatchObject({ '@type': 'SoftwareApplication', name: tool.name, url: tool.website });
+      expect(schema.about).toMatchObject({ '@type': 'Thing', name: tool.name, url: tool.website });
       expect(schema.author).toEqual({ '@id': `https://www.iteradvisors.com${getToolAuthor(tool).url}#person` });
       expect(schema.dateModified >= schema.datePublished).toBe(true);
       expect(schema).not.toHaveProperty('reviewRating');
       expect(schema).not.toHaveProperty('aggregateRating');
       expect(tool).not.toHaveProperty('rating');
+    }
+  });
+
+  it('keeps unique translated summaries for the guides and their Article markup', () => {
+    const descriptions = new Set<string>();
+    for (const tool of tools) {
+      const source = `/ressources/outils/${tool.slug}`;
+      const page = registry[source as keyof typeof registry];
+      const article = generateToolArticleSchema(tool);
+      expect(page.description, source).toBe(article.description);
+      for (const locale of ['fr', 'en', 'es'] as const) {
+        const description = locale === 'fr' ? article.description : editorialText(page.description, locale);
+        expect(description.length, page.paths[locale]).toBeGreaterThanOrEqual(100);
+        expect(description.length, page.paths[locale]).toBeLessThanOrEqual(160);
+        expect(descriptions.has(description), page.paths[locale]).toBe(false);
+        descriptions.add(description);
+      }
     }
   });
 

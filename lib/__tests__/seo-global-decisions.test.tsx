@@ -39,8 +39,7 @@ describe('global SEO decisions preserve canonical ownership and factual feature 
       const item = evidence[tool.slug as keyof typeof evidence];
       expect(item, tool.slug).toBeDefined();
       const schema = generateToolArticleSchema(tool);
-      const confirmed = item.locales.fr.rows.filter(row => row.status === 'yes').map(row => row.feature);
-      expect(schema.about.featureList ?? []).toEqual(confirmed);
+      expect(schema.about).not.toHaveProperty('featureList');
       expect(schema.about).not.toHaveProperty('offers');
       expect(schema.about).not.toHaveProperty('aggregateRating');
       for (const locale of ['fr', 'en', 'es'] as const) {
