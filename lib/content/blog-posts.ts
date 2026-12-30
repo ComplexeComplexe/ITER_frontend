@@ -655,7 +655,8 @@ export const blogPosts: Record<Locale, Record<string, BlogPostData>> = {
       author: "Sébastien Doat",
       category: "gestion-financiere",
       htmlContent: `<p>La commande est livrée depuis quinze jours. Votre client a trente jours pour payer à compter de la facture. Or la facture attend toujours le visa du chef de projet. Avant de renégocier les délais, commencez par ces quinze jours perdus chez vous.</p>
-<p>Pour estimer votre <a href="/ressources/glossaire/besoin-fonds-roulement-bfr">besoin en fonds de roulement (BFR)</a>, additionnez les stocks et les créances clients, puis déduisez les dettes fournisseurs. Ce calcul simplifié indique combien d’argent finance le cycle d’exploitation.</p>
+<p>Pour estimer votre <a href="/ressources/glossaire/besoin-fonds-roulement-bfr">besoin en fonds de roulement (BFR)</a>, utilisez cette formule simplifiée.</p>
+<p><strong>BFR = stocks + créances clients − dettes fournisseurs.</strong></p>
 <h2 id="dso">1. Quelles livraisons attendent leur facture ?</h2>
 <p>Rapprochez les bons de livraison des factures émises. Pour chaque écart, notez qui doit agir et à quelle date. Une pièce manquante chez vous et un litige chez le client n’appellent pas la même relance.</p>
 <h2 id="stocks">2. Quels articles restent en rayon ?</h2>
@@ -672,7 +673,8 @@ export const blogPosts: Record<Locale, Record<string, BlogPostData>> = {
 <p>Faites chiffrer deux offres sur les mêmes factures. Comparez le montant versé dès le départ, les frais et les garanties. Demandez qui supporte la perte si le client ne paie jamais.</p>
 <h2 id="experience">Que représentent vingt jours de stock en euros ?</h2>
 <p>Exemple fictif. Une marque de cosmétiques réalise 5,4 M€ de ventes annuelles. Ses stocks valent 561 000 €. Les clients lui doivent 351 000 € et elle doit 445 400 € à ses fournisseurs. Son BFR atteint 466 600 €, soit environ 32 jours de ventes sur une année de 365 jours.</p>
-<p>Les 561 000 € couvrent 110 jours de stock au coût des ventes, soit 5 100 € par jour. Passer à 90 jours libérerait 102 000 € et ramènerait le BFR à 364 600 €, toutes choses égales par ailleurs. Reste à vérifier que votre fournisseur peut réapprovisionner à temps.</p>
+<p>Les 561 000 € représentent 110 jours de stock au coût des ventes, soit 5 100 € par jour. Si la marque passe à 90 jours, à ventes et délais de paiement constants, son BFR tombe à 364 600 €.</p>
+<p><strong>Vingt jours de stock en moins, c’est 102 000 € de moins à financer.</strong> Quand verrez-vous la différence en banque ? Repérez les commandes que vous pourrez réduire et la date à laquelle vous les auriez payées. Vérifiez aussi que le fournisseur peut réapprovisionner à temps.</p>
 <h2 id="bfr-negatif">Un BFR négatif peut-il cacher un manque de trésorerie ?</h2>
 <p>Oui. Si les clients paient d’avance, un ralentissement des ventes réduit les nouvelles entrées alors que vous devez toujours livrer les commandes précédentes. Vérifiez aussi les factures fournisseurs en retard et comparez plusieurs mois pour neutraliser la saisonnalité.</p>
 <p>Reportez les dates dans votre <a href="/services/previsionnel-tresorerie">prévisionnel de trésorerie à 13 semaines</a>. Un suivi en <a href="/services/controle-de-gestion-externalise">contrôle de gestion à temps partagé</a> aide à distinguer un changement de volume d’une variation de prix.</p>
