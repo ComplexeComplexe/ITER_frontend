@@ -31,7 +31,7 @@ export const taxComparison: Record<"fr" | "es", TaxContent> = {
     description: "Taux d’imposition 2026 en Espagne et en France : IS à 25 %, TVA à 21 % et 20 %, coût employeur et régimes réduits. Comparatif avec sources officielles.",
     category: "Fiscalité internationale",
     authorRole: "Associé fondateur, CFO et investisseur, Iter Advisors",
-    summary: "Vous comparez deux implantations ? Partez du bénéfice imposable de la société et du coût total d’une embauche. Si vous cherchez le montant prélevé sur votre salaire en Espagne, consultez le barème de l’impôt sur le revenu.",
+    summary: "Vous hésitez entre Paris et Barcelone pour votre prochaine embauche ? À salaire brut égal, chiffrez les cotisations patronales dans chaque pays. Comparez ensuite le bénéfice imposable des deux implantations sur le même exercice.",
     sourcesLabel: "Sources officielles", checked: "Références et taux vérifiés le 26 septembre 2026. Les conditions s’apprécient pour chaque entreprise et chaque exercice.",
     sourceLabels: { frConditions: "Service Public : conditions du taux réduit français", esIs: "AEAT : taux de l’impôt sur les sociétés", frVat: "Ministère de l’Économie : TVA en France", esVat: "AEAT : taux de TVA en Espagne", frPayroll: "Urssaf : simulateur de cotisations employeur", esPayroll: "Seguridad Social : cotisations du régime général", beckham: "BOE : article 93, régime des impatriés" },
     sections: [
@@ -79,7 +79,7 @@ export const taxComparison: Record<"fr" | "es", TaxContent> = {
     title: "Fiscalidad Francia-España: comparativa 2026",
     description: "IS, IVA y coste laboral en Francia y España: tipos de 2026, requisitos de los regímenes reducidos y método de comparación con fuentes oficiales.",
     category: "Fiscalidad internacional", authorRole: "Cofundador, CFO e inversor, Iter Advisors",
-    summary: "El tipo general del Impuesto sobre Sociedades es del 25 % en ambos países. Las diferencias dependen de los regímenes reducidos, la base imponible, el IVA y el coste completo del equipo. Compare la misma actividad y el mismo ejercicio, sin asumir un ahorro automático por el país de establecimiento.",
+    summary: "¿Duda entre contratar en París o en Barcelona? Para un mismo sueldo bruto, calcule las cotizaciones empresariales en cada país. Después compare la base imponible de la empresa en ambos lugares para el mismo ejercicio.",
     sourcesLabel: "Fuentes oficiales", checked: "Referencias y tipos comprobados el 26 de septiembre de 2026. Los requisitos se valoran para cada empresa y ejercicio.",
     sourceLabels: { frConditions: "Service Public: requisitos del tipo reducido francés", esIs: "AEAT: tipos del Impuesto sobre Sociedades", frVat: "Ministerio de Economía: IVA en Francia", esVat: "AEAT: tipos de IVA en España", frPayroll: "Urssaf: simulador de cotizaciones empresariales", esPayroll: "Seguridad Social: cotizaciones del régimen general", beckham: "BOE: artículo 93, régimen de impatriados" },
     sections: [
