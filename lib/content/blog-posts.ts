@@ -1490,18 +1490,19 @@ export const blogPosts: Record<Locale, Record<string, BlogPostData>> = {
       publishedDate: "2026-08-31",
       author: "Sébastien Doat",
       category: "DAF externalisé",
-      htmlContent: `<p>Cette grille aide à comparer les propositions. Pour connaître les missions, le budget et les modalités d’intervention d’Iter, consultez notre offre de <a href="/daf-externalise">DAF externalisé</a>.</p>
-<p><strong>Choisir un cabinet de DAF externalisé se joue sur cinq critères : la séniorité réelle du profil affecté, le modèle économique, les conditions de sortie, la continuité de service et l'adéquation sectorielle.</strong> Cette grille s'applique à n'importe quel cabinet — y compris le nôtre. Voici comment l'utiliser, les questions à poser, et les signaux qui doivent vous alerter.</p>
-<h2>Critère 1 — La séniorité réelle du profil affecté</h2>
-<p>La plaquette montre les associés ; la mission est parfois tenue par un junior. La seule question qui compte : <em>qui</em>, nommément, interviendra chez vous, avec quel parcours ? Demandez à rencontrer la personne avant de signer, et vérifiez que son expérience couvre votre situation — une levée si vous levez, du multi-entités si vous en avez.</p>
-<h2>Critère 2 — Le modèle économique</h2>
-<p>Trois modèles coexistent sur le marché : la facturation au temps (TJM), le forfait de jours, et le retainer sur périmètre. Aucun n'est malhonnête, mais ils créent des incitations différentes : un cabinet payé au jour a intérêt à ce que la mission dure ; un retainer sur scope a intérêt à ce qu'elle soit efficace. Exigez de savoir ce qui déclenche un dépassement, et ce qui est inclus sans supplément.</p>
-<h2>Critère 3 — Les conditions de sortie</h2>
-<p>C'est le critère le plus négligé au moment de signer, et le plus douloureux après. Trois questions : y a-t-il une durée d'engagement minimale ? Quel est le préavis ? Que se passe-t-il pour vos données et vos accès aux outils au départ ? Un prestataire confiant dans sa qualité n'a pas besoin de vous enfermer — chez nous, c'est sans durée minimale avec un préavis de 30 jours, et ce devrait être un standard du marché.</p>
-<h2>Critère 4 — La continuité de service</h2>
-<p>Un DAF indépendant, seul, ne peut ni tomber malade ni partir en vacances sans que votre fonction finance s'arrête. Un cabinet doit pouvoir répondre : que se passe-t-il si notre DAF est indisponible ? Qui connaît le dossier en second ? La revue par un pair fait-elle partie du fonctionnement ?</p>
-<h2>Critère 5 — L'adéquation sectorielle</h2>
-<p>Un excellent DAF industriel peut se perdre dans les métriques SaaS, et inversement. Vérifiez les références sur votre secteur et votre stade — pas le logo du client, la nature de la mission. Notre page <a href="/daf-externalise/secteurs">DAF externalisé par secteur</a> explique ce que la spécialisation change réellement : le profil affecté, pas le prix.</p>
+      htmlContent: `<p>Avant de comparer les honoraires, demandez à chaque cabinet de vous montrer ce que vous recevrez à la fin du premier mois.</p>
+<p>Prenez deux propositions et surlignez les engagements écrits. Si le nom de votre interlocuteur ou la fréquence des revues manque, demandez au cabinet de préciser son offre avant de signer.</p>
+<h2>Qui suivra votre dossier ?</h2>
+<p>Rencontrez la personne qui préparera vos chiffres. Si vous avez plusieurs filiales, demandez-lui comment elle rapprocherait leurs comptes et quels fichiers elle voudrait voir avant la première clôture.</p>
+<h2>Que couvre le forfait ?</h2>
+<p>Un devis peut fixer un nombre de jours ou une liste de livrables. Prenez un cas précis. Si la banque réclame un prévisionnel révisé en cours de mois, est-il inclus ? Si un supplément est prévu, qui doit le valider ?</p>
+<p>Deux devis au même prix peuvent couvrir des travaux différents. Qui met à jour la trésorerie et qui vous aide à décider si vous pouvez recruter ? <a href="/daf-externalise#tarifs">Comparer les livrables et le budget de notre offre de DAF externalisé</a>.</p>
+<h2>Que récupérez-vous en fin de mission ?</h2>
+<p>Vérifiez la durée minimale, le préavis et les conditions de passation. Demandez si votre équipe pourra modifier le budget et retrouver les hypothèses du prévisionnel après le départ du DAF.</p>
+<h2>Qui assure le relais ?</h2>
+<p>Si votre DAF est absent pendant la clôture, qui envoie les chiffres à votre banque ? Demandez le nom du relais et comment il accède à la dernière version validée.</p>
+<h2>Le cabinet connaît-il votre secteur ?</h2>
+<p>Demandez un exemple de décision prise dans une activité comparable. Pour une marque, comment le cabinet répartit-il les retours et les frais de livraison entre le site et les magasins ? <a href="/daf-externalise/secteurs">Voir les missions par secteur</a>.</p>
 <h2>Les questions à poser en rendez-vous</h2>
 <ul>
 <li>Qui interviendra chez moi, et puis-je le rencontrer avant de signer ?</li>
@@ -1512,9 +1513,7 @@ export const blogPosts: Record<Locale, Record<string, BlogPostData>> = {
 </ul>
 <p><a href="/daf-externalise#preuves">Voir trois missions de DAF externalisé chez nos clients</a></p>
 <h2>Les signaux d'alerte</h2>
-<p><strong>L'opacité tarifaire.</strong> Un cabinet qui refuse d'expliquer sa grille avant le rendez-vous commercial vous fera la même chose en cours de mission. Une grille publique — comme notre page <a href="/daf-externalise/tarifs">tarifs du DAF externalisé</a> — n'est pas un argument marketing, c'est un test de transparence.</p>
-<p><strong>La promesse sans réserve.</strong> Un démarrage « garanti sous 48 h », une économie « garantie », un résultat chiffré promis avant d'avoir vu vos comptes : la finance ne se garantit pas sur plaquette. Méfiez-vous des chiffres ronds sans méthode.</p>
-<p><strong>Le verrouillage contractuel.</strong> Engagement de 12 mois reconductible tacitement, préavis de 3 mois, pénalités de sortie : ces clauses signalent un cabinet qui retient ses clients par le contrat plutôt que par le service.</p>
+<p>Un montant annoncé sans détail des travaux rend la comparaison fragile. Face à une économie promise, demandez le calcul et les pièces utilisées. Vérifiez aussi les frais à la sortie et les conditions de renouvellement. <a href="/daf-externalise/tarifs">Consulter les tarifs et les prestations d’Iter</a>.</p>
 <h2>Et si la bonne réponse n'était pas un cabinet ?</h2>
 <p>Soyez honnête sur votre besoin. Pour une mission ponctuelle de trois mois sur un sujet précis, un indépendant expérimenté peut suffire. Pour un remplacement urgent à temps plein, c'est un <a href="/daf-externalise/transition">DAF de transition</a>. Si vous avez besoin d’un suivi régulier, demandez au cabinet qui reprendra vos dossiers en cas d’absence de votre <a href="/daf-externalise/temps-partage">DAF à temps partagé</a>.</p>`,
       content: [],

@@ -9,7 +9,7 @@ const targets = [
   { path: '/services/previsionnel-tresorerie', anchors: ['mission', 'exemple-tresorerie', 'rythme'], links: ['/ressources/blog/flux-de-tresorerie'] },
   { path: '/ressources/blog/agicap-vs-fygr-outil-tresorerie', links: ['/ressources/blog/flux-de-tresorerie'] },
   { path: '/ressources/outils/logiciels-tresorerie', links: ['/ressources/blog/flux-de-tresorerie'] },
-  { path: '/ressources/blog/choisir-cabinet-daf-externalise', links: ['/daf-externalise'] },
+  { path: '/ressources/blog/choisir-cabinet-daf-externalise', links: ['/daf-externalise#tarifs', '/daf-externalise#preuves'] },
 ];
 const results = [], failures = [];
 const flat = data => Array.isArray(data) ? data.flatMap(flat) : data?.['@graph'] ? flat(data['@graph']) : [data];

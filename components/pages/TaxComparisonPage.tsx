@@ -36,6 +36,13 @@ export default async function TaxComparisonPage({ locale }: { locale: TaxLocale 
     tldr={t.summary} metaDescription={t.description} faqItems={t.faq}
     relatedArticles={[{ url: t.cta.serviceHref, category: fr ? "Direction financière" : "Dirección financiera", title: t.cta.serviceLabel }, { url: fr ? "/ressources/fiscalite/loi-beckham" : "/es/servicios/ley-beckham", category: t.category, title: fr ? "Régime Beckham : conditions et limites" : "Ley Beckham: requisitos y límites" }]}
   >
+    <aside className="my-6 border-l-2 border-iter-violet pl-5">
+      <strong>{fr ? "Votre salaire ou le bénéfice de votre entreprise ?" : "¿Su sueldo o el beneficio de su empresa?"}</strong>
+      <p>{fr ? "Pour votre société, comparez les régimes d’imposition puis le coût employeur. Le taux normal de 25 % dans les deux pays ne suffit pas pour choisir où recruter." : "Para su empresa, compare los regímenes fiscales y el coste laboral. El tipo general del 25 % en ambos países no basta para decidir dónde contratar."}</p>
+      {fr
+        ? <Link href="/ressources/fiscalite/impot-revenu-espagne">Pour votre rémunération, consultez le barème de l’impôt sur le revenu en Espagne</Link>
+        : <Link href="/es/recursos/fiscalidad/irpf-espana">Para su sueldo, consulte los tramos del IRPF en España</Link>}
+    </aside>
     <p className="text-sm text-muted-foreground">{t.checked}</p>
     {t.sections.map(section => <section key={section.id}>
       <h2 id={section.id}>{section.title}</h2>

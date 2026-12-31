@@ -5,7 +5,7 @@ export const TOOL_PRICING: Record<string, ToolPricing> = {
     "label": "Dès 7 € HT/mois (1 utilisateur)",
     "url": "https://www.pennylane.com/fr/tarifs",
     "note": "Le prix dépend de la formule et des utilisateurs. Vérifier les modules, chaque entité et la facturation mensuelle ou annuelle.",
-    "checkedAt": "2026-11-28"
+    "checkedAt": "2026-12-31"
   },
   "agicap": {
     "label": "Sur devis (aucun prix publié)",

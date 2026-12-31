@@ -4,9 +4,9 @@ import { ANNEE_FONDATION, CLIENTS_ACCOMPAGNES, DELAIS, ENGAGEMENT, FORMULES, VOL
 
 export const DAF_PILLAR_PATH = "/daf-externalise";
 export const DAF_PILLAR_PUBLISHED = "2026-05-17";
-export const DAF_PILLAR_MODIFIED = "2026-12-14";
-export const DAF_PILLAR_MODIFIED_LABEL = "14 décembre 2026";
-export const DAF_PILLAR_TRANSLATIONS_MODIFIED = "2026-12-03";
+export const DAF_PILLAR_MODIFIED = "2026-12-31";
+export const DAF_PILLAR_MODIFIED_LABEL = "31 décembre 2026";
+export const DAF_PILLAR_TRANSLATIONS_MODIFIED = "2026-12-31";
 const fmt = (n: number) => n.toLocaleString("fr-FR").replace(/ | /g, " ");
 const budget = `${fmt(FORMULES[0].prixMin)} à ${fmt(FORMULES[FORMULES.length - 1].prixMax)} € HT`;
 
@@ -39,7 +39,7 @@ export const dafPillar = {
   hero: {
     h1: "DAF externalisé pour PME et startups",
     lead: "Un directeur financier senior à vos côtés, sans recruter à temps plein.",
-    intro: "Chez Iter Advisors, nous vous aidons à piloter votre trésorerie, à améliorer vos marges et à préparer vos financements.",
+    intro: "Pouvez-vous recruter ce trimestre si votre premier client paie avec un mois de retard ? Votre DAF externalisé chiffre les deux scénarios et vous montre quand la trésorerie serait au plus bas.",
     landmarks: [
       { label: "Budget mensuel indicatif", value: budget },
       { label: "Démarrage indicatif", value: DELAIS.missionDemarree },
@@ -118,7 +118,7 @@ export const dafPillar = {
     heading: "Quel est le tarif d’un DAF externalisé ?",
     intro: `Chez Iter Advisors, une mission récurrente coûte généralement de ${budget} par mois. Le devis précise les livrables, la fréquence des échanges et le profil qui vous accompagne.`,
     paragraphs: [
-      "La formule Essentiel comprend un reporting mensuel, un prévisionnel de trésorerie et une revue financière. Le nombre d’entités, la qualité des données et la complexité des analyses font varier le budget.",
+      "Le nombre d’entités, la qualité des données et la complexité des analyses font varier le budget.",
       "Une mission de transition, une levée ou une acquisition font l’objet d’un chiffrage distinct. Aucun dépassement n’est facturé sans avenant signé.",
       "Pour comparer deux offres à périmètre équivalent, consultez notre [guide pour comparer des devis de DAF externalisé](/ressources/blog/cout-daf-externalise-tarifs-prix-2026).",
     ],

@@ -47,7 +47,7 @@ await Promise.all(Array.from({ length: 4 }, async () => {
       const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1] ?? '';
       const editorial = main.replace(/<header\b[\s\S]*?<\/header>|<footer\b[\s\S]*?<\/footer>/gi, '');
       if (['/services', '/services/gestion-financiere-externalisee'].includes(path) && !/href="\/daf-externalise"[^>]*>[^<]*direction financière externalisée/i.test(editorial)) failures.push({ path, test: 'commercial-context-link' });
-      if (path === '/services/controle-de-gestion-externalise' && !html.includes('<title>Contrôle de gestion externalisé pour PME : budget et marges</title>')) failures.push({ path, test: 'control-title' });
+      if (path === '/services/controle-de-gestion-externalise' && !html.includes('<title>Contrôle de gestion externalisé | Exemple de budget PME</title>')) failures.push({ path, test: 'control-title' });
       // The pillar is now a direct header entry, not a duplicated submenu item.
       const header = html.match(/<header\b[^>]*>([\s\S]*?)<\/header>/i)?.[1] ?? '';
       const locale = path === '/en' || path.startsWith('/en/') ? 'en' : path === '/es' || path.startsWith('/es/') ? 'es' : 'fr';

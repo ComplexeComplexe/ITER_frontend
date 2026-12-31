@@ -353,11 +353,11 @@ export const FINANCE_SERVICES: Record<string, FinanceService> = {
   "controle": {
     "path": "/services/controle-de-gestion-externalise",
     "label": "Contrôle de gestion externalisé",
-    "title": "Contrôle de gestion externalisé pour PME : budget et marges",
-    "description": "Suivez la marge par activité et comparez vos résultats au budget avec un contrôleur de gestion externalisé. Découvrez un exemple de tableau de bord mensuel.",
+    "title": "Contrôle de gestion externalisé | Exemple de budget PME",
+    "description": "Comparez le budget aux ventes réelles, isolez l’effet des ventes et du taux de marge et téléchargez le modèle Excel de contrôle de gestion.",
     "headline": "Contrôle de gestion externalisé",
-    "promise": "Comprendre vos marges. Donner une suite à vos chiffres.",
-    "intro": "Vos comptes disent ce qui s’est passé. Le contrôle de gestion rapproche ces résultats de vos objectifs et de l’activité réelle, pour identifier les écarts et préparer les décisions avec les responsables.",
+    "promise": "Pourquoi manque-t-il 8 500 € de marge ?",
+    "intro": "Votre contrôleur de gestion compare les ventes et les coûts au budget. Chaque mois, vous identifiez les écarts à traiter et la personne qui suivra la décision.",
     "context": "reporting",
     "category": "Piloter la performance",
     "headings": {

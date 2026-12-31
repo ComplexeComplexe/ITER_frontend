@@ -740,11 +740,11 @@
   "controle": {
     "path": "/services/controle-de-gestion-externalise",
     "label": "Management control",
-    "title": "Management control for SMEs: budgets and margins",
-    "description": "Budgets, margins and reporting: dedicated management control to understand your results. Deliverables, monthly reviews and coordination with your teams.",
+    "title": "Outsourced management control | Excel budget template",
+    "description": "See how sales and margin rates affect profit against budget. Download the Excel template and enter your own figures for the monthly review.",
     "headline": "Management control and reporting",
-    "promise": "Understand your margins. Turn figures into actions.",
-    "intro": "Your accounts show what happened. Management control compares results with objectives and operational activity to identify variances and prepare decisions with the people responsible.",
+    "promise": "Why is the margin €8,500 below budget?",
+    "intro": "Your financial controller compares sales and costs with the budget. At each monthly review you decide which variances need action and who will follow up.",
     "context": "reporting",
     "category": "Managing performance",
     "headings": {

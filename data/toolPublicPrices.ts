@@ -5,7 +5,7 @@ export const PUBLIC_PRICES_CHECKED_AT = "2026-11-28";
 export const TOOL_PUBLIC_PRICES: Record<string, PublicPricing> = {
   "pennylane": {
     "entry": "Dès 7 € HT/mois (1 utilisateur)",
-    "summary": "Au 28 novembre 2026, Pennylane affiche quatre formules pour un utilisateur : Starter à 7 €, Basique à 14 €, Essentiel à 24 € et Premium à 79 € HT par mois, avec 15 jours d’essai gratuit. Le prix augmente avec le nombre d’utilisateurs ; la formule Collaboratif est facturée par le cabinet comptable.",
+    "summary": "Au 31 décembre 2026, Pennylane affiche quatre formules pour un utilisateur : Starter à 7 €, Basique à 14 €, Essentiel à 24 € et Premium à 79 € HT par mois, avec 15 jours d’essai gratuit. Le prix augmente avec le nombre d’utilisateurs ; la formule Collaboratif est facturée par le cabinet comptable.",
     "plans": [
       {
         "name": "Starter",
@@ -333,7 +333,7 @@ export const TOOL_PUBLIC_PRICES: Record<string, PublicPricing> = {
   }
 };
 export const TOOL_SEO_TITLES: Record<string, string> = {
-  "pennylane": "Avis Pennylane 2026 : tarifs et retour d’un CFO",
+  "pennylane": "Avis Pennylane par un DAF | Prix et limites du reporting",
   "agicap": "Avis Agicap 2026 : tarifs, points forts et limites",
   "spendesk": "Avis Spendesk 2026 : tarifs, points forts et limites",
   "payfit": "Avis PayFit 2026 : tarifs, points forts et limites",

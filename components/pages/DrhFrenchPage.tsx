@@ -57,13 +57,7 @@ export default function DrhFrenchPage({ sharedTime = false, cmsNavigation, local
     t("Un calendrier des présences et des relais pour les périodes sans intervention."),
     t("Une organisation documentaire avec les accès limités aux personnes concernées."),
     t("Une liste des travaux en cours et des décisions à transmettre lors de la passation."),
-  ] : [
-    t("Une feuille de route avec priorités, responsables et prochaines décisions."),
-    t("Un plan de recrutement, des fiches de poste et une trame d’intégration."),
-    t("Un calendrier RH et une répartition des rôles entre équipe et prestataires."),
-    t("Des indicateurs de suivi expliqués et des points réguliers avec les managers."),
-    t("Un état des travaux et des documents à transmettre en fin de mission."),
-  ];
+  ] : [];
   const steps = sharedTime ? [
     [t("Préparer les accès"), t("Identifier les interlocuteurs, les documents utiles et les droits nécessaires avant la première intervention.")],
     [t("Installer les rendez-vous"), t("Convenir du calendrier, des points avec les managers et des décisions qui nécessitent le dirigeant.")],
@@ -97,8 +91,7 @@ export default function DrhFrenchPage({ sharedTime = false, cmsNavigation, local
       <p className="text-sm text-muted-foreground">{t("Borith a également organisé une élection partielle du CSE dans une autre entreprise française de 14 salariés. Tous les exemples sont anonymisés.")}</p>
     </ServiceSection>}
     {!sharedTime && <><HrPillars locale={locale} /><HrComparison locale={locale} /></>}
-    {!sharedTime && <HrCatalogue locale={locale} />}
-    <ServiceSection id="livrables" title={sharedTime ? t("Un suivi partagé pour avancer entre les interventions") : t("Quels livrables attendre d’une mission RH ?")}><p>{t("Les supports sont définis selon la mission. Ils peuvent comprendre :")}</p><ul className="list-disc pl-5 space-y-3 text-muted-foreground leading-relaxed">{deliverables.map(item => <li key={item}>{item}</li>)}</ul><p>{t("Ces exemples décrivent des travaux possibles. Leur sélection et les modalités de réalisation figurent dans la proposition.")}</p><ScopeResponsibilities locale={locale} kind="hr" /></ServiceSection>
+    {!sharedTime ? <HrCatalogue locale={locale} /> : <ServiceSection id="livrables" title={t("Un suivi partagé pour avancer entre les interventions")}><p>{t("Les supports sont définis selon la mission. Ils peuvent comprendre :")}</p><ul className="list-disc pl-5 space-y-3 text-muted-foreground leading-relaxed">{deliverables.map(item => <li key={item}>{item}</li>)}</ul><p>{t("Ces exemples décrivent des travaux possibles. Leur sélection et les modalités de réalisation figurent dans la proposition.")}</p><ScopeResponsibilities locale={locale} kind="hr" /></ServiceSection>}
     <ServiceSection id="fonctionnement" title={sharedTime ? t("Organiser les premières semaines et le suivi") : t("Comment se déroule une mission de DRH externalisé ?")} tinted><ol className="space-y-6">{steps.map(([h,p],i)=><li key={h}><h3 className="font-semibold text-foreground"><span className="text-iter-violet">{i+1}. </span>{h}</h3><p className="text-base text-muted-foreground leading-relaxed mt-2">{p}</p></li>)}</ol><div className="site-actions"><Link className="site-inline-link" href={href(sharedTime ? "/drh-externalise" : "/drh-externalise/temps-partage")}>{sharedTime ? t("Voir l’offre de direction RH externalisée") : t("Approfondir le fonctionnement du temps partagé")}</Link></div></ServiceSection>
     <ServiceSection id="budget" title={sharedTime ? t("Définir la présence, la disponibilité et les honoraires") : commercial.priceTitle}>
       {sharedTime ? <div className="site-copy max-w-4xl"><p>{t("Précisez ce qui est réalisé pendant les plages prévues, ce qui peut être traité entre deux présences et comment une demande supplémentaire est chiffrée. Les déplacements, les relais et la préparation des réunions font partie des points à cadrer.")}</p><Link href={href("/drh-externalise#budget")} className="site-inline-link">{t("Voir les tarifs indicatifs RH")}</Link></div> : <HrFees locale={locale} includeHeading={false} />}

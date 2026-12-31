@@ -740,11 +740,11 @@
   "controle": {
     "path": "/services/controle-de-gestion-externalise",
     "label": "Control de gestión",
-    "title": "Control de gestión para pymes: presupuestos y márgenes",
-    "description": "Presupuestos, márgenes y reporting: control de gestión externo para entender sus resultados. Entregables, revisión mensual y coordinación con sus equipos.",
+    "title": "Control de gestión externalizado | Presupuesto en Excel",
+    "description": "Compare las ventas reales con el presupuesto y separe el efecto de las ventas y del margen con la plantilla de Excel de control de gestión.",
     "headline": "Control de gestión externo",
-    "promise": "Entender sus márgenes. Dar continuidad a sus cifras.",
-    "intro": "Sus cuentas muestran lo ocurrido. El control de gestión compara los resultados con los objetivos y la actividad operativa para identificar desviaciones y preparar decisiones con los responsables.",
+    "promise": "¿Por qué faltan 8.500 € de margen?",
+    "intro": "Su responsable de control de gestión contrasta las ventas y los costes con el presupuesto. En la revisión mensual, acuerdan qué desviaciones corregir y quién hará el seguimiento.",
     "context": "reporting",
     "category": "Gestionar el rendimiento",
     "headings": {

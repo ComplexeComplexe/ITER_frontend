@@ -105,7 +105,9 @@ export default function FinanceServicePage({ service: sourceService, locale = "f
         </article>)}</div>
         <aside id="exemple" className="relative site-card border border-border border-l-2 border-l-iter-violet p-5 sm:p-7">
           <Aliases service={service} section="exemple" />
-          <h3 className="font-semibold text-foreground">{service.exampleTitle}</h3><p className={`${copy} mt-4`}>{service.example}</p>
+          {service.path === "/services/controle-de-gestion-externalise"
+            ? <MarginReview locale={locale} />
+            : <><h3 className="font-semibold text-foreground">{service.exampleTitle}</h3><p className={`${copy} mt-4`}>{service.example}</p></>}
         </aside>
         <GlossaryNote path={path} locale={locale} />
       </ServiceSection>
@@ -148,4 +150,71 @@ export default function FinanceServicePage({ service: sourceService, locale = "f
       </ServiceContact>
     </div>
   </PageLayout>;
+}
+
+const marginReview = {
+  "fr": {
+    "heading": "Exemple fictif de revue mensuelle",
+    "columns": [
+      "Indicateur",
+      "Budget",
+      "Réalisé"
+    ],
+    "labels": [
+      "Chiffre d’affaires",
+      "Taux de marge sur ventes",
+      "Marge"
+    ],
+    "reason": "Les 10 000 € de ventes en moins expliquent 4 000 € de marge perdue au taux prévu de 40 %. Sur les 90 000 € réalisés, la baisse de cinq points du taux coûte encore 4 500 €. Faut-il revoir les remises ou le coût des achats ?",
+    "download": "Télécharger le modèle Excel modifiable"
+  },
+  "en": {
+    "heading": "Illustrative monthly review",
+    "columns": [
+      "Metric",
+      "Budget",
+      "Actual"
+    ],
+    "labels": [
+      "Revenue",
+      "Margin on sales",
+      "Margin"
+    ],
+    "reason": "The €10,000 revenue shortfall costs €4,000 in margin at the budgeted rate of 40%. The five percentage point drop on actual sales of €90,000 costs another €4,500. Should you review discounts or purchase costs?",
+    "download": "Download the editable Excel template"
+  },
+  "es": {
+    "heading": "Ejemplo ficticio de una revisión mensual",
+    "columns": [
+      "Indicador",
+      "Presupuesto",
+      "Real"
+    ],
+    "labels": [
+      "Ventas",
+      "Margen sobre ventas",
+      "Margen"
+    ],
+    "reason": "Los 10.000 € de ventas que faltan suponen 4.000 € menos de margen al 40 % previsto. La caída de cinco puntos sobre las ventas reales de 90.000 € resta otros 4.500 €. ¿Conviene revisar los descuentos o los costes de compra?",
+    "download": "Descargar la plantilla de Excel editable"
+  }
+};
+
+function MarginReview({ locale }: { locale: keyof typeof marginReview }) {
+  const t = marginReview[locale];
+  const money = new Intl.NumberFormat(locale === "en" ? "en-GB" : locale, { style: "currency", currency: "EUR", maximumFractionDigits: 0 });
+  const percent = new Intl.NumberFormat(locale, { style: "percent" });
+  const values = [[100000, 90000], [0.4, 0.35], [40000, 31500]];
+  return <>
+    <table className="w-full table-fixed text-sm sm:text-base">
+      <caption className="text-left font-semibold mb-4">{t.heading}</caption>
+      <thead><tr>{t.columns.map((label, i) => <th scope="col" key={label} className={i ? "text-right" : "text-left w-2/5"}>{label}</th>)}</tr></thead>
+      <tbody>{values.map((row, i) => <tr key={t.labels[i]} className="border-t border-border last:font-semibold">
+        <th scope="row" className="text-left font-medium py-3">{t.labels[i]}</th>
+        {row.map((v, j) => <td key={j} className="text-right tabular-nums">{(i === 1 ? percent : money).format(v)}</td>)}
+      </tr>)}</tbody>
+    </table>
+    <p className="text-base text-muted-foreground leading-relaxed mt-4">{t.reason}</p>
+    <a className="inline-block mt-4 underline text-iter-violet" download href={`/downloads/iter-budget-${locale}.xlsx`}>{t.download}</a>
+  </>;
 }

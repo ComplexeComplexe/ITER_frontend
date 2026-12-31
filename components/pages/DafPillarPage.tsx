@@ -154,6 +154,18 @@ export default function DafPillarPage({ cmsNavigation, teamMembers, locale = "fr
 
     <Section id="tarifs" title={t.pricing.heading}>
       <p className={`${body} font-medium text-foreground`}>{t.pricing.intro}</p>
+      <div className="my-6 border-l-2 border-iter-violet pl-5">
+        <h3 className="font-semibold">{{
+          fr: "Que recevez-vous chaque mois avec la formule Essentiel ?",
+          en: "What do you get each month with the Essentiel plan?",
+          es: "¿Qué incluye cada mes el plan Essentiel?",
+        }[locale]}</h3>
+        <p className={body}>{{
+          fr: "Votre DAF prépare le reporting mensuel et le prévisionnel de trésorerie. Lors de la revue financière, vous examinez ensemble les écarts et les décisions à prendre. Pour un recrutement, vous pouvez par exemple comparer le solde de trésorerie avec une arrivée en mars ou en juin.",
+          en: "Your CFO prepares the monthly report and cash flow forecast. At the finance review, you discuss variances and decide what to do next. For a new hire, you could compare cash balances for a March start against a June start.",
+          es: "Su CFO prepara el informe mensual y la previsión de tesorería. En la reunión de seguimiento, revisan las desviaciones y acuerdan los próximos pasos. Si prevé contratar, por ejemplo, puede comparar cómo quedaría la tesorería si la incorporación fuera en marzo o en junio.",
+        }[locale]}</p>
+      </div>
       {t.pricing.paragraphs.map(text => <p key={text} className={body}>{renderInlineMarkdownLinks(text.replace(/\]\((\/[^)]+)\)/g, (_, linkPath: string) => `](${href(linkPath)})`))}</p>)}
       <PublishedLocaleLink locale={locale} href={href(t.pricing.link.href)} className={link}>{t.pricing.link.label}</PublishedLocaleLink>
     </Section>

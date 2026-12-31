@@ -1,6 +1,6 @@
 /** Rates checked against the linked tax authorities on 26 September 2026.
  * Keep translated articles on the same factual baseline. */
-export const TAX_COMPARISON_MODIFIED = "2026-09-26";
+export const TAX_COMPARISON_MODIFIED = "2026-12-31";
 export const TAX_COMPARISON_SLUG = "regimes-fiscaux-france-vs-espagne";
 export const TAX_COMPARISON_PATHS = {
   fr: `/ressources/blog/${TAX_COMPARISON_SLUG}`,
@@ -8,9 +8,8 @@ export const TAX_COMPARISON_PATHS = {
 };
 
 export const TAX_SOURCES = {
-  frIs: "https://www.impots.gouv.fr/international-professionnel/impot-sur-les-societes",
   frConditions: "https://entreprendre.service-public.gouv.fr/vosdroits/F23575?lang=fr",
-  esIs: "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/folleto-actividades-economicas/4-impuesto-sobre-sociedades/4_3-tipo-gravamen-cuota-integra.html",
+  esIs: "https://sede.agenciatributaria.gob.es/Sede/impuesto-sobre-sociedades/que-base-imponible-se-determina-sociedades/tipo-impositivo.html",
   frVat: "https://www.economie.gouv.fr/entreprises/gerer-sa-fiscalite-et-ses-impots/autres-impots-et-taxes/entreprises-ce-que-vous-devez-savoir-sur-la-tva",
   esVat: "https://www3.agenciatributaria.gob.es/Sede/iva/calculo-iva-repercutido-clientes/tipos-impositivos-iva.html",
   frPayroll: "https://www.urssaf.fr/accueil/outils-documentation/simulateurs/cotisations-employeur.html",
@@ -32,12 +31,11 @@ export const taxComparison: Record<"fr" | "es", TaxContent> = {
     description: "Taux d’imposition 2026 en Espagne et en France : IS à 25 %, TVA à 21 % et 20 %, coût employeur et régimes réduits. Comparatif avec sources officielles.",
     category: "Fiscalité internationale",
     authorRole: "Associé fondateur, CFO et investisseur, Iter Advisors",
-    summary: "Le taux normal d’impôt sur les sociétés est de 25 % dans les deux pays. Les différences viennent des régimes réduits, de la base imposable, de la TVA et du coût complet des équipes. Il faut comparer une même activité et un même exercice, sans déduire une économie automatique du pays d’implantation.",
+    summary: "Vous comparez deux implantations ? Partez du bénéfice imposable de la société et du coût total d’une embauche. Si vous cherchez le montant prélevé sur votre salaire en Espagne, consultez le barème de l’impôt sur le revenu.",
     sourcesLabel: "Sources officielles", checked: "Références et taux vérifiés le 26 septembre 2026. Les conditions s’apprécient pour chaque entreprise et chaque exercice.",
-    sourceLabels: { frIs: "DGFiP : impôt sur les sociétés", frConditions: "Service Public : conditions du taux réduit français", esIs: "AEAT : taux de l’impôt sur les sociétés", frVat: "Ministère de l’Économie : TVA en France", esVat: "AEAT : taux de TVA en Espagne", frPayroll: "Urssaf : simulateur de cotisations employeur", esPayroll: "Seguridad Social : cotisations du régime général", beckham: "BOE : article 93, régime des impatriés" },
+    sourceLabels: { frConditions: "Service Public : conditions du taux réduit français", esIs: "AEAT : taux de l’impôt sur les sociétés", frVat: "Ministère de l’Économie : TVA en France", esVat: "AEAT : taux de TVA en Espagne", frPayroll: "Urssaf : simulateur de cotisations employeur", esPayroll: "Seguridad Social : cotisations du régime général", beckham: "BOE : article 93, régime des impatriés" },
     sections: [
       { id: "impot-societes", title: "Impôt sur les sociétés : 25 % au taux normal, des régimes réduits sous conditions", paragraphs: [
-        "Ce comparatif porte sur la fiscalité des entreprises. Pour l’impôt sur le revenu des particuliers, le barème IRPF 2026 tranche par tranche figure dans notre [guide de l’impôt sur le revenu en Espagne](/ressources/fiscalite/impot-revenu-espagne).",
         "En France, le taux normal de 25 % s’applique depuis les exercices ouverts en 2022. Le taux réduit de 15 % porte sur les premiers 42 500 € de bénéfice par période de douze mois, notamment sous conditions de chiffre d’affaires, de libération et de détention du capital. La contribution sociale de 3,3 % sur l’IS obéit à ses propres conditions et à un abattement : elle ne transforme pas le taux normal de toutes les PME en 25,83 %.",
         "En Espagne, il faut distinguer le taux général, les petites entreprises, les microentreprises et les sociétés nouvellement créées. Le tableau ci-dessous concerne les périodes fiscales ouvertes en 2026 et les sociétés relevant du régime commun ; les régimes foraux et autres situations particulières demandent une analyse distincte."
       ], table: { caption: "Repères d’IS pour 2026, à appliquer à la base imposable et sous conditions", headers: ["Situation", "France", "Espagne, régime commun"], rows: [
@@ -46,7 +44,7 @@ export const taxComparison: Record<"fr" | "es", TaxContent> = {
         ["Microentreprises espagnoles, CA antérieur inférieur à 1 M€", "Pas de régime identique : vérifier l’éligibilité au taux réduit français", "19 % jusqu’à 50 000 € de base imposable, puis 21 % en 2026"],
         ["Nouvelles sociétés éligibles", "Le seul fait de créer une société ne fixe pas son taux", "15 % au premier exercice à base imposable positive et au suivant"],
         ["Entreprises émergentes espagnoles éligibles", "Régimes français à examiner séparément", "15 % au premier exercice bénéficiaire sous ce statut et aux trois suivants, si les conditions restent réunies"]
-      ] }, sources: ["frIs", "frConditions", "esIs"] },
+      ] }, sources: ["frConditions", "esIs"] },
       { id: "tva", title: "TVA : 20 % en France métropolitaine et 21 % en Espagne", paragraphs: [
         "Les taux normaux sont proches, mais le traitement dépend du bien ou service et du lieu d’imposition. Les taux réduits français sont notamment 10 % et 5,5 %, avec un taux particulier de 2,1 %. En Espagne, les taux réduits sont 10 % et 4 %, avec un taux zéro pour certaines opérations. Ces repères espagnols ne couvrent pas les territoires ayant une fiscalité indirecte distincte.",
         "Une facture entre deux entreprises de l’Union européenne ne se traite pas en choisissant simplement le taux le plus faible. Vérifiez le statut des parties, leurs numéros de TVA, la nature du flux, le lieu d’imposition et les éventuelles règles d’autoliquidation. Les seuils de franchise dépendent du régime et de l’activité : un montant unique ne convient pas à toutes les entreprises.",
@@ -83,7 +81,7 @@ export const taxComparison: Record<"fr" | "es", TaxContent> = {
     category: "Fiscalidad internacional", authorRole: "Cofundador, CFO e inversor, Iter Advisors",
     summary: "El tipo general del Impuesto sobre Sociedades es del 25 % en ambos países. Las diferencias dependen de los regímenes reducidos, la base imponible, el IVA y el coste completo del equipo. Compare la misma actividad y el mismo ejercicio, sin asumir un ahorro automático por el país de establecimiento.",
     sourcesLabel: "Fuentes oficiales", checked: "Referencias y tipos comprobados el 26 de septiembre de 2026. Los requisitos se valoran para cada empresa y ejercicio.",
-    sourceLabels: { frIs: "DGFiP: Impuesto sobre Sociedades francés", frConditions: "Service Public: requisitos del tipo reducido francés", esIs: "AEAT: tipos del Impuesto sobre Sociedades", frVat: "Ministerio de Economía: IVA en Francia", esVat: "AEAT: tipos de IVA en España", frPayroll: "Urssaf: simulador de cotizaciones empresariales", esPayroll: "Seguridad Social: cotizaciones del régimen general", beckham: "BOE: artículo 93, régimen de impatriados" },
+    sourceLabels: { frConditions: "Service Public: requisitos del tipo reducido francés", esIs: "AEAT: tipos del Impuesto sobre Sociedades", frVat: "Ministerio de Economía: IVA en Francia", esVat: "AEAT: tipos de IVA en España", frPayroll: "Urssaf: simulador de cotizaciones empresariales", esPayroll: "Seguridad Social: cotizaciones del régimen general", beckham: "BOE: artículo 93, régimen de impatriados" },
     sections: [
       { id: "impuesto-sociedades", title: "Impuesto sobre Sociedades: 25 % general y tipos reducidos con requisitos", paragraphs: [
         "Esta comparativa trata la fiscalidad de las empresas. Para el impuesto sobre la renta de las personas físicas, la escala del IRPF 2026 tramo a tramo figura en nuestra [guía del IRPF en España](/es/recursos/fiscalidad/irpf-espana).",
@@ -95,7 +93,7 @@ export const taxComparison: Record<"fr" | "es", TaxContent> = {
         ["Microempresas españolas, cifra de negocios anterior inferior a 1 M€", "No existe una equivalencia directa: comprobar el tipo reducido francés", "19 % hasta 50.000 € de base imponible y 21 % sobre el resto en 2026"],
         ["Entidades de nueva creación elegibles", "La constitución por sí sola no determina el tipo", "15 % en el primer periodo con base imponible positiva y en el siguiente"],
         ["Empresas emergentes elegibles", "Examinar por separado los regímenes franceses", "15 % en el primer periodo con base positiva bajo este estatuto y los tres siguientes, manteniendo los requisitos"]
-      ] }, sources: ["frIs", "frConditions", "esIs"] },
+      ] }, sources: ["frConditions", "esIs"] },
       { id: "iva", title: "IVA: 20 % en Francia metropolitana y 21 % en España", paragraphs: [
         "Los tipos generales son próximos, pero el tratamiento depende del bien o servicio y del lugar de tributación. Francia aplica tipos reducidos del 10 % y del 5,5 %, y un tipo particular del 2,1 %. En España existen tipos reducidos del 10 % y del 4 %, además del tipo cero en determinadas operaciones. Estas referencias españolas no cubren territorios con fiscalidad indirecta distinta.",
         "Una factura entre empresas de la Unión Europea no se resuelve escogiendo el tipo más bajo. Compruebe la condición de las partes, los números de IVA, la naturaleza de la operación, su localización y la posible inversión del sujeto pasivo. Los umbrales y las exenciones dependen de la actividad y del régimen: una cifra única no sirve para todas las empresas.",
